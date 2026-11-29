@@ -1,13 +1,15 @@
 {
- "at": "2026-11-28T10:17:43.821Z",
- "date": "2026-11-27",
+ "at": "2026-11-29T10:16:43.722Z",
+ "date": "2026-11-28",
  "late": true,
  "lateGames": [
-  "WPG@NYI",
-  "PIT@BUF",
-  "SEA@EDM"
+  "NYI@PHI",
+  "UTA@DAL",
+  "SJS@COL",
+  "ANA@LAK",
+  "EDM@SEA"
  ],
- "gamesFinal": 3,
+ "gamesFinal": 5,
  "gamesPending": [],
  "candidates": [],
  "nearMisses": [],
