@@ -1,18 +1,47 @@
 {
- "at": "2026-11-29T03:00:43.295Z",
- "date": "2026-11-28",
- "gamesFinal": 8,
- "gamesPending": [
-  "NYI@PHI",
-  "UTA@DAL",
-  "SJS@COL",
-  "ANA@LAK",
-  "EDM@SEA"
+ "at": "2026-11-30T03:00:39.691Z",
+ "date": "2026-11-29",
+ "gamesFinal": 2,
+ "gamesPending": [],
+ "candidates": [
+  {
+   "name": "Teuvo Teravainen",
+   "team": "CHI",
+   "pos": "C",
+   "age": 32,
+   "fx": "02nol",
+   "status": "FA",
+   "fp": 9.7,
+   "line": "2G 1A, 1 PPP, 2 SOG, 0 hits, 0 blk",
+   "toi": "18:53",
+   "avgToi": "14:44",
+   "gpBefore": 22,
+   "reasons": [
+    "18:53 TOI",
+    "power-play point",
+    "+4:09 over his 14:44 average"
+   ],
+   "why": "role change"
+  },
+  {
+   "name": "Marco Rossi",
+   "team": "VAN",
+   "pos": "C",
+   "age": 25,
+   "fx": "04o0g",
+   "status": "FA",
+   "fp": 6.8,
+   "line": "1G 1A, 3 SOG, 0 hits, 0 blk",
+   "toi": "22:12",
+   "avgToi": "15:39",
+   "gpBefore": 26,
+   "reasons": [
+    "22:12 TOI",
+    "+6:33 over his 15:39 average"
+   ],
+   "why": "young + role change"
+  }
  ],
- "candidates": [],
- "nearMisses": [
-  "William Karlsson (VGK, 33): 14 FP, 18:42 TOI, no M badge",
-  "Rasmus Andersson (VGK, 30): 6.2 FP, power-play point, 17:28 TOI, no M badge"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
