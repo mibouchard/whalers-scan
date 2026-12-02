@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T10:17:12.099Z",
- "d": "2026-12-01",
+ "at": "2026-12-02T07:04:38.771Z",
+ "d": "2026-12-02",
  "mode": "full",
  "steps": {
   "scan": "ok",
@@ -42,9 +42,12 @@
   "nextPeriod": "ok",
   "leagueInfo": "ok"
  },
- "stale": {},
+ "stale": {
+  "USHL": "no change in games played over the last 4 daily points (since 2026-11-29): the site may be serving old numbers",
+  "SHL": "no change in games played over the last 4 daily points (since 2026-11-29): the site may be serving old numbers"
+ },
  "alert": {
-  "date": "2026-11-30",
-  "at": "2026-12-01T03:00:34.404Z"
+  "date": "2026-12-01",
+  "at": "2026-12-02T03:00:34.682Z"
  }
 }

@@ -1,35 +1,25 @@
 {
- "at": "2026-12-01T10:16:22.841Z",
- "date": "2026-11-30",
+ "at": "2026-12-02T07:03:51.309Z",
+ "date": "2026-12-01",
  "late": true,
  "lateGames": [
-  "PHI@TOR",
-  "CHI@WPG",
-  "MTL@UTA"
+  "SJS@NJD",
+  "COL@BOS",
+  "BUF@EDM",
+  "DAL@SEA",
+  "MIN@ANA",
+  "VGK@LAK"
  ],
- "gamesFinal": 3,
+ "gamesFinal": 6,
  "gamesPending": [],
- "candidates": [
-  {
-   "name": "Wyatt Kaiser",
-   "team": "CHI",
-   "pos": "D",
-   "age": 24,
-   "fx": "05lu9",
-   "status": "FA",
-   "fp": 6.9,
-   "line": "1G 1A, 1 PPP, 2 SOG, 1 hits, 0 blk",
-   "toi": "25:41",
-   "avgToi": "19:26",
-   "gpBefore": 24,
-   "reasons": [
-    "25:41 TOI",
-    "power-play point",
-    "+6:15 over his 19:26 average"
-   ],
-   "why": "young + role change"
-  }
+ "candidates": [],
+ "nearMisses": [
+  "Connor Brown (NJD, 32): 7.5 FP, 18:43 TOI, power-play point, no M badge",
+  "Gabriel Landeskog (COL, 34): 8.8 FP, 16:21 TOI, power-play point, no M badge",
+  "Sean Kuraly (BOS, 33): 6.7 FP, power-play point, 12:17 TOI, no M badge",
+  "Bobby Brink (MIN, 25): 6.9 FP, no usage signal, 13:05 TOI",
+  "Ryan Poehling (ANA, 27): 7 FP, no usage signal, 15:47 TOI",
+  "William Karlsson (VGK, 33): 7.8 FP, 20:14 TOI, no M badge"
  ],
- "nearMisses": [],
  "unmatched": []
 }
