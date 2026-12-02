@@ -1,15 +1,16 @@
 {
- "at": "2026-12-01T03:00:34.404Z",
- "date": "2026-11-30",
+ "at": "2026-12-02T03:00:34.682Z",
+ "date": "2026-12-01",
  "gamesFinal": 3,
  "gamesPending": [
-  "PHI@TOR",
-  "CHI@WPG",
-  "MTL@UTA"
+  "SJS@NJD",
+  "COL@BOS",
+  "BUF@EDM",
+  "DAL@SEA",
+  "MIN@ANA",
+  "VGK@LAK"
  ],
  "candidates": [],
- "nearMisses": [
-  "Mark Jankowski (CAR, 32): 7.8 FP, power-play point, 13:17 TOI, no M badge"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
