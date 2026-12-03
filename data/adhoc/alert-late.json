@@ -1,25 +1,19 @@
 {
- "at": "2026-12-02T10:16:45.659Z",
- "date": "2026-12-01",
+ "at": "2026-12-03T10:16:54.057Z",
+ "date": "2026-12-02",
  "late": true,
  "lateGames": [
-  "SJS@NJD",
-  "COL@BOS",
-  "BUF@EDM",
-  "DAL@SEA",
-  "MIN@ANA",
-  "VGK@LAK"
+  "TBL@MTL",
+  "PIT@STL",
+  "WPG@UTA"
  ],
- "gamesFinal": 6,
+ "gamesFinal": 3,
  "gamesPending": [],
  "candidates": [],
  "nearMisses": [
-  "Connor Brown (NJD, 32): 7.5 FP, 18:43 TOI, power-play point, no M badge",
-  "Gabriel Landeskog (COL, 34): 8.8 FP, 16:21 TOI, power-play point, no M badge",
-  "Sean Kuraly (BOS, 33): 6.7 FP, power-play point, 12:17 TOI, no M badge",
-  "Bobby Brink (MIN, 25): 6.9 FP, no usage signal, 13:05 TOI",
-  "Ryan Poehling (ANA, 27): 7 FP, no usage signal, 15:47 TOI",
-  "William Karlsson (VGK, 33): 7.8 FP, 20:14 TOI, no M badge"
+  "Alex Iafallo (WPG, 32): 6.1 FP, no usage signal, 12:12 TOI",
+  "Adam Lowry (WPG, 33): 7 FP, no usage signal, 15:18 TOI",
+  "Dylan Samberg (WPG, 27): 6.6 FP, power-play point, 18:45 TOI, no M badge"
  ],
  "unmatched": []
 }

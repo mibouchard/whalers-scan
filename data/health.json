@@ -1,6 +1,6 @@
 {
- "at": "2026-12-02T10:17:16.817Z",
- "d": "2026-12-02",
+ "at": "2026-12-03T10:17:28.552Z",
+ "d": "2026-12-03",
  "mode": "full",
  "steps": {
   "scan": "ok",
@@ -43,11 +43,13 @@
   "leagueInfo": "ok"
  },
  "stale": {
-  "USHL": "no change in games played over the last 4 daily points (since 2026-11-29): the site may be serving old numbers",
-  "SHL": "no change in games played over the last 4 daily points (since 2026-11-29): the site may be serving old numbers"
+  "OHL": "no change in games played over the last 4 daily points (since 2026-11-30): the site may be serving old numbers",
+  "QMJHL": "no change in games played over the last 4 daily points (since 2026-11-30): the site may be serving old numbers",
+  "USHL": "no change in games played over the last 5 daily points (since 2026-11-29): the site may be serving old numbers",
+  "SHL": "no change in games played over the last 5 daily points (since 2026-11-29): the site may be serving old numbers"
  },
  "alert": {
-  "date": "2026-12-01",
-  "at": "2026-12-02T03:00:34.682Z"
+  "date": "2026-12-02",
+  "at": "2026-12-03T03:00:41.900Z"
  }
 }
