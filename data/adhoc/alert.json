@@ -1,14 +1,11 @@
 {
- "at": "2026-12-02T03:00:34.682Z",
- "date": "2026-12-01",
- "gamesFinal": 3,
+ "at": "2026-12-03T03:00:41.900Z",
+ "date": "2026-12-02",
+ "gamesFinal": 0,
  "gamesPending": [
-  "SJS@NJD",
-  "COL@BOS",
-  "BUF@EDM",
-  "DAL@SEA",
-  "MIN@ANA",
-  "VGK@LAK"
+  "TBL@MTL",
+  "PIT@STL",
+  "WPG@UTA"
  ],
  "candidates": [],
  "nearMisses": [],
