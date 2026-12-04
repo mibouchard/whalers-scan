@@ -16,6 +16,7 @@ import { getLeagueInfo } from '../lib/fantrax.js';
 import { LEAGUES, collectLeagues, checkRows, loadRows } from '../lib/pipeline.js';
 import { akFor } from '../lib/plausible.js';
 import { minorsEligible } from '../lib/minors.js';
+import { rowObj } from '../lib/util.js';
 
 const WS = loadEngine();
 const today = torontoDate();
@@ -39,7 +40,7 @@ if (cache && cache.d === today && !process.env.FAWATCH_FRESH) {
   for (const [lg, why] of Object.entries(run.failed)) { errors[lg] = why; status[lg] = 'ERR ' + why.slice(0, 160); }
 }
 
-const obj = (cols, s) => Object.fromEntries(s.split('|').map((v, i) => [cols[i], v === '' ? null : isNaN(v) ? v : +v]));
+const obj = rowObj; // text columns (the Fantrax id above all) stay text: src/lib/util.js
 // The M badge beats the age ceiling (src/lib/minors.js). Asked for every free player the ceiling would drop who could
 // matter: any NHL free agent with a game, and any 25-27-year-old elsewhere whose line already scores like a target.
 const MAX_AGE = 24;

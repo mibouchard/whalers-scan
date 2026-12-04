@@ -24,7 +24,7 @@ export async function readProfile(id) {
   const md = j?.responses?.[0]?.data?.miscData; if (!md) throw new Error('getPlayerProfile: no miscData for ' + id);
   const ld = Object.fromEntries((md.leagueData || []).map(x => [x.name, x.value]));
   const m = ld.Minors; // "Eligible" | "Not Eligible" | undefined
-  return { minors: m === 'Eligible' ? true : m === 'Not Eligible' ? false : null, status: ld['Status/Team'] || null, icons: (md.icons || []).map(i => i.tooltip || '') };
+  return { minors: m === 'Eligible' ? true : m === 'Not Eligible' ? false : null, status: ld['Status/Team'] || null, capHit: ld['Cap Hit'] || null, icons: (md.icons || []).map(i => i.tooltip || '') };
 }
 
 // ids -> { [id]: true | false | null }. Cached answers are used as they are; missing or stale ones are fetched, at most
