@@ -55,3 +55,9 @@ export async function nhlReportRows(url, get = getJSONr) {
   if (new Set(rows.map(r => JSON.stringify(r))).size !== rows.length) throw new Error(`NHL report ${what}: a row came back twice`);
   return rows;
 }
+
+// One pipe-separated scan row -> object. Number-like fields become numbers, EXCEPT the text columns: a Fantrax id made of
+// digits only ("05977") is still an id, and as the number 5977 it matches no roster, free-agent map or badge cache
+// (15 fawatch rows lost their status and badge this way on Dec 4, 2026; ids such as "012e5" would have become 1200000).
+export const TEXT_COLS = new Set(['lg', 'fx', 'own', 'st', 'name', 'team', 'pos', 'toi', 'min', 'dr', 'ak', 'mq']);
+export const rowObj = (cols, s) => Object.fromEntries(String(s).split('|').map((v, i) => [cols[i], v === '' ? null : (TEXT_COLS.has(cols[i]) || isNaN(v)) ? v : +v]));

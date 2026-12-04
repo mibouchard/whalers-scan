@@ -43,6 +43,7 @@ Each step in 1 and 2 records `ok` or `ERR: ...` and never stops the job.
 
 - **Scoring** (`src/lib/scoring.js`): G 3, A 2, PPP 1, SHG 2, GWG 1, +/- 0.5, BLK 0.2, HIT 0.2, PIM 0.25, SOG 0.1. Goalies: W 5, SO 5, SV 0.25, GA -1, and their own goals and assists score too. A shutout needs the goalie to have played the whole game with no goal against his team; a shootout loss is not a win.
 - **Cap** (`capOf` in `src/lib/fantrax.js`): $114.4M counts ACTIVE + RESERVE salaries plus dead cap (`config.json`). MINORS and INJURED_RESERVE do not count. `roomAfterIR` is the room left if every injured-reserve player came back.
+- **Dead cap** (`src/lib/deadcap.js`, since Dec 4, 2026): read from Fantrax itself. The league tool keeps the players HFD has dropped in `state/ws.deadcap.json` (added from `moves`), reads each one's league profile every morning (`leagueData` "Cap Hit", e.g. `HFD: $1,187,500`) and sums the charges; a charge the commissioner deletes drops out the next morning. `data/league.json` `hfd.deadCap` lists the total, each charge and the source. The list in `config.json` is only the fallback for a morning when no profile could be read (a note says so).
 - **Roster**: main roster (active + reserve) 18 to 20, active 14, reserve up to 6, minors up to 25.
 - **Periods**: a move made this week only shows in next period's roster. Ownership, counts, cap and "next week" use period N+1 (falling back to N). Scoring a game already played uses the period in effect at its start time (`periodForDate`, from the period dates in `getLeagueInfo`).
 - **Free agents**: only Fantrax's own status (`getLeagueInfo` `playerInfo`, FA or WW). Never inferred from rosters.
@@ -182,6 +183,6 @@ Players from league sites are matched to Fantrax by name (`src/lib/names.js`, `m
 ## Yearly maintenance
 
 - **Season ids** at the top of `src/leagues.js`: KHL season and tournament, SHL `ssgtUuid`, swehockey event ids (Allsvenskan, J20). The same KHL defaults are in `khl()` in `engine/engine.js`.
-- **`config.json`**: cap and dead cap, when they change. `deadCap` is a list of `[player, $M]` drop penalties per team (the numbers Fantrax lists on the cap page; its public feed does not carry them): add a line for each main-roster drop, remove one when the commissioner deletes it.
+- **`config.json`**: cap and dead cap, when they change. `deadCap` is a list of `[player, $M]` drop penalties per team (the numbers Fantrax lists on the cap page; its public feed does not carry them): add a line for each main-roster drop, remove one when the commissioner deletes it. Since Dec 4, 2026 this list is a fallback only: dead cap is read from Fantrax each morning (see Dead cap above), so it no longer needs a hand edit after a drop.
 - **Nothing to do** for the draft cutoff (automatic), the NHL season id (worked out from the date) and the HockeyTech and Liiga seasons (read from the sites).
 - New leagues: add an adapter, a line in `leagueJobs` and `LEAGUES` in `src/lib/pipeline.js`, an NHLe factor in the engine and, if its ages are real birthdates, the league in `DOB_LEAGUES` in `src/lib/plausible.js`.

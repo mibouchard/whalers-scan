@@ -53,3 +53,9 @@ export function splitArgs(s) {
 export const cliArgs = () => [...process.argv.slice(2), ...splitArgs(process.env.ARGS)];
 export const readJSON = (rel, dflt = null) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')); } catch { return dflt; } };
 export function writeJSON(rel, obj, indent) { const f = path.join(ROOT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(obj, null, indent)); return f; }
+
+// Dead cap read from Fantrax's own player profiles (src/lib/deadcap.js, refreshed by the league tool every morning) wins
+// over the hand-kept list in config.json, which stays as the fallback. WS_STATE_DIR: tests point it at a temp folder.
+export const DEAD_CAP_FILE = path.join(process.env.WS_STATE_DIR || path.join(ROOT, 'state'), 'ws.deadcap.json');
+export function readDeadCapState() { try { return JSON.parse(fs.readFileSync(DEAD_CAP_FILE, 'utf8')); } catch { return null; } }
+{ const dc = readDeadCapState(); if (dc && dc.team && typeof dc.total === 'number' && dc.total >= 0) DEAD_CAP[dc.team] = +dc.total.toFixed(3); }

@@ -1,0 +1,29 @@
+{
+ "team": "HFD",
+ "players": {
+  "05riz": {
+   "name": "David Jiricek",
+   "dropped": "2026-11-07",
+   "hit": 0.375,
+   "checked": "2026-12-04",
+   "sal": 1.5
+  },
+  "04zp2": {
+   "name": "Drew Helleson",
+   "dropped": "2026-11-09",
+   "hit": 0.275,
+   "checked": "2026-12-04",
+   "sal": 1.1
+  },
+  "01zt0": {
+   "name": "Jason Zucker",
+   "dropped": "2026-11-27",
+   "hit": 1.188,
+   "checked": "2026-12-04",
+   "sal": 4.75
+  }
+ },
+ "total": 1.838,
+ "at": "2026-12-04T19:30:25.674Z",
+ "src": "Fantrax getPlayerProfile, leagueData \"Cap Hit\""
+}

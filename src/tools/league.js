@@ -10,6 +10,7 @@
 import { TEAM_ID, MY, DEAD_CAP, TEAMS, short, isoToronto, readJSON, writeJSON } from '../lib/config.js';
 import { getLeagueInfo, getPlayerIds, getAdp, getStandings, getMatchupScores, rosterBundle, counts, capOf, rosterWarnings, salaryM, namer, periodDates, freeMap, diffMoves } from '../lib/fantrax.js';
 import { errText } from '../lib/util.js';
+import { refreshDeadCap } from '../lib/deadcap.js';
 
 const at = new Date().toISOString(), asOf = isoToronto();
 const notes = [];
@@ -30,12 +31,22 @@ for (const tid of new Set([...Object.keys(ro.cur.rosters), ...Object.keys(ro.nex
   teams[tid] = { short: short(tid), name: info?.teamInfo?.[tid]?.name || (c || n).teamName || '', cur: (c?.rosterItems || []).map(row), next: n ? n.rosterItems.map(row) : null };
 }
 
+// ---- moves: every team's next-period roster against the previous league.json ----
+const prev = readJSON('data/league.json');
+const moves = prev?.teams ? diffMoves(prev.teams, teams) : [];
+if (!prev?.teams) notes.push('moves: no previous league.json to compare with');
+
+// ---- dead cap: read from Fantrax's own profiles for every player we dropped, before any cap number is computed ----
+const deadCap = await part('dead cap', () => refreshDeadCap(moves));
+if (deadCap?.notes?.length) notes.push(...deadCap.notes);
+
 // ---- HFD ----
 const pool = readJSON('data/pool.json');
 const side = x => { const list = x?.rosters?.[TEAM_ID]?.rosterItems; if (!list) return null; const { cap: _cap, ...cap } = capOf(list, MY); return { counts: counts(list), cap }; };
 const hfdNext = ro.next?.rosters?.[TEAM_ID]?.rosterItems || ro.cur.rosters[TEAM_ID]?.rosterItems || [];
 const hfd = { cur: side(ro.cur), next: side(ro.next),
   ir: hfdNext.filter(i => i.status === 'INJURED_RESERVE').map(i => ({ id: i.id, name: name(i.id), salary: salaryM(i), ret: pool?.injuries?.rows?.[i.id]?.[3] || null })),
+  deadCap: deadCap ? { total: deadCap.total, items: deadCap.items, src: deadCap.src } : null,
   warnings: [] };
 // warnings are about the roster that counts for the next lock: next period's, or the current one when there is no next
 { const h = hfd.next || hfd.cur; if (h) hfd.warnings.push(...rosterWarnings(h.counts, h.cap)); }
@@ -63,11 +74,6 @@ if (Array.isArray(standings) && standings.length) {
   });
   st = { rows };
 } else if (standings) notes.push('standings: unexpected shape');
-
-// ---- moves: every team's next-period roster against the previous league.json ----
-const prev = readJSON('data/league.json');
-const moves = prev?.teams ? diffMoves(prev.teams, teams) : [];
-if (!prev?.teams) notes.push('moves: no previous league.json to compare with');
 
 const out = { at, period: ro.period, nextPeriod: ro.nextPeriod, periodDates: { cur: periodDates(ro.period, info), next: ro.nextPeriod ? periodDates(ro.nextPeriod, info) : null },
   teams, hfd, free, scores: sc, standings: st, moves, movesSince: prev?.at || null, unknownIds, notes };
