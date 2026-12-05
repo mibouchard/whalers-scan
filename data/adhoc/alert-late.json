@@ -1,58 +1,15 @@
 {
- "at": "2026-12-04T10:16:58.608Z",
- "date": "2026-12-03",
+ "at": "2026-12-05T10:18:04.031Z",
+ "date": "2026-12-04",
  "late": true,
  "lateGames": [
-  "NYI@PHI",
-  "CHI@NSH",
-  "BUF@CGY",
-  "WSH@EDM",
-  "DAL@SEA",
-  "UTA@VGK",
-  "MIN@LAK"
+  "CHI@STL",
+  "BUF@VAN",
+  "SEA@ANA"
  ],
- "gamesFinal": 7,
+ "gamesFinal": 3,
  "gamesPending": [],
- "candidates": [
-  {
-   "name": "Ukko-Pekka Luukkonen",
-   "team": "BUF",
-   "pos": "G",
-   "age": 27,
-   "fx": "0457i",
-   "status": "FA",
-   "fp": 18.75,
-   "line": "W, 35 saves on 35, shutout",
-   "toi": null,
-   "avgToi": null,
-   "gpBefore": 16,
-   "reasons": [
-    "2 starts in his team's last 3 games"
-   ],
-   "why": "role change"
-  },
-  {
-   "name": "Ryan Hartman",
-   "team": "MIN",
-   "pos": "R",
-   "age": 32,
-   "fx": "02ytx",
-   "status": "FA",
-   "fp": 7.2,
-   "line": "1G 1A, 1 SOG, 1 hits, 2 blk",
-   "toi": "17:25",
-   "avgToi": "13:09",
-   "gpBefore": 30,
-   "reasons": [
-    "17:25 TOI",
-    "+4:16 over his 13:09 average"
-   ],
-   "why": "role change"
-  }
- ],
- "nearMisses": [
-  "Jonathan Marchessault (NSH, 35): 8.2 FP, 17:01 TOI, power-play point, no M badge",
-  "Brady Skjei (NSH, 32): 6 FP, 20:26 TOI, no M badge"
- ],
+ "candidates": [],
+ "nearMisses": [],
  "unmatched": []
 }
