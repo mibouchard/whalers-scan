@@ -20,6 +20,10 @@
 //   mid-March to mid-September of the draft year minus 18).  d1 = the first full season after the draft (null for a pick
 //   from the draft just past); chlEq = CHL-equivalent points per game through the scan's NHLe factors (OHL = 1.0),
 //   inferred, for leagues the back-test has no cell for.  cur = this season, all leagues summed; lg lists them.
+//   Older classes (since Dec 4, 2026, src/lib/older.js): the two drafts before those four are added for free agents who
+//   are 23 or under today and not marked "Not Eligible" for the minors. Their rows carry older: true and m (true =
+//   Minors Eligible, null = badge not read); `older` at the top level counts them. They are best effort: `coverage` and
+//   the 95% guard below describe the four core classes only, and a failure in the older section never fails the step.
 // Run alone:  node src/tools/draftees.js            (ARGS=rescan widens the id-block search even when every pick has an id)
 import { loadEngine } from '../env.js';
 import { torontoDate, readJSON, writeJSON, NHL_TEAMS } from '../lib/config.js';
@@ -27,6 +31,8 @@ import { getLeagueInfo, getPlayerIds } from '../lib/fantrax.js';
 import { nhl, seasonId } from '../lib/nhl.js';
 import { getJSONr } from '../lib/util.js';
 import { makeMatcher, fxSplit, fold, nameKey, rusKey, fxGroup, posGroup } from '../lib/names.js';
+import { minorsEligible } from '../lib/minors.js';
+import { OLDER_MAX_AGE, olderYears, ageOn, keepOlder, seasonFloor } from '../lib/older.js';
 
 const WS = loadEngine();
 const today = torontoDate();
@@ -136,44 +142,113 @@ console.log('free draftees:', rows.length, '| picks with no Fantrax id:', noFx.l
 
 // 4. Player pages for the free ones (season lines in every league), six at a time
 const season = +`${NOW}${NOW + 1}`;
-const seasonsOf = d => (d.seasonTotals || []).filter(s => s.gameTypeId === 2 && s.season >= (YEARS[0] - 1) * 10001).map(s => [s.season, s.leagueAbbrev, s.gamesPlayed || 0, s.goals || 0, s.assists || 0, s.points || 0]);
+const seasonsOf = (d, y) => (d.seasonTotals || []).filter(s => s.gameTypeId === 2 && s.season >= seasonFloor(y, YEARS[0])).map(s => [s.season, s.leagueAbbrev, s.gamesPlayed || 0, s.goals || 0, s.assists || 0, s.points || 0]);
 const sumLine = (ss, sea) => { const x = ss.filter(s => s[0] === sea); const gp = x.reduce((a, s) => a + s[2], 0); const g = x.reduce((a, s) => a + s[3], 0), as = x.reduce((a, s) => a + s[4], 0); const main = x.length ? x.reduce((a, s) => s[2] > a[2] ? s : a)[1] : null; return { gp, g, a: as, pts: g + as, lg: [...new Set(x.map(s => s[1]))].join('/') || null, main }; };
+// One player page -> his birthdate, position and season lines on the row. false (and the NHL id dropped) when the page is
+// someone else's: a different last name, or, with strict, a different draft year and pick (older classes get their ids
+// from name matches, so the draft record on the page is the identity check).
+const same = (a, b) => { a = loose('', a).replace(/ /g, ''); b = loose('', b).replace(/ /g, ''); return a === b || a.endsWith(b) || b.endsWith(a); };   // Susuyev = Susuev, Raftheim = Hedin Raftheim
+async function loadPage(r, problems, strict = false) {
+  const d = await getJSONr(`https://api-web.nhle.com/v1/player/${r.nid}/landing`, UA);
+  if (!same(d.lastName?.default, r.last)) { problems.push(`${r.y} #${r.pk} ${r.first} ${r.last}: NHL id ${r.nid} is ${d.firstName?.default} ${d.lastName?.default}`); r.nid = null; return false; }
+  if (strict && !(d.draftDetails && d.draftDetails.year === r.y && d.draftDetails.overallPick === r.pk)) { problems.push(`${r.y} #${r.pk} ${r.first} ${r.last}: NHL id ${r.nid} has another draft record`); r.nid = null; return false; }
+  r.dob = d.birthDate || null; r.pos = d.position || r.pos;
+  const ss = seasonsOf(d, r.y); r.seasons = ss;
+  const d1s = +`${r.y}${r.y + 1}`; const d1 = r.y < NOW ? sumLine(ss, d1s) : null;
+  if (d1) { d1.ppg = d1.gp ? +(d1.pts / d1.gp).toFixed(2) : null; const f = NHLE[LG[d1.main] || d1.main]; d1.chlEq = d1.ppg != null && f ? +(d1.ppg * f / NHLE.OHL).toFixed(2) : null; d1.n = d1.gp >= 20 ? 'ok' : d1.gp ? 'short' : 'none'; }
+  r.d1 = d1; r.cur = sumLine(ss, season);
+  const nh = ss.filter(s => s[1] === 'NHL'); r.nhl = { gp: nh.reduce((a, s) => a + s[2], 0), pts: nh.reduce((a, s) => a + s[5], 0) };
+  return true;
+}
 const noPage = []; let done = 0, k = 0;
 const todo = rows.filter(r => r.nid);
 await Promise.all(Array.from({ length: 6 }, async () => {
   while (k < todo.length) {
     if (left() < 60000) { noPage.push('budget: ' + (todo.length - k) + ' pages not fetched'); k = todo.length; break; }
     const r = todo[k++];
-    try {
-      const d = await getJSONr(`https://api-web.nhle.com/v1/player/${r.nid}/landing`, UA);
-      const same = (a, b) => { a = loose('', a).replace(/ /g, ''); b = loose('', b).replace(/ /g, ''); return a === b || a.endsWith(b) || b.endsWith(a); };   // Susuyev = Susuev, Raftheim = Hedin Raftheim
-      if (!same(d.lastName?.default, r.last)) { noPage.push(`${r.y} #${r.pk} ${r.first} ${r.last}: NHL id ${r.nid} is ${d.firstName?.default} ${d.lastName?.default}`); r.nid = null; continue; }
-      r.dob = d.birthDate || null; r.pos = d.position || r.pos;
-      const ss = seasonsOf(d); r.seasons = ss;
-      const d1s = +`${r.y}${r.y + 1}`; const d1 = r.y < NOW ? sumLine(ss, d1s) : null;
-      if (d1) { d1.ppg = d1.gp ? +(d1.pts / d1.gp).toFixed(2) : null; const f = NHLE[LG[d1.main] || d1.main]; d1.chlEq = d1.ppg != null && f ? +(d1.ppg * f / NHLE.OHL).toFixed(2) : null; d1.n = d1.gp >= 20 ? 'ok' : d1.gp ? 'short' : 'none'; }
-      r.d1 = d1; r.cur = sumLine(ss, season);
-      const nh = ss.filter(s => s[1] === 'NHL'); r.nhl = { gp: nh.reduce((a, s) => a + s[2], 0), pts: nh.reduce((a, s) => a + s[5], 0) };
-      done++;
-    } catch (e) { noPage.push(`${r.y} #${r.pk} ${r.first} ${r.last}: ${e.message}`); }
+    try { if (await loadPage(r, noPage)) done++; } catch (e) { noPage.push(`${r.y} #${r.pk} ${r.first} ${r.last}: ${e.message}`); }
   }
 }));
 for (const r of rows) if (!r.nid) noPage.push(`${r.y} #${r.pk} ${r.first} ${r.last}: no NHL id yet`);
 
+// 4b. Older classes: the two drafts before the four, for free agents 23 or under whom Fantrax lets sit in the minors
+// (src/lib/older.js has the why). Best effort and inside what is left of the time budget: any failure here is a note,
+// never a failed step, and nothing below changes what the four core classes write.
+const OLDER = olderYears(NOW);
+const older = []; const olderStat = { years: OLDER, maxAge: OLDER_MAX_AGE, picks: 0, free: 0, nhlId: 0, pages: 0, kept: 0, badged: 0, badgeUnchecked: 0, problems: [] };
+try {
+  const oPicks = [];
+  for (const y of OLDER) {
+    const j = await getJSONr(`https://api-web.nhle.com/v1/draft/picks/${y}/all`, UA);
+    for (const p of j.picks || []) if (p.firstName?.default) oPicks.push({ y, pk: p.overallPick, rd: p.round, tm: p.teamAbbrev, pos: p.positionCode, first: p.firstName.default, last: p.lastName.default, club: p.amateurClubName, lg: p.amateurLeague });
+  }
+  olderStat.picks = oPicks.length;
+  const oFree = [];
+  for (const p of oPicks) { const m = fxFor(p); if (!m) continue; const st = pinfo[m.fx]?.status; if (['FA', 'WW'].includes(st)) oFree.push({ ...p, fx: m.fx, fxHow: m.how, st, older: true }); }
+  olderStat.free = oFree.length;
+  // NHL ids, cheapest source first: the permanent map; the careers files (a player dropped yesterday was rostered, so
+  // his id is already there); the records site; then, at most once a week, the 32 clubs' rosters and prospect lists.
+  const fxNid = {}; for (let i = 0; i < 8; i++) for (const [fx, c] of Object.entries(readJSON(`data/fo/careers-${i}.json`)?.p || {})) if (c?.nid) fxNid[fx] = c.nid;
+  for (const p of oFree) if (!idmap.ids[key(p)] && fxNid[p.fx]) idmap.ids[key(p)] = { nid: fxNid[p.fx], n: `${p.first} ${p.last}`, how: 'careers' };
+  let oNeed = oFree.filter(p => !idmap.ids[key(p)]);
+  const sweepDue = rescan || !idmap.olderSweep || (Date.parse(today) - Date.parse(idmap.olderSweep)) / 864e5 >= 7;
+  if (oNeed.length && sweepDue) {
+    for (const y of OLDER) {
+      const j = await getJSONr(`https://records.nhl.com/site/api/draft?cayenneExp=${encodeURIComponent(`draftYear=${y}`)}`, UA).catch(e => { olderStat.problems.push(`records ${y}: ${String(e.message).slice(0, 60)}`); return null; });
+      for (const r of j?.data || []) if (r.playerId && r.overallPickNumber) { const p = oFree.find(q => q.y === y && q.pk === r.overallPickNumber); if (p && !idmap.ids[key(p)]) idmap.ids[key(p)] = { nid: r.playerId, n: `${p.first} ${p.last}`, how: 'records' }; }
+    }
+    oNeed = oFree.filter(p => !idmap.ids[key(p)]);
+    if (oNeed.length && left() > 4 * 60000) {
+      const byName = new Map(); for (const p of oNeed) { const k2 = nameKey(p.first, p.last); byName.set(k2, byName.has(k2) ? null : p); }   // a name two picks share is left alone
+      for (const t of NHL_TEAMS) for (const list of [`roster/${t}/current`, `prospects/${t}`]) {
+        const pr = await nhl(list).catch(() => null);
+        for (const grp of ['forwards', 'defensemen', 'goalies']) for (const q of pr?.[grp] || []) {
+          const p = byName.get(nameKey(q.firstName?.default, q.lastName?.default));
+          if (p && !idmap.ids[key(p)]) idmap.ids[key(p)] = { nid: q.id, n: `${p.first} ${p.last}`, how: 'older-list' };   // confirmed against the page's draft record below
+        }
+      }
+    }
+    idmap.olderSweep = today;
+  }
+  for (const p of oFree) p.nid = idmap.ids[key(p)]?.nid || null;
+  olderStat.nhlId = oFree.filter(p => p.nid).length;
+  // Pages, then age: only a page gives the birthdate
+  const oTodo = oFree.filter(p => p.nid); let k3 = 0;
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    while (k3 < oTodo.length) {
+      if (left() < 90000) { olderStat.problems.push('budget: ' + (oTodo.length - k3) + ' older pages not fetched'); k3 = oTodo.length; break; }
+      const r = oTodo[k3++];
+      try { if (await loadPage(r, olderStat.problems, true)) { r.paged = true; olderStat.pages++; } else delete idmap.ids[key(r)]; } catch (e) { olderStat.problems.push(`${r.y} #${r.pk} ${r.first} ${r.last}: ${String(e.message).slice(0, 60)}`); }
+    }
+  }));
+  const young = oFree.filter(r => r.paged && keepOlder(r, today));
+  // The M badge, NHL players first (they are the ones a claim turns on), inside what is left of the budget
+  young.sort((a, b) => (/NHL/.test(b.cur?.lg || '') ? 1 : 0) - (/NHL/.test(a.cur?.lg || '') ? 1 : 0) || a.pk - b.pk);
+  const badge = left() > 60000 ? await minorsEligible(young.map(r => r.fx), { log: console.log, budgetMs: Math.min(2 * 60000, left() - 30000), max: 250 }) : {};
+  for (const r of young) r.m = badge[r.fx] ?? null;
+  for (const r of young) if (keepOlder(r, today)) older.push(r);
+  olderStat.kept = older.length; olderStat.badged = older.filter(r => r.m === true).length; olderStat.badgeUnchecked = older.filter(r => r.m == null).length;
+  idmap.at = new Date().toISOString(); writeJSON('state/ws.draftids.json', idmap);
+} catch (e) { olderStat.problems.push('older classes skipped: ' + String(e.message || e).slice(0, 120)); older.length = 0; }
+if (olderStat.problems.length > 12) olderStat.problems = [...olderStat.problems.slice(0, 12), `and ${olderStat.problems.length - 12} more`];
+console.log(`older classes ${OLDER.join('-')}: ${olderStat.free} free of ${olderStat.picks} picks; ids ${olderStat.nhlId}; pages ${olderStat.pages}; kept ${olderStat.kept} aged ${OLDER_MAX_AGE} or under (${olderStat.badged} with the M badge, ${olderStat.badgeUnchecked} badge unread)`);
+
 // 5. Shape, ages, slots
 const feb1 = new Date(Date.UTC(NOW + 1, 1, 1));
 const out = [];
-for (const r of rows) {
+for (const r of [...rows, ...older]) {
   const dob = r.dob ? new Date(r.dob + 'T00:00:00Z') : null;
   const ageModel = dob ? Math.round((feb1 - dob) / (365.25 * 864e5) * 10) / 10 : null;
   // younger half of the class: born Mar 16 to Sep 15 of (draft year - 18); older: Sep 16 (year - 19) to Mar 15
   const half = dob ? ((dob.getUTCFullYear() === r.y - 18 && dob.toISOString().slice(5, 10) >= '03-16' && dob.toISOString().slice(5, 10) <= '09-15') ? 'younger' : 'older') : null;
-  out.push({ y: r.y, pk: r.pk, rd: r.rd, tm: r.tm, pos: r.pos, nid: r.nid, fx: r.fx, fxHow: r.fxHow, n: `${r.first} ${r.last}`, dob: r.dob || null, ageModel, half, slot: slotOf(r.pk), st: r.st, d1: r.d1 || null, cur: r.cur || null, nhl: r.nhl || null, seasons: r.seasons || null });
+  out.push({ y: r.y, pk: r.pk, rd: r.rd, tm: r.tm, pos: r.pos, nid: r.nid, fx: r.fx, fxHow: r.fxHow, n: `${r.first} ${r.last}`, dob: r.dob || null, ageModel, half, slot: slotOf(r.pk), st: r.st, d1: r.d1 || null, cur: r.cur || null, nhl: r.nhl || null, seasons: r.seasons || null, ...(r.older ? { older: true, age: ageOn(r.dob, today), m: r.m ?? null } : {}) });
 }
 out.sort((a, b) => a.y - b.y || a.pk - b.pk);
 const czech = out.filter(r => r.cur?.lg && /Czech/.test(r.cur.lg)).length;
-const coverage = { picks: picks.length, free: out.length, nhlId: out.filter(r => r.nid).length, fx: picks.length - noFx.length, pages: done, missingNhlId: picks.filter(p => !idmap.ids[key(p)]).map(p => `${p.y} #${p.pk} ${p.first} ${p.last} (${p.tm})`), noFx, noPage };
-const res = { at: new Date().toISOString(), d: today, years: YEARS, coverage, czech, notes, rows: out };
+// coverage and the guard below count the four core classes only; the older classes report in `older`
+const core = out.filter(r => !r.older);
+const coverage = { picks: picks.length, free: core.length, nhlId: core.filter(r => r.nid).length, fx: picks.length - noFx.length, pages: done, missingNhlId: picks.filter(p => !idmap.ids[key(p)]).map(p => `${p.y} #${p.pk} ${p.first} ${p.last} (${p.tm})`), noFx, noPage };
+const res = { at: new Date().toISOString(), d: today, years: YEARS, coverage, older: olderStat, czech, notes, rows: out };
 writeJSON('data/adhoc/draftees.json', res);
-console.log(`draftees: ${out.length} free of ${picks.length} picks; pages ${done}/${out.length}; no NHL id ${coverage.missingNhlId.length}; no Fantrax id ${noFx.length}; Czech lines ${czech};`, notes.join('; ') || 'no notes');
-if (done < out.length * 0.95) throw new Error(`draftees: only ${done} of ${out.length} free draftees have a fresh page (${coverage.missingNhlId.length} picks without an NHL id, ${noPage.length} page problems)`);
+console.log(`draftees: ${core.length} free of ${picks.length} picks; pages ${done}/${core.length}; no NHL id ${coverage.missingNhlId.length}; no Fantrax id ${noFx.length}; Czech lines ${czech};`, notes.join('; ') || 'no notes');
+if (done < core.length * 0.95) throw new Error(`draftees: only ${done} of ${core.length} free draftees have a fresh page (${coverage.missingNhlId.length} picks without an NHL id, ${noPage.length} page problems)`);
