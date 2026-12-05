@@ -1,57 +1,15 @@
 {
- "at": "2026-12-04T03:00:36.453Z",
- "date": "2026-12-03",
- "gamesFinal": 5,
+ "at": "2026-12-05T03:00:41.171Z",
+ "date": "2026-12-04",
+ "gamesFinal": 1,
  "gamesPending": [
-  "NYI@PHI",
-  "CHI@NSH",
-  "BUF@CGY",
-  "WSH@EDM",
-  "DAL@SEA",
-  "UTA@VGK",
-  "MIN@LAK"
+  "CHI@STL",
+  "BUF@VAN",
+  "SEA@ANA"
  ],
- "candidates": [
-  {
-   "name": "Scott Wedgewood",
-   "team": "COL",
-   "pos": "G",
-   "age": 34,
-   "fx": "01zs1",
-   "status": "FA",
-   "fp": 17.75,
-   "line": "W, 31 saves on 31, shutout",
-   "toi": null,
-   "avgToi": null,
-   "gpBefore": 8,
-   "reasons": [
-    "2 starts in his team's last 3 games"
-   ],
-   "why": "role change"
-  },
-  {
-   "name": "Marcus Pettersson",
-   "team": "NYR",
-   "pos": "D",
-   "age": 30,
-   "fx": "03daz",
-   "status": "FA",
-   "fp": 6.2,
-   "line": "1G 0A, 1 SOG, 2 hits, 6 blk",
-   "toi": "25:28",
-   "avgToi": "21:02",
-   "gpBefore": 27,
-   "reasons": [
-    "25:28 TOI",
-    "+4:26 over his 21:02 average"
-   ],
-   "why": "role change"
-  }
- ],
+ "candidates": [],
  "nearMisses": [
-  "Sam Malinski (COL, 28): 8.4 FP, no usage signal, 18:03 TOI",
-  "Alexander Wennberg (SJS, 32): 9 FP, 16:59 TOI, power-play point, no M badge",
-  "Max Sasson (NYR, 26): 7 FP, no usage signal, 14:04 TOI"
+  "Mason Marchment (SJS, 31): 10.45 FP, no usage signal, 14:42 TOI"
  ],
  "unmatched": []
 }
