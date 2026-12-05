@@ -1,10 +1,8 @@
 // Older draft classes in the draftee pool (draftees.js).
 //
 // Why this exists: the pool covered the last four drafts only, so a free agent from an older class was never scored by
-// the nightly minors review, however young he was. Sam Rinzel (CHI 2022 #25 D, 22, Minors Eligible) was dropped by
-// Vancouver on Oct 29, 2026 and claimed by Detroit on Nov 2; in between he sat outside the pool, was judged as a
-// main-roster add at 2 points in 11 games, and then scored 16 points in his next 16. The league's rule since Dec 4, 2026:
-// a free agent with the M badge who is 23 or under and has a draft slot is scored like any other prospect.
+// the nightly minors review, however young he was. Sam Rinzel (CHI 2022 #25 D, 22, Minors Eligible) was dropped on
+// Oct 29, 2026 and claimed four days later; in between he sat outside the pool.
 //
 // So the pool also takes the two classes before its four, kept to players who are 23 or under today and whom Fantrax
 // does not mark "Not Eligible" for the minors. These helpers are the pure part, so they can be tested without the network.
