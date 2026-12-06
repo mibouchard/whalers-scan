@@ -1,15 +1,19 @@
 {
- "at": "2026-12-05T03:00:41.171Z",
- "date": "2026-12-04",
- "gamesFinal": 1,
+ "at": "2026-12-06T03:00:34.934Z",
+ "date": "2026-12-05",
+ "gamesFinal": 9,
  "gamesPending": [
-  "CHI@STL",
-  "BUF@VAN",
-  "SEA@ANA"
+  "PHI@MIN",
+  "UTA@LAK",
+  "DAL@VAN"
  ],
  "candidates": [],
  "nearMisses": [
-  "Mason Marchment (SJS, 31): 10.45 FP, no usage signal, 14:42 TOI"
+  "Andrew Copp (DET, 32): 7.3 FP, 20:54 TOI, power-play point, no M badge",
+  "Valeri Nichushkin (CBJ, 31): 8.5 FP, 17:35 TOI, no M badge",
+  "Dylan Strome (WSH, 29): 11.1 FP, 16:19 TOI, power-play point, no M badge",
+  "Ethen Frank (WSH, 28): 6.7 FP, no usage signal, 13:14 TOI",
+  "Oliver Ekman-Larsson (TOR, 35): 6.1 FP, 20:20 TOI, power-play point, no M badge"
  ],
  "unmatched": []
 }
