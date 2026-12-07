@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T10:18:33.205Z",
- "d": "2026-12-06",
+ "at": "2026-12-07T10:18:35.312Z",
+ "d": "2026-12-07",
  "mode": "full",
  "steps": {
   "scan": "ok",
@@ -37,14 +37,14 @@
  "errors": {},
  "fantrax": {
   "rosters": "ok",
-  "period": 10,
-  "ownPeriod": 11,
+  "period": 11,
+  "ownPeriod": 12,
   "nextPeriod": "ok",
   "leagueInfo": "ok"
  },
  "stale": {},
  "alert": {
-  "date": "2026-12-05",
-  "at": "2026-12-06T03:00:34.934Z"
+  "date": "2026-12-06",
+  "at": "2026-12-07T03:00:33.589Z"
  }
 }

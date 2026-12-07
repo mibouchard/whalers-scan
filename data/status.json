@@ -1,6 +1,6 @@
 {
- "d": "2026-12-06",
- "at": "2026-12-06T10:15:26.092Z",
+ "d": "2026-12-07",
+ "at": "2026-12-07T10:15:27.502Z",
  "mode": "full",
  "status": {
   "AHL": "ok",
@@ -23,8 +23,8 @@
  "errors": {},
  "fantrax": {
   "rosters": "ok",
-  "period": 10,
-  "ownPeriod": 11,
+  "period": 11,
+  "ownPeriod": 12,
   "nextPeriod": "ok",
   "leagueInfo": "ok"
  },
