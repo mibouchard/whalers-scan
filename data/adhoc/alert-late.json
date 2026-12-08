@@ -1,34 +1,33 @@
 {
- "at": "2026-12-07T10:16:53.731Z",
- "date": "2026-12-06",
+ "at": "2026-12-08T10:17:08.218Z",
+ "date": "2026-12-07",
  "late": true,
  "lateGames": [
-  "WPG@ANA",
-  "BUF@SEA"
+  "CBJ@TBL",
+  "WSH@VAN"
  ],
  "gamesFinal": 2,
  "gamesPending": [],
  "candidates": [
   {
-   "name": "Ryan Winterton",
-   "team": "SEA",
-   "pos": "C",
-   "age": 23,
-   "fx": "05tuj",
+   "name": "Ilya Mikheyev",
+   "team": "TBL",
+   "pos": "R",
+   "age": 32,
+   "fx": "04mq1",
    "status": "FA",
-   "fp": 8.7,
-   "line": "2G 0A, 3 SOG, 1 hits, 1 blk",
-   "toi": "16:00",
-   "avgToi": "13:29",
-   "gpBefore": 27,
+   "fp": 7.3,
+   "line": "2G 0A, 3 SOG, 0 hits, 0 blk",
+   "toi": "19:00",
+   "avgToi": "15:17",
+   "gpBefore": 28,
    "reasons": [
-    "16:00 TOI"
+    "19:00 TOI",
+    "+3:44 over his 15:17 average"
    ],
-   "why": "young + usage"
+   "why": "role change"
   }
  ],
- "nearMisses": [
-  "Nikita Nesterenko (ANA, 25): 6.9 FP, no usage signal, 10:18 TOI"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
