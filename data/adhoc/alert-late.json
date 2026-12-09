@@ -1,33 +1,62 @@
 {
- "at": "2026-12-08T10:17:08.218Z",
- "date": "2026-12-07",
+ "at": "2026-12-09T10:17:07.861Z",
+ "date": "2026-12-08",
  "late": true,
  "lateGames": [
-  "CBJ@TBL",
-  "WSH@VAN"
+  "CHI@PIT",
+  "COL@STL",
+  "NSH@CGY",
+  "EDM@MIN",
+  "SEA@SJS"
  ],
- "gamesFinal": 2,
+ "gamesFinal": 5,
  "gamesPending": [],
  "candidates": [
   {
-   "name": "Ilya Mikheyev",
-   "team": "TBL",
-   "pos": "R",
+   "name": "Alexander Wennberg",
+   "team": "SJS",
+   "pos": "C",
    "age": 32,
-   "fx": "04mq1",
+   "fx": "03169",
    "status": "FA",
-   "fp": 7.3,
-   "line": "2G 0A, 3 SOG, 0 hits, 0 blk",
-   "toi": "19:00",
-   "avgToi": "15:17",
-   "gpBefore": 28,
+   "fp": 8.1,
+   "line": "1G 1A, 1 PPP, 2 SOG, 1 hits, 1 blk",
+   "toi": "22:33",
+   "avgToi": "19:29",
+   "gpBefore": 21,
    "reasons": [
-    "19:00 TOI",
-    "+3:44 over his 15:17 average"
+    "22:33 TOI",
+    "power-play point",
+    "+3:04 over his 19:29 average"
    ],
    "why": "role change"
+  },
+  {
+   "name": "Colton Dach",
+   "team": "EDM",
+   "pos": "C",
+   "age": 23,
+   "fx": "05td3",
+   "status": "FA",
+   "fp": 8,
+   "line": "1G 1A, 1 PPP, 5 SOG, 5 hits, 0 blk",
+   "toi": "13:31",
+   "avgToi": "13:56",
+   "gpBefore": 25,
+   "reasons": [
+    "power-play point"
+   ],
+   "why": "young + usage"
   }
  ],
- "nearMisses": [],
+ "nearMisses": [
+  "Blake Lizotte (PIT, 28): 7.5 FP, no usage signal, 14:02 TOI",
+  "Atley Calvert (PIT, 23): 10.4 FP, no usage signal, 11:21 TOI",
+  "Brandon Carlo (STL, 30): 8.2 FP, 20:04 TOI, no M badge",
+  "Mikael Backlund (CGY, 37): 9.5 FP, 16:18 TOI, no M badge",
+  "Mathieu Joseph (EDM, 29): 8.5 FP, no usage signal, 12:45 TOI",
+  "Bobby McMann (SEA, 30): 7.2 FP, 18:19 TOI, power-play point, no M badge",
+  "Tyler Toffoli (SJS, 34): 7.2 FP, no usage signal, 15:45 TOI"
+ ],
  "unmatched": []
 }

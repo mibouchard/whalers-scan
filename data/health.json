@@ -1,6 +1,6 @@
 {
- "at": "2026-12-08T10:18:19.616Z",
- "d": "2026-12-08",
+ "at": "2026-12-09T10:18:21.072Z",
+ "d": "2026-12-09",
  "mode": "full",
  "steps": {
   "scan": "ok",
@@ -42,9 +42,11 @@
   "nextPeriod": "ok",
   "leagueInfo": "ok"
  },
- "stale": {},
+ "stale": {
+  "SHL": "no change in games played over the last 4 daily points (since 2026-12-06): the site may be serving old numbers"
+ },
  "alert": {
-  "date": "2026-12-07",
-  "at": "2026-12-08T03:00:37.572Z"
+  "date": "2026-12-08",
+  "at": "2026-12-09T03:00:37.886Z"
  }
 }

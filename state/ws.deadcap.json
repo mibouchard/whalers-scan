@@ -21,9 +21,16 @@
    "hit": 1.188,
    "checked": "2026-12-07",
    "sal": 4.75
+  },
+  "06clb": {
+   "name": "Mikhail Ilyin",
+   "dropped": "2026-12-09",
+   "hit": null,
+   "checked": null,
+   "sal": 0.952
   }
  },
  "total": 1.838,
- "at": "2026-12-08T10:17:01.604Z",
+ "at": "2026-12-09T10:17:00.152Z",
  "src": "Fantrax getPlayerProfile, leagueData \"Cap Hit\""
 }
