@@ -1,31 +1,22 @@
 {
- "at": "2026-12-08T03:00:37.572Z",
- "date": "2026-12-07",
- "gamesFinal": 2,
+ "at": "2026-12-09T03:00:37.886Z",
+ "date": "2026-12-08",
+ "gamesFinal": 5,
  "gamesPending": [
-  "CBJ@TBL",
-  "WSH@VAN"
+  "CHI@PIT",
+  "COL@STL",
+  "NSH@CGY",
+  "EDM@MIN",
+  "SEA@SJS"
  ],
- "candidates": [
-  {
-   "name": "Jonas Siegenthaler",
-   "team": "NJD",
-   "pos": "D",
-   "age": 29,
-   "fx": "03rf9",
-   "status": "FA",
-   "fp": 10.2,
-   "line": "1G 2A, 1 SOG, 2 hits, 1 blk",
-   "toi": "23:31",
-   "avgToi": "19:45",
-   "gpBefore": 30,
-   "reasons": [
-    "23:31 TOI",
-    "+3:46 over his 19:45 average"
-   ],
-   "why": "role change"
-  }
+ "candidates": [],
+ "nearMisses": [
+  "Adin Hill (VGK, 30): 11.25 FP, no usage signal",
+  "Michael Amadio (OTT, 30): 6.4 FP, 16:40 TOI, no M badge",
+  "Eetu Luostarinen (FLA, 28): 7.6 FP, 17:05 TOI, no M badge",
+  "Aaron Ekblad (FLA, 30): 6 FP, 22:23 TOI, no M badge",
+  "Michael Bunting (PHI, 31): 8.9 FP, no usage signal, 13:09 TOI",
+  "Cole Koepke (WPG, 28): 6.7 FP, no usage signal, 9:01 TOI"
  ],
- "nearMisses": [],
  "unmatched": []
 }
