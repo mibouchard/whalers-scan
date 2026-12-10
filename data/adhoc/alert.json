@@ -1,22 +1,14 @@
 {
- "at": "2026-12-09T03:00:37.886Z",
- "date": "2026-12-08",
- "gamesFinal": 5,
+ "at": "2026-12-10T03:00:36.783Z",
+ "date": "2026-12-09",
+ "gamesFinal": 1,
  "gamesPending": [
-  "CHI@PIT",
-  "COL@STL",
-  "NSH@CGY",
-  "EDM@MIN",
-  "SEA@SJS"
+  "TOR@DAL",
+  "SJS@LAK"
  ],
  "candidates": [],
  "nearMisses": [
-  "Adin Hill (VGK, 30): 11.25 FP, no usage signal",
-  "Michael Amadio (OTT, 30): 6.4 FP, 16:40 TOI, no M badge",
-  "Eetu Luostarinen (FLA, 28): 7.6 FP, 17:05 TOI, no M badge",
-  "Aaron Ekblad (FLA, 30): 6 FP, 22:23 TOI, no M badge",
-  "Michael Bunting (PHI, 31): 8.9 FP, no usage signal, 13:09 TOI",
-  "Cole Koepke (WPG, 28): 6.7 FP, no usage signal, 9:01 TOI"
+  "Jonas Siegenthaler (NJD, 29): 7.3 FP, 21:47 TOI, no M badge"
  ],
  "unmatched": []
 }
