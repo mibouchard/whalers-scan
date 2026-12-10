@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T10:18:15.595Z",
+ "at": "2026-12-10T10:19:03.656Z",
  "week": "2026-12-07",
  "period": 11,
  "scoring": "G 3, A 2, PPP 1, SHG 2, GWG 1, +/- 0.5, BLK 0.2, HIT 0.2, PIM 0.25, SOG 0.1; G: W 5, SO 5, SV 0.25, GA -1",
@@ -1141,22 +1141,6 @@
  ],
  "next": [
   {
-   "id": "0769f",
-   "name": "Evan Jardine",
-   "nhlTeam": "CBJ",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-07",
-    "12-10",
-    "12-12",
-    "12-13"
-   ]
-  },
-  {
    "id": "05rjd",
    "name": "Cutter Gauthier",
    "nhlTeam": "ANA",
@@ -1185,6 +1169,247 @@
     "12-08",
     "12-10",
     "12-12"
+   ]
+  },
+  {
+   "id": "0322w",
+   "name": "Ilya Sorokin",
+   "nhlTeam": "NYI",
+   "pos": "G",
+   "elig": "G",
+   "status": "ACTIVE",
+   "salary": 8.25,
+   "games": 3,
+   "days": [
+    "12-07",
+    "12-10",
+    "12-11"
+   ]
+  },
+  {
+   "id": "075ko",
+   "name": "Wyatt Cullen",
+   "nhlTeam": "NSH",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "076r5",
+   "name": "Oleg Kulebyakin",
+   "nhlTeam": "TBL",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 4,
+   "days": [
+    "12-07",
+    "12-10",
+    "12-12",
+    "12-13"
+   ]
+  },
+  {
+   "id": "06bao",
+   "name": "Denver Barkey",
+   "nhlTeam": "PHI",
+   "pos": "C",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0.926,
+   "games": 2,
+   "days": [
+    "12-08",
+    "12-11"
+   ]
+  },
+  {
+   "id": "0760p",
+   "name": "Victor Plante",
+   "nhlTeam": "DET",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-09",
+    "12-11",
+    "12-12"
+   ]
+  },
+  {
+   "id": "06loc",
+   "name": "Yegor Surin",
+   "nhlTeam": "NSH",
+   "pos": "RW",
+   "elig": "RW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "0765k",
+   "name": "Brek Liske",
+   "nhlTeam": "PHI",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-08",
+    "12-11"
+   ]
+  },
+  {
+   "id": "06ydv",
+   "name": "Matias Vanhanen",
+   "nhlTeam": "NJD",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-07",
+    "12-09",
+    "12-12"
+   ]
+  },
+  {
+   "id": "01f6d",
+   "name": "Ryan OReilly",
+   "nhlTeam": "NSH",
+   "pos": "C",
+   "elig": "C",
+   "status": "ACTIVE",
+   "salary": 4.5,
+   "games": 3,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "0760x",
+   "name": "Ryder Cali",
+   "nhlTeam": "FLA",
+   "pos": "C",
+   "elig": "C",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "060jk",
+   "name": "Aleksanteri Kaskimaki",
+   "nhlTeam": "STL",
+   "pos": "C",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0.87,
+   "games": 4,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12",
+    "12-13"
+   ]
+  },
+  {
+   "id": "04kyh",
+   "name": "Brady Tkachuk",
+   "nhlTeam": "FLA",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "ACTIVE",
+   "salary": 8.206,
+   "games": 3,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "06b7a",
+   "name": "Felix Nilsson",
+   "nhlTeam": "NSH",
+   "pos": "C",
+   "elig": "C",
+   "status": "MINORS",
+   "salary": 1.028,
+   "games": 3,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "042vx",
+   "name": "Filip Hronek",
+   "nhlTeam": "VAN",
+   "pos": "D",
+   "elig": "D",
+   "status": "ACTIVE",
+   "salary": 7.25,
+   "games": 3,
+   "days": [
+    "12-07",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "06sqr",
+   "name": "Tommy Lafreniere",
+   "nhlTeam": "EDM",
+   "pos": "C",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-08",
+    "12-10",
+    "12-12"
+   ]
+  },
+  {
+   "id": "0769f",
+   "name": "Evan Jardine",
+   "nhlTeam": "CBJ",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 4,
+   "days": [
+    "12-07",
+    "12-10",
+    "12-12",
+    "12-13"
    ]
   },
   {
@@ -1218,21 +1443,6 @@
    ]
   },
   {
-   "id": "0322w",
-   "name": "Ilya Sorokin",
-   "nhlTeam": "NYI",
-   "pos": "G",
-   "elig": "G",
-   "status": "ACTIVE",
-   "salary": 8.25,
-   "games": 3,
-   "days": [
-    "12-07",
-    "12-10",
-    "12-11"
-   ]
-  },
-  {
    "id": "06une",
    "name": "Jonas Woo",
    "nhlTeam": "CBJ",
@@ -1263,21 +1473,6 @@
    ]
   },
   {
-   "id": "075ko",
-   "name": "Wyatt Cullen",
-   "nhlTeam": "NSH",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-08",
-    "12-10",
-    "12-12"
-   ]
-  },
-  {
    "id": "0243f",
    "name": "Seth Jones",
    "nhlTeam": "FLA",
@@ -1290,22 +1485,6 @@
     "12-08",
     "12-10",
     "12-12"
-   ]
-  },
-  {
-   "id": "076r5",
-   "name": "Oleg Kulebyakin",
-   "nhlTeam": "TBL",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-07",
-    "12-10",
-    "12-12",
-    "12-13"
    ]
   },
   {
@@ -1428,35 +1607,6 @@
    ]
   },
   {
-   "id": "06bao",
-   "name": "Denver Barkey",
-   "nhlTeam": "PHI",
-   "pos": "C",
-   "elig": "C",
-   "status": "RESERVE",
-   "salary": 0.926,
-   "games": 2,
-   "days": [
-    "12-08",
-    "12-11"
-   ]
-  },
-  {
-   "id": "0760p",
-   "name": "Victor Plante",
-   "nhlTeam": "DET",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-09",
-    "12-11",
-    "12-12"
-   ]
-  },
-  {
    "id": "06ay2",
    "name": "Luca Cagnoni",
    "nhlTeam": "SJS",
@@ -1518,35 +1668,6 @@
    ]
   },
   {
-   "id": "06loc",
-   "name": "Yegor Surin",
-   "nhlTeam": "NSH",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-08",
-    "12-10",
-    "12-12"
-   ]
-  },
-  {
-   "id": "0765k",
-   "name": "Brek Liske",
-   "nhlTeam": "PHI",
-   "pos": "D",
-   "elig": "D",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 2,
-   "days": [
-    "12-08",
-    "12-11"
-   ]
-  },
-  {
    "id": "0769i",
    "name": "Blake Zielinski",
    "nhlTeam": "LAK",
@@ -1562,21 +1683,6 @@
    ]
   },
   {
-   "id": "06ydv",
-   "name": "Matias Vanhanen",
-   "nhlTeam": "NJD",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-07",
-    "12-09",
-    "12-12"
-   ]
-  },
-  {
    "id": "06mcs",
    "name": "Matvei Korotky",
    "nhlTeam": "STL",
@@ -1584,52 +1690,6 @@
    "elig": "C",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
-   "days": [
-    "12-08",
-    "12-10",
-    "12-12",
-    "12-13"
-   ]
-  },
-  {
-   "id": "01f6d",
-   "name": "Ryan OReilly",
-   "nhlTeam": "NSH",
-   "pos": "C",
-   "elig": "C",
-   "status": "ACTIVE",
-   "salary": 4.5,
-   "games": 3,
-   "days": [
-    "12-08",
-    "12-10",
-    "12-12"
-   ]
-  },
-  {
-   "id": "0760x",
-   "name": "Ryder Cali",
-   "nhlTeam": "FLA",
-   "pos": "C",
-   "elig": "C",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-08",
-    "12-10",
-    "12-12"
-   ]
-  },
-  {
-   "id": "060jk",
-   "name": "Aleksanteri Kaskimaki",
-   "nhlTeam": "STL",
-   "pos": "C",
-   "elig": "C",
-   "status": "RESERVE",
-   "salary": 0.87,
    "games": 4,
    "days": [
     "12-08",
@@ -1698,21 +1758,6 @@
    ]
   },
   {
-   "id": "04kyh",
-   "name": "Brady Tkachuk",
-   "nhlTeam": "FLA",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "ACTIVE",
-   "salary": 8.206,
-   "games": 3,
-   "days": [
-    "12-08",
-    "12-10",
-    "12-12"
-   ]
-  },
-  {
    "id": "061im",
    "name": "Michael Misa",
    "nhlTeam": "SJS",
@@ -1771,36 +1816,6 @@
     "12-10",
     "12-12",
     "12-13"
-   ]
-  },
-  {
-   "id": "06b7a",
-   "name": "Felix Nilsson",
-   "nhlTeam": "NSH",
-   "pos": "C",
-   "elig": "C",
-   "status": "MINORS",
-   "salary": 1.028,
-   "games": 3,
-   "days": [
-    "12-08",
-    "12-10",
-    "12-12"
-   ]
-  },
-  {
-   "id": "042vx",
-   "name": "Filip Hronek",
-   "nhlTeam": "VAN",
-   "pos": "D",
-   "elig": "D",
-   "status": "ACTIVE",
-   "salary": 7.25,
-   "games": 3,
-   "days": [
-    "12-07",
-    "12-10",
-    "12-12"
    ]
   },
   {
@@ -1912,9 +1927,9 @@
   "05kuc": {
    "nhlId": 8482095,
    "gp": 32,
-   "fp": 54.25,
+   "fp": 54.05,
    "hit": 47,
-   "blk": 58,
+   "blk": 57,
    "toi": [
     "15:26",
     "14:51",
@@ -1954,11 +1969,12 @@
   "0769h": null,
   "02zpp": {
    "nhlId": 8478042,
-   "gp": 29,
-   "fp": 68.1,
+   "gp": 30,
+   "fp": 67.1,
    "hit": 8,
    "blk": 14,
    "toi": [
+    "16:13",
     "18:27",
     "15:43",
     "15:10",
@@ -2166,11 +2182,12 @@
   "06clb": null,
   "05tqt": {
    "nhlId": 8482740,
-   "gp": 27,
-   "fp": 103.9,
-   "hit": 20,
-   "blk": 17,
+   "gp": 28,
+   "fp": 107.5,
+   "hit": 21,
+   "blk": 18,
    "toi": [
+    "17:09",
     "17:21",
     "22:02",
     "19:05",
@@ -2286,11 +2303,12 @@
   "0760p": null,
   "06ay2": {
    "nhlId": 8484152,
-   "gp": 16,
-   "fp": 18.9,
+   "gp": 17,
+   "fp": 19.4,
    "hit": 4,
    "blk": 18,
    "toi": [
+    "16:51",
     "21:04",
     "20:47",
     "17:40",
@@ -2531,11 +2549,12 @@
   },
   "061im": {
    "nhlId": 8485402,
-   "gp": 34,
-   "fp": 50.4,
+   "gp": 35,
+   "fp": 53.2,
    "hit": 17,
    "blk": 14,
    "toi": [
+    "15:56",
     "18:40",
     "18:49",
     "15:21",
@@ -2730,6 +2749,7 @@
   },
   "0760t": null,
   "06ims": null,
+  "06sqr": null,
   "06tb5": null
  }
 }

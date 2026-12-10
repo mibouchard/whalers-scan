@@ -1,62 +1,16 @@
 {
- "at": "2026-12-09T10:17:07.861Z",
- "date": "2026-12-08",
+ "at": "2026-12-10T10:17:26.143Z",
+ "date": "2026-12-09",
  "late": true,
  "lateGames": [
-  "CHI@PIT",
-  "COL@STL",
-  "NSH@CGY",
-  "EDM@MIN",
-  "SEA@SJS"
+  "TOR@DAL",
+  "SJS@LAK"
  ],
- "gamesFinal": 5,
+ "gamesFinal": 2,
  "gamesPending": [],
- "candidates": [
-  {
-   "name": "Alexander Wennberg",
-   "team": "SJS",
-   "pos": "C",
-   "age": 32,
-   "fx": "03169",
-   "status": "FA",
-   "fp": 8.1,
-   "line": "1G 1A, 1 PPP, 2 SOG, 1 hits, 1 blk",
-   "toi": "22:33",
-   "avgToi": "19:29",
-   "gpBefore": 21,
-   "reasons": [
-    "22:33 TOI",
-    "power-play point",
-    "+3:04 over his 19:29 average"
-   ],
-   "why": "role change"
-  },
-  {
-   "name": "Colton Dach",
-   "team": "EDM",
-   "pos": "C",
-   "age": 23,
-   "fx": "05td3",
-   "status": "FA",
-   "fp": 8,
-   "line": "1G 1A, 1 PPP, 5 SOG, 5 hits, 0 blk",
-   "toi": "13:31",
-   "avgToi": "13:56",
-   "gpBefore": 25,
-   "reasons": [
-    "power-play point"
-   ],
-   "why": "young + usage"
-  }
- ],
+ "candidates": [],
  "nearMisses": [
-  "Blake Lizotte (PIT, 28): 7.5 FP, no usage signal, 14:02 TOI",
-  "Atley Calvert (PIT, 23): 10.4 FP, no usage signal, 11:21 TOI",
-  "Brandon Carlo (STL, 30): 8.2 FP, 20:04 TOI, no M badge",
-  "Mikael Backlund (CGY, 37): 9.5 FP, 16:18 TOI, no M badge",
-  "Mathieu Joseph (EDM, 29): 8.5 FP, no usage signal, 12:45 TOI",
-  "Bobby McMann (SEA, 30): 7.2 FP, 18:19 TOI, power-play point, no M badge",
-  "Tyler Toffoli (SJS, 34): 7.2 FP, no usage signal, 15:45 TOI"
+  "Brian Dumoulin (LAK, 35): 7.5 FP, no usage signal, 17:01 TOI"
  ],
  "unmatched": []
 }

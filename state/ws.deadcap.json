@@ -12,7 +12,7 @@
    "name": "Drew Helleson",
    "dropped": "2026-11-09",
    "hit": 0.275,
-   "checked": "2026-12-07",
+   "checked": "2026-12-10",
    "sal": 1.1
   },
   "01zt0": {
@@ -31,6 +31,6 @@
   }
  },
  "total": 1.838,
- "at": "2026-12-09T10:17:00.152Z",
+ "at": "2026-12-10T10:17:13.144Z",
  "src": "Fantrax getPlayerProfile, leagueData \"Cap Hit\""
 }
