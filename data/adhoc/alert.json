@@ -1,14 +1,18 @@
 {
- "at": "2026-12-10T03:00:36.783Z",
- "date": "2026-12-09",
- "gamesFinal": 1,
+ "at": "2026-12-11T03:00:35.642Z",
+ "date": "2026-12-10",
+ "gamesFinal": 8,
  "gamesPending": [
-  "TOR@DAL",
-  "SJS@LAK"
+  "STL@UTA",
+  "NSH@VAN",
+  "WSH@SEA"
  ],
  "candidates": [],
  "nearMisses": [
-  "Jonas Siegenthaler (NJD, 29): 7.3 FP, 21:47 TOI, no M badge"
+  "Tristan Jarry (EDM, 31): 10.25 FP, no usage signal",
+  "Charlie Coyle (CBJ, 34): 11.6 FP, 20:15 TOI, power-play point, no M badge",
+  "Conor Garland (CBJ, 30): 6.4 FP, no usage signal, 14:11 TOI",
+  "Adam Lowry (WPG, 33): 6.4 FP, no usage signal, 15:56 TOI"
  ],
  "unmatched": []
 }
