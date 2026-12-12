@@ -1,18 +1,14 @@
 {
- "at": "2026-12-11T03:00:35.642Z",
- "date": "2026-12-10",
- "gamesFinal": 8,
+ "at": "2026-12-12T03:00:34.597Z",
+ "date": "2026-12-11",
+ "gamesFinal": 3,
  "gamesPending": [
-  "STL@UTA",
-  "NSH@VAN",
-  "WSH@SEA"
+  "LAK@SJS"
  ],
  "candidates": [],
  "nearMisses": [
-  "Tristan Jarry (EDM, 31): 10.25 FP, no usage signal",
-  "Charlie Coyle (CBJ, 34): 11.6 FP, 20:15 TOI, power-play point, no M badge",
-  "Conor Garland (CBJ, 30): 6.4 FP, no usage signal, 14:11 TOI",
-  "Adam Lowry (WPG, 33): 6.4 FP, no usage signal, 15:56 TOI"
+  "Vladimir Tarasenko (NYR, 34): 6.6 FP, 17:22 TOI, power-play point, no M badge",
+  "Vladislav Gavrikov (NYR, 31): 7.7 FP, 21:10 TOI, no M badge"
  ],
  "unmatched": []
 }
