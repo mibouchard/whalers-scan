@@ -1,6 +1,6 @@
 {
- "at": "2026-12-11T10:19:18.182Z",
- "d": "2026-12-11",
+ "at": "2026-12-12T10:18:29.935Z",
+ "d": "2026-12-12",
  "mode": "full",
  "steps": {
   "scan": "ok",
@@ -43,11 +43,12 @@
   "leagueInfo": "ok"
  },
  "stale": {
-  "KHL": "no change in games played over the last 5 daily points (since 2026-12-07): the site may be serving old numbers",
-  "SHL": "no change in games played over the last 6 daily points (since 2026-12-06): the site may be serving old numbers"
+  "KHL": "no change in games played over the last 6 daily points (since 2026-12-07): the site may be serving old numbers",
+  "SHL": "no change in games played over the last 7 daily points (since 2026-12-06): the site may be serving old numbers",
+  "Czech": "no change in games played over the last 4 daily points (since 2026-12-09): the site may be serving old numbers"
  },
  "alert": {
-  "date": "2026-12-10",
-  "at": "2026-12-11T03:00:35.642Z"
+  "date": "2026-12-11",
+  "at": "2026-12-12T03:00:34.597Z"
  }
 }
