@@ -19,7 +19,7 @@
    "name": "Jason Zucker",
    "dropped": "2026-11-27",
    "hit": 1.188,
-   "checked": "2026-12-07",
+   "checked": "2026-12-13",
    "sal": 4.75
   },
   "06clb": {
@@ -31,6 +31,6 @@
   }
  },
  "total": 1.838,
- "at": "2026-12-12T10:17:15.923Z",
+ "at": "2026-12-13T10:16:35.368Z",
  "src": "Fantrax getPlayerProfile, leagueData \"Cap Hit\""
 }

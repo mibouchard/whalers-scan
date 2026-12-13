@@ -1,15 +1,21 @@
 {
- "at": "2026-12-12T10:17:19.706Z",
- "date": "2026-12-11",
+ "at": "2026-12-13T10:16:43.222Z",
+ "date": "2026-12-12",
  "late": true,
  "lateGames": [
-  "LAK@SJS"
+  "VGK@TOR",
+  "STL@DAL",
+  "WSH@COL",
+  "VAN@LAK",
+  "NSH@SEA"
  ],
- "gamesFinal": 1,
+ "gamesFinal": 5,
  "gamesPending": [],
  "candidates": [],
  "nearMisses": [
-  "Alex Nedeljkovic (SJS, 30): 10 FP, no usage signal"
+  "Nic Dowd (VGK, 36): 6.4 FP, no usage signal, 10:04 TOI",
+  "Cam Fowler (STL, 35): 6.9 FP, no usage signal, 17:36 TOI",
+  "Esa Lindell (DAL, 32): 7.7 FP, 22:54 TOI, no M badge"
  ],
  "unmatched": []
 }
