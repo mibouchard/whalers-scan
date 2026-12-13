@@ -1,14 +1,38 @@
 {
- "at": "2026-12-12T03:00:34.597Z",
- "date": "2026-12-11",
- "gamesFinal": 3,
+ "at": "2026-12-13T03:00:50.960Z",
+ "date": "2026-12-12",
+ "gamesFinal": 8,
  "gamesPending": [
-  "LAK@SJS"
+  "VGK@TOR",
+  "STL@DAL",
+  "WSH@COL",
+  "VAN@LAK",
+  "NSH@SEA"
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Gustav Forsling",
+   "team": "FLA",
+   "pos": "D",
+   "age": 30,
+   "fx": "03ecl",
+   "status": "FA",
+   "fp": 7.1,
+   "line": "1G 2A, 2 SOG, 2 hits, 0 blk",
+   "toi": "24:53",
+   "avgToi": "21:25",
+   "gpBefore": 31,
+   "reasons": [
+    "24:53 TOI",
+    "+3:28 over his 21:25 average"
+   ],
+   "why": "role change"
+  }
+ ],
  "nearMisses": [
-  "Vladimir Tarasenko (NYR, 34): 6.6 FP, 17:22 TOI, power-play point, no M badge",
-  "Vladislav Gavrikov (NYR, 31): 7.7 FP, 21:10 TOI, no M badge"
+  "Jack McBain (UTA, 26): 6.3 FP, no usage signal, 10:20 TOI",
+  "Barrett Hayton (UTA, 26): 6.7 FP, no usage signal, 13:12 TOI",
+  "Kevin Stenlund (UTA, 30): 6 FP, no usage signal, 15:15 TOI"
  ],
  "unmatched": []
 }
