@@ -1,21 +1,51 @@
 {
- "at": "2026-12-13T10:16:43.222Z",
- "date": "2026-12-12",
+ "at": "2026-12-14T10:16:24.234Z",
+ "date": "2026-12-13",
  "late": true,
  "lateGames": [
-  "VGK@TOR",
-  "STL@DAL",
-  "WSH@COL",
-  "VAN@LAK",
-  "NSH@SEA"
+  "TBL@STL"
  ],
- "gamesFinal": 5,
+ "gamesFinal": 1,
  "gamesPending": [],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Ryan McDonagh",
+   "team": "TBL",
+   "pos": "D",
+   "age": 37,
+   "fx": "01bvj",
+   "status": "FA",
+   "fp": 6.4,
+   "line": "1G 0A, 2 SOG, 1 hits, 0 blk",
+   "toi": "20:50",
+   "avgToi": "17:44",
+   "gpBefore": 31,
+   "reasons": [
+    "20:50 TOI",
+    "+3:06 over his 17:44 average"
+   ],
+   "why": "role change"
+  },
+  {
+   "name": "Gage Goncalves",
+   "team": "TBL",
+   "pos": "C",
+   "age": 25,
+   "fx": "05lwt",
+   "status": "FA",
+   "fp": 9.2,
+   "line": "1G 2A, 2 PPP, 2 SOG, 0 hits, 0 blk",
+   "toi": "15:29",
+   "avgToi": "15:34",
+   "gpBefore": 28,
+   "reasons": [
+    "power-play point"
+   ],
+   "why": "young + usage"
+  }
+ ],
  "nearMisses": [
-  "Nic Dowd (VGK, 36): 6.4 FP, no usage signal, 10:04 TOI",
-  "Cam Fowler (STL, 35): 6.9 FP, no usage signal, 17:36 TOI",
-  "Esa Lindell (DAL, 32): 7.7 FP, 22:54 TOI, no M badge"
+  "Ross Johnston (STL, 32): 6.65 FP, no usage signal, 9:15 TOI"
  ],
  "unmatched": []
 }
