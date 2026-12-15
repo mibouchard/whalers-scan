@@ -1,11 +1,15 @@
 {
- "at": "2026-12-14T03:00:42.185Z",
- "date": "2026-12-13",
- "gamesFinal": 3,
+ "at": "2026-12-15T03:00:38.420Z",
+ "date": "2026-12-14",
+ "gamesFinal": 2,
  "gamesPending": [
-  "TBL@STL"
+  "EDM@MTL",
+  "UTA@COL",
+  "VAN@SJS"
  ],
  "candidates": [],
- "nearMisses": [],
+ "nearMisses": [
+  "Uvis Balinskis (FLA, 30): 6 FP, no usage signal, 12:54 TOI"
+ ],
  "unmatched": []
 }
