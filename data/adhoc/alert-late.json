@@ -1,51 +1,15 @@
 {
- "at": "2026-12-14T10:16:24.234Z",
- "date": "2026-12-13",
+ "at": "2026-12-15T06:50:03.878Z",
+ "date": "2026-12-14",
  "late": true,
  "lateGames": [
-  "TBL@STL"
+  "EDM@MTL",
+  "UTA@COL",
+  "VAN@SJS"
  ],
- "gamesFinal": 1,
+ "gamesFinal": 3,
  "gamesPending": [],
- "candidates": [
-  {
-   "name": "Ryan McDonagh",
-   "team": "TBL",
-   "pos": "D",
-   "age": 37,
-   "fx": "01bvj",
-   "status": "FA",
-   "fp": 6.4,
-   "line": "1G 0A, 2 SOG, 1 hits, 0 blk",
-   "toi": "20:50",
-   "avgToi": "17:44",
-   "gpBefore": 31,
-   "reasons": [
-    "20:50 TOI",
-    "+3:06 over his 17:44 average"
-   ],
-   "why": "role change"
-  },
-  {
-   "name": "Gage Goncalves",
-   "team": "TBL",
-   "pos": "C",
-   "age": 25,
-   "fx": "05lwt",
-   "status": "FA",
-   "fp": 9.2,
-   "line": "1G 2A, 2 PPP, 2 SOG, 0 hits, 0 blk",
-   "toi": "15:29",
-   "avgToi": "15:34",
-   "gpBefore": 28,
-   "reasons": [
-    "power-play point"
-   ],
-   "why": "young + usage"
-  }
- ],
- "nearMisses": [
-  "Ross Johnston (STL, 32): 6.65 FP, no usage signal, 9:15 TOI"
- ],
+ "candidates": [],
+ "nearMisses": [],
  "unmatched": []
 }
