@@ -2,7 +2,7 @@
 
 Daily fantasy-hockey data for the Hartford Whalers (HFD) in the Fantrax league "The Hockey Life" (16 teams). GitHub Actions reads 16 hockey leagues, Fantrax's public league feed and the NHL API, and commits JSON files under `data/`. Scheduled reports and a dashboard read those files from `raw.githubusercontent.com`.
 
-This repository is public. It holds no secrets, tokens, cookies or logins, and none may be added: every source it reads is a public page or feed. Do not commit anything private.
+This repository is public. It holds no secrets, tokens, cookies or logins, and none may be added. Do not commit anything private. Every source it reads is a public page or feed, with one exception: since Dec 15, 2026 the Fantrax API answers only with an API key (a single-league key for The Hockey Life). The key lives in the repository secret `FANTRAX_API_KEY` (Settings > Secrets and variables > Actions), reaches the code only as an environment variable (`src/lib/fxea.js`), and is sent in the body of a POST, never in a URL, a file or a log. To run a tool on your own machine, set `FANTRAX_API_KEY` in your shell first.
 
 ## What runs when
 

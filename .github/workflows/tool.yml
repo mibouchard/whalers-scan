@@ -30,6 +30,8 @@ jobs:
       # inputs only ever reach the shell through the environment, never by being pasted into a command
       TOOL: ${{ github.event.inputs.tool }}
       ARGS: ${{ github.event.inputs.args }}
+      # Fantrax answers no call without an API key (since Dec 15, 2026). Repository secret; never in a file.
+      FANTRAX_API_KEY: ${{ secrets.FANTRAX_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - name: Check the tool name
