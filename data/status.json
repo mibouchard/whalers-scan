@@ -1,52 +1,37 @@
 {
  "d": "2026-12-16",
- "at": "2026-12-16T10:15:38.693Z",
+ "at": "2026-12-16T16:41:08.250Z",
  "mode": "full",
  "status": {
-  "AHL": "carried 2026-12-15",
-  "ECHL": "carried 2026-12-15",
-  "OHL": "carried 2026-12-15",
-  "WHL": "carried 2026-12-15",
-  "QMJHL": "carried 2026-12-15",
-  "USHL": "carried 2026-12-15",
-  "Liiga": "carried 2026-12-15",
-  "KHL": "carried 2026-12-15",
-  "VHL": "carried 2026-12-15",
-  "MHL": "carried 2026-12-15",
-  "SHL": "carried 2026-12-15",
-  "Allsvenskan": "carried 2026-12-15",
-  "J20": "carried 2026-12-15",
-  "NCAA": "carried 2026-12-15",
-  "Czech": "carried 2026-12-15",
-  "NHL": "carried 2026-12-15"
+  "AHL": "ok",
+  "ECHL": "ok",
+  "OHL": "ok",
+  "WHL": "ok",
+  "QMJHL": "ok",
+  "USHL": "ok",
+  "Liiga": "ok",
+  "KHL": "ok",
+  "VHL": "ok",
+  "MHL": "ok",
+  "SHL": "ok",
+  "Allsvenskan": "ok",
+  "J20": "ok",
+  "NCAA": "ok",
+  "Czech": "ok",
+  "NHL": "ok"
  },
- "errors": {
-  "Fantrax": "player pool / rosters: Cannot convert undefined or null to object; getLeagueInfo: no playerInfo in the response",
-  "AHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "ECHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "OHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "WHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "QMJHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "USHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "Liiga": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "KHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "VHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "MHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "SHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "Allsvenskan": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "J20": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "NCAA": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "Czech": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object",
-  "NHL": "Fantrax player pool unavailable: ERR Cannot convert undefined or null to object"
- },
+ "errors": {},
  "fantrax": {
-  "rosters": "ERR Cannot convert undefined or null to object",
-  "leagueInfo": "ERR no playerInfo in the response"
+  "rosters": "ok",
+  "period": 12,
+  "ownPeriod": 13,
+  "nextPeriod": "ok",
+  "leagueInfo": "ok"
  },
  "stale": {
-  "KHL": "no change in games played over the last 9 daily points (since 2026-12-07): the site may be serving old numbers",
-  "SHL": "no change in games played over the last 10 daily points (since 2026-12-06): the site may be serving old numbers",
-  "Czech": "no change in games played over the last 7 daily points (since 2026-12-09): the site may be serving old numbers"
+  "SHL": "no change in games played over the last 11 daily points (since 2026-12-06): the site may be serving old numbers",
+  "Allsvenskan": "no change in games played over the last 4 daily points (since 2026-12-13): the site may be serving old numbers",
+  "Czech": "no change in games played over the last 8 daily points (since 2026-12-09): the site may be serving old numbers"
  },
  "subset": []
 }
