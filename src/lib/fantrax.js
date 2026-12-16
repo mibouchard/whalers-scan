@@ -1,23 +1,24 @@
-// Fantrax public feed (https://www.fantrax.com/fxea/general/...) for The Hockey Life, plus the league's roster and cap rules.
-// No login, no cookies, no secrets: these endpoints are public for a public league.
+// Fantrax API (https://www.fantrax.com/fxea/general/...) for The Hockey Life, plus the league's roster and cap rules.
+// Every call goes through src/lib/fxea.js, which adds the API key from the FANTRAX_API_KEY environment variable
+// (a repository secret; never in this public repo). No login and no cookies.
 //
 // The period rule: a claim, drop or lineup move made this week only shows in next period's roster. So ownership, counts,
 // cap and "next week" questions use period N+1 (falling back to N at the end of the season or if the fetch fails);
 // scoring a game that was already played uses the period in effect when it was played (periodForDate).
 import '../env.js';
 import { LEAGUE_ID, TEAM_ID, CAP, DEAD_CAP, TEAMS, LIMITS, short, torontoInstant, isDate } from './config.js';
-import { getJSONr, errText } from './util.js';
+import { errText } from './util.js';
+import { fxea } from './fxea.js';
 import { fxDisplay } from './names.js';
 
-const B = 'https://www.fantrax.com/fxea/general/';
-export const getLeagueInfo = () => getJSONr(`${B}getLeagueInfo?leagueId=${LEAGUE_ID}`);
-export const getPlayerIds = () => getJSONr(`${B}getPlayerIds?sport=NHL`);
-export const getAdp = () => getJSONr(`${B}getAdp?sport=NHL`);
-export const getStandings = () => getJSONr(`${B}getStandings?leagueId=${LEAGUE_ID}`);
-export const getMatchupScores = period => getJSONr(`${B}getMatchupScores?leagueId=${LEAGUE_ID}${period ? '&period=' + period : ''}`);
-export const getDraftPicks = () => getJSONr(`${B}getDraftPicks?leagueId=${LEAGUE_ID}`);
+export const getLeagueInfo = () => fxea('getLeagueInfo', { leagueId: LEAGUE_ID });
+export const getPlayerIds = () => fxea('getPlayerIds', { sport: 'NHL' });
+export const getAdp = () => fxea('getAdp', { sport: 'NHL' });
+export const getStandings = () => fxea('getStandings', { leagueId: LEAGUE_ID });
+export const getMatchupScores = period => fxea('getMatchupScores', { leagueId: LEAGUE_ID, period: period || undefined });
+export const getDraftPicks = () => fxea('getDraftPicks', { leagueId: LEAGUE_ID });
 export async function getRosters(period) {
-  const j = await getJSONr(`${B}getTeamRosters?leagueId=${LEAGUE_ID}${period ? '&period=' + period : ''}`);
+  const j = await fxea('getTeamRosters', { leagueId: LEAGUE_ID, period: period || undefined });
   if (!j || !j.rosters) throw new Error('getTeamRosters: no rosters in the response');
   return j;
 }

@@ -26,7 +26,7 @@ window.WS = (() => {
   // to the current period. Anything that had to fall back is said in fx.notes. opts.period pins one period instead.
   async function fantrax(opts = {}) {
     if (WS._fx && !opts.period && !opts.fresh) return WS._fx;
-    const ids = await J('https://www.fantrax.com/fxea/general/getPlayerIds?sport=NHL');
+    const ids = await LIB.fxea('getPlayerIds', { sport: 'NHL' });
     const pool = {}, rus = {}, rusOrd = {}, lastTeam = {}, byId = {};
     for (const p of Object.values(ids)) {
       const i = (p.name || '').indexOf(', '); const last = i < 0 ? (p.name || '') : p.name.slice(0, i), first = i < 0 ? '' : p.name.slice(i + 2);
@@ -37,13 +37,15 @@ window.WS = (() => {
       (rusOrd[rusOrderedKey(first, last)] = rusOrd[rusOrderedKey(first, last)] || []).push(c);
       if (c[1] && c[1] !== '(N/A)') (lastTeam[lastTeamKey(last, c[1])] = lastTeam[lastTeamKey(last, c[1])] || []).push([...c, fold(first)[0] || '']);
     }
-    const base = 'https://www.fantrax.com/fxea/general/getTeamRosters?leagueId=' + LEAGUE;
-    const ro = await J(base + (opts.period ? '&period=' + opts.period : ''));
+    // LIB.fxea (src/lib/fxea.js) adds the API key every Fantrax call needs since Dec 15, 2026
+    const rosters = period => LIB.fxea('getTeamRosters', { leagueId: LEAGUE, period: period || undefined });
+    const ro = await rosters(opts.period);
+    if (!ro || !ro.rosters) throw new Error('getTeamRosters: no rosters in the response');
     const read = x => { const own = {}; for (const [tid, t] of Object.entries(x.rosters)) for (const it of t.rosterItems) own[it.id] = [LIB.TEAMS[tid] || t.teamName, it.status]; return own; };
     let own = read(ro), ownPeriod = ro.period; const notes = [];
     if (!opts.period) {
       try {
-        const nx = await J(base + '&period=' + ((ro.period || 0) + 1));
+        const nx = await rosters((ro.period || 0) + 1);
         if (nx && nx.rosters && nx.period === (ro.period || 0) + 1) { own = read(nx); ownPeriod = nx.period; }
         else notes.push('Fantrax has no period ' + ((ro.period || 0) + 1) + ' rosters: ownership is from period ' + ro.period);
       } catch (e) { notes.push('next-period rosters failed (' + e.message + '): ownership is from period ' + ro.period + ', so this week\'s claims are missing'); }

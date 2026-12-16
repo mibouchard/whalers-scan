@@ -8,6 +8,7 @@ import { DOMParser } from 'linkedom';
 import { ROOT, LEAGUE_ID, TEAMS, NHL_TEAMS } from './lib/config.js';
 import * as NAMES from './lib/names.js';
 import { retry, sleep } from './lib/util.js';
+import { fxea } from './lib/fxea.js';
 
 const STATE = process.env.WS_STATE_DIR || path.join(ROOT, 'state'); // WS_STATE_DIR: tests point this at a temp folder
 // keys that are only same-day caches: kept in memory, never written to the repo
@@ -65,7 +66,7 @@ export { realFetch };
 
 // The engine is a classic script: it reads the shared helpers from window.WS_LIB (one name normaliser, one team map).
 export function loadEngine() {
-  globalThis.WS_LIB = { ...NAMES, retry, LEAGUE_ID, TEAMS, NHL_TEAMS };
+  globalThis.WS_LIB = { ...NAMES, retry, fxea, LEAGUE_ID, TEAMS, NHL_TEAMS };
   const src = fs.readFileSync(path.join(ROOT, 'engine', 'engine.js'), 'utf8');
   vm.runInThisContext(src, { filename: 'engine.js' });
   return globalThis.WS;
