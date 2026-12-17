@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readJSON } from './config.js';
-import { nhlReportRows } from './util.js';
+import { nhlReportRows, nhlReportFilter } from './util.js';
 
 export const CHUNKS = 8;
 // Which careers file holds a Fantrax id: the sum of its character codes, modulo CHUNKS (the page does the same sum).
@@ -30,7 +30,7 @@ export function boxNid() {
 const REST = 'https://api.nhle.com/stats/rest/en/';
 // extra: one more filter for the NHL report, e.g. "isRookie='1'"
 export async function report(kind, season, extra) {
-  try { return await nhlReportRows(`${REST}${kind}?cayenneExp=${encodeURIComponent(`seasonId=${season} and gameTypeId=2${extra ? ' and ' + extra : ''}`)}`); }
+  try { return await nhlReportRows(`${REST}${kind}?cayenneExp=${encodeURIComponent(nhlReportFilter(season, extra))}`); }
   catch (e) { throw new Error(`${kind} ${season}: ${e.message}`); }
 }
 // The same player can have one row per club in a season: add them up per player id

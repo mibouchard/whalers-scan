@@ -10,7 +10,7 @@ const { skaterFP, goalieFP, gameLogFP } = await import('../src/lib/scoring.js');
 const { capOf, counts, rosterWarnings, periodForDate, periodDates, diffMoves, freeMap, namer } = await import('../src/lib/fantrax.js');
 const { makeMatcher, nameKey } = await import('../src/lib/names.js');
 const { rowsFromGame } = await import('../src/lib/nhl.js');
-const { retry, withDeadline, nhlReportRows } = await import('../src/lib/util.js');
+const { retry, withDeadline, nhlReportRows, nhlReportFilter } = await import('../src/lib/util.js');
 const { plan } = await import('../src/ci/guard.js');
 const { mergeByUuid, parseBirth, rosterBirths } = await import('../src/leagues.js');
 const { parseHTML } = await import('../src/env.js');
@@ -115,7 +115,13 @@ test('NHL stats reports are read in pages of 100, and a short or doubled read fa
   const feed = rows => async u => { asked.push(u); const q = new URL(u).searchParams; const start = +q.get('start') || 0; return { data: rows.slice(start, start + 100), total: rows.length }; };
   const got = await nhlReportRows('https://api.nhle.com/stats/rest/en/skater/summary?cayenneExp=x', feed(all));
   assert.equal(got.length, 789); assert.equal(asked.length, 8);
-  assert.ok(asked.every(u => /limit=100&start=\d+&sort=playerId/.test(u)) && !asked.some(u => u.includes('limit=-1')));
+  assert.ok(asked.every(u => /start=\d+&limit=100$/.test(u)) && !asked.some(u => u.includes('limit=-1')));
+  // the only request shape the reports accept since Dec 17, 2026 (anything else: 400 "Unsupported request")
+  const q0 = new URL(asked[0]).searchParams;
+  assert.equal(q0.get('isAggregate'), 'false'); assert.equal(q0.get('isGame'), 'false');
+  assert.deepEqual(JSON.parse(q0.get('sort')), [{ property: 'playerId', direction: 'ASC' }]);
+  assert.equal(nhlReportFilter('20262027'), 'gameTypeId=2 and seasonId<=20262027 and seasonId>=20262027');
+  assert.equal(nhlReportFilter('20262027', "isRookie='1'"), 'gameTypeId=2 and isRookie="1" and seasonId<=20262027 and seasonId>=20262027');
   assert.equal((await nhlReportRows('https://x/y/goalie/summary?cayenneExp=x', feed(all.slice(0, 79)))).length, 79);
   assert.deepEqual(await nhlReportRows('https://x/y/z?cayenneExp=x', feed([])), []);
   // a page that comes back short of the feed's own total is an error, never a full result
@@ -123,7 +129,8 @@ test('NHL stats reports are read in pages of 100, and a short or doubled read fa
   await assert.rejects(nhlReportRows('https://x/y/skater/summary?cayenneExp=x', short), /short read, 100 of 789/);
   const twice = async u => ({ data: all.slice(0, 100), total: 200 });
   await assert.rejects(nhlReportRows('https://x/y/skater/summary?cayenneExp=x', twice), /came back twice/);
-  await assert.rejects(nhlReportRows('https://x/y/skater/summary?cayenneExp=x', async () => ({ message: 'error' })), /no data/);
+  await assert.rejects(nhlReportRows('https://x/y/skater/summary?cayenneExp=x', async () => ({ message: 'Unsupported request (SEASON)' })), /Unsupported request \(SEASON\)/);
+  await assert.rejects(nhlReportRows('https://x/y/skater/summary?cayenneExp=x', async () => ({})), /no data/);
 });
 test('workflow guard: skip, retry or full', () => {
   const now = new Date('2026-10-07T09:47:00Z'); const ok = Object.fromEntries(['form', 'pool', 'league', 'box', 'stats', 'alertLate', 'fawatch', 'draftees', 'draft', 'week', 'edge'].map(s => [s, 'ok']));
