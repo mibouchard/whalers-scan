@@ -1,6 +1,6 @@
 {
- "d": "2026-12-16",
- "at": "2026-12-16T16:41:08.250Z",
+ "d": "2026-12-17",
+ "at": "2026-12-17T10:15:29.321Z",
  "mode": "full",
  "status": {
   "AHL": "ok",
@@ -29,9 +29,7 @@
   "leagueInfo": "ok"
  },
  "stale": {
-  "SHL": "no change in games played over the last 11 daily points (since 2026-12-06): the site may be serving old numbers",
-  "Allsvenskan": "no change in games played over the last 4 daily points (since 2026-12-13): the site may be serving old numbers",
-  "Czech": "no change in games played over the last 8 daily points (since 2026-12-09): the site may be serving old numbers"
+  "SHL": "no change in games played over the last 12 daily points (since 2026-12-06): the site may be serving old numbers"
  },
  "subset": []
 }

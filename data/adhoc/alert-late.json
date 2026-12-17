@@ -1,66 +1,18 @@
 {
- "at": "2026-12-16T16:43:19.186Z",
- "date": "2026-12-15",
+ "at": "2026-12-17T10:17:09.636Z",
+ "date": "2026-12-16",
  "late": true,
  "lateGames": [
-  "FLA@BOS",
-  "CGY@BUF",
-  "NYR@NJD",
-  "TBL@PIT",
-  "CAR@CBJ",
-  "LAK@DET",
-  "WPG@STL",
-  "SEA@NSH",
-  "TOR@MIN",
-  "NYI@UTA",
-  "WSH@DAL"
+  "NYR@PHI",
+  "NYI@COL",
+  "VAN@ANA",
+  "SJS@VGK"
  ],
- "gamesFinal": 11,
+ "gamesFinal": 4,
  "gamesPending": [],
- "candidates": [
-  {
-   "name": "Philipp Grubauer",
-   "team": "SEA",
-   "pos": "G",
-   "age": 35,
-   "fx": "01zs7",
-   "status": "FA",
-   "fp": 10.5,
-   "line": "W, 30 saves on 32",
-   "toi": null,
-   "avgToi": null,
-   "gpBefore": 16,
-   "reasons": [
-    "2 starts in his team's last 3 games"
-   ],
-   "why": "role change"
-  },
-  {
-   "name": "Ryan Hartman",
-   "team": "MIN",
-   "pos": "R",
-   "age": 32,
-   "fx": "02ytx",
-   "status": "FA",
-   "fp": 7.9,
-   "line": "2G 0A, 7 SOG, 1 hits, 0 blk",
-   "toi": "17:39",
-   "avgToi": "13:39",
-   "gpBefore": 35,
-   "reasons": [
-    "17:39 TOI",
-    "+4:00 over his 13:39 average"
-   ],
-   "why": "role change"
-  }
- ],
+ "candidates": [],
  "nearMisses": [
-  "Yegor Sharangovich (CGY, 28): 6.1 FP, 17:44 TOI, no M badge",
-  "Josh Norris (BUF, 27): 7.2 FP, no usage signal, 14:08 TOI",
-  "Jason Zucker (BUF, 34): 7.5 FP, no usage signal, 11:59 TOI",
-  "Jaccob Slavin (CAR, 32): 6.7 FP, 21:28 TOI, no M badge",
-  "Jordan Eberle (SEA, 36): 13.6 FP, no usage signal, 15:56 TOI",
-  "Bobby McMann (SEA, 30): 6.6 FP, no usage signal, 15:33 TOI"
+  "Nicolas Roy (COL, 29): 13.8 FP, power-play point, 11:48 TOI, no M badge"
  ],
  "unmatched": []
 }
