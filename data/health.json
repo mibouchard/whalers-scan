@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:04:30.820Z",
+ "at": "2026-12-17T16:33:00.808Z",
  "d": "2026-12-17",
  "mode": "retry",
  "steps": {
@@ -8,7 +8,7 @@
   "pool": "ok",
   "league": "ok",
   "box": "ok",
-  "stats": "ERR: goalie/summary 20262027: 400 https://api.nhle.com/stats/rest/en/goalie/summary",
+  "stats": "ok",
   "alertLate": "ok",
   "fawatch": "ok",
   "draftees": "ok",
