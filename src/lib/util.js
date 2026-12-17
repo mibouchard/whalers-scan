@@ -40,12 +40,21 @@ export const getJSONr = (u, o) => retry(() => getJSON(u, o), 3);
 // asked (limit=-1 no longer returns everyone); the answer's "total" still gives the true row count. Read a report in
 // pages of 100, in one fixed order, and treat a short or doubled read as a failure, so that a part of a report is never
 // used as if it were the whole of it (data/fo/season.json held 100 skaters of 780 for six days while its step said ok).
-//   url: the report's address with its cayenneExp filter and no limit, start or sort
+//   url: the report's address with its cayenneExp filter (nhlReportFilter) and no limit, start or sort
+// Since Dec 17, 2026 the reports answer 400 "Unsupported request (...)" to anything but the request shape the NHL's own
+// stats pages send: isAggregate and isGame given, sort as a JSON list, and the filter in one fixed order (game type,
+// then any extra condition with its value in double quotes, then the season as a range). The old shape
+// ("seasonId=20262027 and gameTypeId=2", sort=playerId) failed step stats on every run that day.
+export const NHL_REPORT_SORT = '[{"property":"playerId","direction":"ASC"}]';
+//   season: '20262027'; extra: one more condition, e.g. 'isRookie="1"' (single quotes are turned into double quotes)
+export const nhlReportFilter = (season, extra) =>
+  `gameTypeId=2${extra ? ' and ' + String(extra).replace(/'/g, '"') : ''} and seasonId<=${season} and seasonId>=${season}`;
 export async function nhlReportRows(url, get = getJSONr) {
   const sep = url.includes('?') ? '&' : '?'; const what = String(url).split('?')[0].split('/').slice(-2).join('/');
   const rows = []; let total = null;
   for (let start = 0; total === null || start < total; start += 100) {
-    const j = await get(`${url}${sep}limit=100&start=${start}&sort=playerId`);
+    const j = await get(`${url}${sep}isAggregate=false&isGame=false&sort=${encodeURIComponent(NHL_REPORT_SORT)}&start=${start}&limit=100`);
+    if (j && !Array.isArray(j.data) && j.message) throw new Error(`NHL report ${what}: ${j.message}`);
     if (!Array.isArray(j?.data)) throw new Error(`NHL report ${what}: no data`);
     rows.push(...j.data);
     if (typeof j.total === 'number') total = j.total; else if (j.data.length < 100) total = rows.length;
