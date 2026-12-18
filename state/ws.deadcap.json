@@ -5,21 +5,21 @@
    "name": "David Jiricek",
    "dropped": "2026-11-07",
    "hit": 0.375,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "sal": 1.5
   },
   "04zp2": {
    "name": "Drew Helleson",
    "dropped": "2026-11-09",
    "hit": 0.275,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "sal": 1.1
   },
   "01zt0": {
    "name": "Jason Zucker",
    "dropped": "2026-11-27",
    "hit": 1.188,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "sal": 4.75
   },
   "06clb": {
@@ -33,18 +33,18 @@
    "name": "Kieron Walton",
    "dropped": "2026-12-17",
    "hit": 0.239,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "sal": 0.956
   },
   "031og": {
    "name": "Tyler Bertuzzi",
    "dropped": "2026-12-17",
    "hit": 1.375,
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "sal": 5.5
   }
  },
  "total": 3.452,
- "at": "2026-12-17T10:16:56.913Z",
+ "at": "2026-12-18T10:16:30.437Z",
  "src": "Fantrax getPlayerProfile, leagueData \"Cap Hit\""
 }

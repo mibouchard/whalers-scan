@@ -1,18 +1,15 @@
 {
- "at": "2026-12-17T10:17:09.636Z",
- "date": "2026-12-16",
+ "at": "2026-12-18T10:16:34.850Z",
+ "date": "2026-12-17",
  "late": true,
  "lateGames": [
-  "NYR@PHI",
-  "NYI@COL",
-  "VAN@ANA",
-  "SJS@VGK"
+  "TOR@NJD",
+  "DAL@EDM",
+  "CAR@UTA"
  ],
- "gamesFinal": 4,
+ "gamesFinal": 3,
  "gamesPending": [],
  "candidates": [],
- "nearMisses": [
-  "Nicolas Roy (COL, 29): 13.8 FP, power-play point, 11:48 TOI, no M badge"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
