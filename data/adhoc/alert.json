@@ -1,14 +1,15 @@
 {
- "at": "2026-12-17T03:00:44.949Z",
- "date": "2026-12-16",
- "gamesFinal": 0,
+ "at": "2026-12-18T03:00:37.766Z",
+ "date": "2026-12-17",
+ "gamesFinal": 5,
  "gamesPending": [
-  "NYR@PHI",
-  "NYI@COL",
-  "VAN@ANA",
-  "SJS@VGK"
+  "TOR@NJD",
+  "DAL@EDM",
+  "CAR@UTA"
  ],
  "candidates": [],
- "nearMisses": [],
+ "nearMisses": [
+  "Alexey Toropchenko (STL, 27): 8.5 FP, no usage signal, 14:30 TOI"
+ ],
  "unmatched": []
 }
