@@ -1,15 +1,20 @@
 {
- "at": "2026-12-18T03:00:37.766Z",
- "date": "2026-12-17",
- "gamesFinal": 5,
+ "at": "2026-12-19T03:00:48.447Z",
+ "date": "2026-12-18",
+ "gamesFinal": 4,
  "gamesPending": [
-  "TOR@NJD",
-  "DAL@EDM",
-  "CAR@UTA"
+  "MTL@BUF",
+  "ANA@MIN",
+  "CAR@COL",
+  "NYI@VGK"
  ],
  "candidates": [],
  "nearMisses": [
-  "Alexey Toropchenko (STL, 27): 8.5 FP, no usage signal, 14:30 TOI"
+  "Teuvo Teravainen (CHI, 32): 6.8 FP, 16:04 TOI, power-play point, no M badge",
+  "Wyatt Kaiser (CHI, 24): 6.45 FP, no usage signal, 15:02 TOI",
+  "Keegan Kolesar (DET, 29): 6 FP, +3:59 over his 10:39 average, 14:38 TOI, no M badge",
+  "Christian Dvorak (PHI, 30): 6.3 FP, no usage signal, 13:47 TOI",
+  "Jordan Eberle (SEA, 36): 10.6 FP, 17:12 TOI, power-play point, no M badge"
  ],
  "unmatched": []
 }
