@@ -1,15 +1,36 @@
 {
- "at": "2026-12-18T10:16:34.850Z",
- "date": "2026-12-17",
+ "at": "2026-12-19T10:17:25.829Z",
+ "date": "2026-12-18",
  "late": true,
  "lateGames": [
-  "TOR@NJD",
-  "DAL@EDM",
-  "CAR@UTA"
+  "MTL@BUF",
+  "ANA@MIN",
+  "CAR@COL",
+  "NYI@VGK"
  ],
- "gamesFinal": 3,
+ "gamesFinal": 4,
  "gamesPending": [],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Ryan Hartman",
+   "team": "MIN",
+   "pos": "R",
+   "age": 32,
+   "fx": "02ytx",
+   "status": "FA",
+   "fp": 8.5,
+   "line": "1G 1A, 2 PPP, 7 SOG, 2 hits, 2 blk",
+   "toi": "17:07",
+   "avgToi": "13:45",
+   "gpBefore": 36,
+   "reasons": [
+    "17:07 TOI",
+    "power-play point",
+    "+3:22 over his 13:45 average"
+   ],
+   "why": "role change"
+  }
+ ],
  "nearMisses": [],
  "unmatched": []
 }
