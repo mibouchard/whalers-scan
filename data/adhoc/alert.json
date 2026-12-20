@@ -1,20 +1,17 @@
 {
- "at": "2026-12-19T03:00:48.447Z",
- "date": "2026-12-18",
- "gamesFinal": 4,
+ "at": "2026-12-20T03:00:54.296Z",
+ "date": "2026-12-19",
+ "gamesFinal": 7,
  "gamesPending": [
-  "MTL@BUF",
-  "ANA@MIN",
-  "CAR@COL",
-  "NYI@VGK"
+  "LAK@CBJ",
+  "SJS@VAN"
  ],
  "candidates": [],
  "nearMisses": [
-  "Teuvo Teravainen (CHI, 32): 6.8 FP, 16:04 TOI, power-play point, no M badge",
-  "Wyatt Kaiser (CHI, 24): 6.45 FP, no usage signal, 15:02 TOI",
-  "Keegan Kolesar (DET, 29): 6 FP, +3:59 over his 10:39 average, 14:38 TOI, no M badge",
-  "Christian Dvorak (PHI, 30): 6.3 FP, no usage signal, 13:47 TOI",
-  "Jordan Eberle (SEA, 36): 10.6 FP, 17:12 TOI, power-play point, no M badge"
+  "John Marino (UTA, 29): 7.3 FP, no usage signal, 16:38 TOI",
+  "Victor Hedman (TBL, 36): 8 FP, no usage signal, 11:48 TOI",
+  "Alex Iafallo (WPG, 32): 8 FP, no usage signal, 15:11 TOI",
+  "Dylan Samberg (WPG, 27): 6.4 FP, 21:21 TOI, no M badge"
  ],
  "unmatched": []
 }
