@@ -1,36 +1,35 @@
 {
- "at": "2026-12-19T10:17:25.829Z",
- "date": "2026-12-18",
+ "at": "2026-12-20T10:17:16.102Z",
+ "date": "2026-12-19",
  "late": true,
  "lateGames": [
-  "MTL@BUF",
-  "ANA@MIN",
-  "CAR@COL",
-  "NYI@VGK"
+  "LAK@CBJ",
+  "SJS@VAN"
  ],
- "gamesFinal": 4,
+ "gamesFinal": 2,
  "gamesPending": [],
  "candidates": [
   {
-   "name": "Ryan Hartman",
-   "team": "MIN",
+   "name": "Valeri Nichushkin",
+   "team": "CBJ",
    "pos": "R",
-   "age": 32,
-   "fx": "02ytx",
+   "age": 31,
+   "fx": "02ybl",
    "status": "FA",
-   "fp": 8.5,
-   "line": "1G 1A, 2 PPP, 7 SOG, 2 hits, 2 blk",
-   "toi": "17:07",
-   "avgToi": "13:45",
-   "gpBefore": 36,
+   "fp": 10.2,
+   "line": "0G 4A, 4 SOG, 3 hits, 1 blk",
+   "toi": "21:29",
+   "avgToi": "17:52",
+   "gpBefore": 33,
    "reasons": [
-    "17:07 TOI",
-    "power-play point",
-    "+3:22 over his 13:45 average"
+    "21:29 TOI",
+    "+3:37 over his 17:52 average"
    ],
    "why": "role change"
   }
  ],
- "nearMisses": [],
+ "nearMisses": [
+  "Alex Nedeljkovic (SJS, 30): 10.5 FP, no usage signal"
+ ],
  "unmatched": []
 }
