@@ -1,17 +1,16 @@
 {
- "at": "2026-12-20T03:00:54.296Z",
- "date": "2026-12-19",
- "gamesFinal": 7,
+ "at": "2026-12-21T03:00:40.263Z",
+ "date": "2026-12-20",
+ "gamesFinal": 8,
  "gamesPending": [
-  "LAK@CBJ",
-  "SJS@VAN"
+  "SEA@COL"
  ],
  "candidates": [],
  "nearMisses": [
-  "John Marino (UTA, 29): 7.3 FP, no usage signal, 16:38 TOI",
-  "Victor Hedman (TBL, 36): 8 FP, no usage signal, 11:48 TOI",
-  "Alex Iafallo (WPG, 32): 8 FP, no usage signal, 15:11 TOI",
-  "Dylan Samberg (WPG, 27): 6.4 FP, 21:21 TOI, no M badge"
+  "Noah Cates (PHI, 27): 9.3 FP, no usage signal, 13:03 TOI",
+  "Andrew Copp (DET, 32): 6.1 FP, 20:35 TOI, power-play point, no M badge",
+  "Colin Blackwell (DAL, 33): 6.5 FP, +3:10 over his 10:11 average, 13:21 TOI, no M badge",
+  "Jean-Gabriel Pageau (NYI, 34): 6 FP, no usage signal, 15:07 TOI"
  ],
  "unmatched": []
 }
