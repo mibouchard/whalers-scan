@@ -1,35 +1,13 @@
 {
- "at": "2026-12-20T10:17:16.102Z",
- "date": "2026-12-19",
+ "at": "2026-12-21T10:16:42.729Z",
+ "date": "2026-12-20",
  "late": true,
  "lateGames": [
-  "LAK@CBJ",
-  "SJS@VAN"
+  "SEA@COL"
  ],
- "gamesFinal": 2,
+ "gamesFinal": 1,
  "gamesPending": [],
- "candidates": [
-  {
-   "name": "Valeri Nichushkin",
-   "team": "CBJ",
-   "pos": "R",
-   "age": 31,
-   "fx": "02ybl",
-   "status": "FA",
-   "fp": 10.2,
-   "line": "0G 4A, 4 SOG, 3 hits, 1 blk",
-   "toi": "21:29",
-   "avgToi": "17:52",
-   "gpBefore": 33,
-   "reasons": [
-    "21:29 TOI",
-    "+3:37 over his 17:52 average"
-   ],
-   "why": "role change"
-  }
- ],
- "nearMisses": [
-  "Alex Nedeljkovic (SJS, 30): 10.5 FP, no usage signal"
- ],
+ "candidates": [],
+ "nearMisses": [],
  "unmatched": []
 }

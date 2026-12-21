@@ -1,390 +1,408 @@
 {
- "at": "2026-12-20T10:18:20.279Z",
- "week": "2026-12-14",
- "period": 12,
+ "at": "2026-12-21T10:17:47.600Z",
+ "week": "2026-12-21",
+ "period": 13,
  "scoring": "G 3, A 2, PPP 1, SHG 2, GWG 1, +/- 0.5, BLK 0.2, HIT 0.2, PIM 0.25, SOG 0.1; G: W 5, SO 5, SV 0.25, GA -1",
  "hitsBlocks": "included",
  "games": {
-  "BUF": 4,
-  "OTT": 3,
-  "FLA": 3,
-  "PHI": 4,
-  "EDM": 4,
-  "MTL": 3,
-  "UTA": 4,
-  "COL": 4,
-  "VAN": 3,
-  "SJS": 3,
-  "BOS": 4,
-  "CGY": 3,
-  "NYR": 4,
-  "NJD": 4,
-  "TBL": 4,
-  "PIT": 3,
-  "CAR": 3,
-  "CBJ": 3,
-  "LAK": 4,
-  "DET": 4,
-  "WPG": 3,
-  "STL": 3,
-  "SEA": 4,
-  "NSH": 3,
+  "WSH": 2,
   "TOR": 3,
-  "MIN": 3,
-  "NYI": 4,
-  "WSH": 3,
-  "DAL": 4,
-  "ANA": 3,
-  "VGK": 2,
-  "CHI": 2
+  "STL": 3,
+  "FLA": 2,
+  "CBJ": 4,
+  "PHI": 2,
+  "UTA": 2,
+  "VAN": 2,
+  "CAR": 2,
+  "VGK": 3,
+  "TBL": 2,
+  "BOS": 3,
+  "NYI": 3,
+  "NJD": 3,
+  "NYR": 2,
+  "BUF": 2,
+  "PIT": 2,
+  "MTL": 3,
+  "DET": 2,
+  "WPG": 2,
+  "NSH": 2,
+  "CGY": 2,
+  "DAL": 2,
+  "LAK": 2,
+  "MIN": 2,
+  "ANA": 2,
+  "SJS": 2,
+  "SEA": 1,
+  "CHI": 1,
+  "EDM": 1,
+  "OTT": 1,
+  "COL": 1
  },
  "byDay": {
-  "BUF": [
-   "12-14",
-   "12-15",
-   "12-18",
-   "12-20"
-  ],
-  "OTT": [
-   "12-14",
-   "12-18",
-   "12-20"
-  ],
-  "FLA": [
-   "12-14",
-   "12-15",
-   "12-19"
-  ],
-  "PHI": [
-   "12-14",
-   "12-16",
-   "12-18",
-   "12-20"
-  ],
-  "EDM": [
-   "12-14",
-   "12-17",
-   "12-19",
-   "12-20"
-  ],
-  "MTL": [
-   "12-14",
-   "12-18",
-   "12-19"
-  ],
-  "UTA": [
-   "12-14",
-   "12-15",
-   "12-17",
-   "12-19"
-  ],
-  "COL": [
-   "12-14",
-   "12-16",
-   "12-18",
-   "12-20"
-  ],
-  "VAN": [
-   "12-14",
-   "12-16",
-   "12-19"
-  ],
-  "SJS": [
-   "12-14",
-   "12-16",
-   "12-19"
-  ],
-  "BOS": [
-   "12-15",
-   "12-17",
-   "12-19",
-   "12-20"
-  ],
-  "CGY": [
-   "12-15",
-   "12-17",
-   "12-19"
-  ],
-  "NYR": [
-   "12-15",
-   "12-16",
-   "12-18",
-   "12-20"
-  ],
-  "NJD": [
-   "12-15",
-   "12-17",
-   "12-19",
-   "12-20"
-  ],
-  "TBL": [
-   "12-15",
-   "12-17",
-   "12-19",
-   "12-20"
-  ],
-  "PIT": [
-   "12-15",
-   "12-17",
-   "12-18"
-  ],
-  "CAR": [
-   "12-15",
-   "12-17",
-   "12-18"
-  ],
-  "CBJ": [
-   "12-15",
-   "12-17",
-   "12-19"
-  ],
-  "LAK": [
-   "12-15",
-   "12-17",
-   "12-19",
-   "12-20"
-  ],
-  "DET": [
-   "12-15",
-   "12-17",
-   "12-18",
-   "12-20"
-  ],
-  "WPG": [
-   "12-15",
-   "12-19",
-   "12-20"
-  ],
-  "STL": [
-   "12-15",
-   "12-17",
-   "12-19"
-  ],
-  "SEA": [
-   "12-15",
-   "12-17",
-   "12-18",
-   "12-20"
-  ],
-  "NSH": [
-   "12-15",
-   "12-18",
-   "12-20"
+  "WSH": [
+   "12-21",
+   "12-26"
   ],
   "TOR": [
-   "12-15",
-   "12-17",
-   "12-19"
+   "12-21",
+   "12-22",
+   "12-26"
   ],
-  "MIN": [
-   "12-15",
-   "12-18",
-   "12-19"
+  "STL": [
+   "12-21",
+   "12-22",
+   "12-27"
   ],
-  "NYI": [
-   "12-15",
-   "12-16",
-   "12-18",
-   "12-20"
+  "FLA": [
+   "12-21",
+   "12-26"
   ],
-  "WSH": [
-   "12-15",
-   "12-17",
-   "12-19"
+  "CBJ": [
+   "12-21",
+   "12-22",
+   "12-26",
+   "12-27"
   ],
-  "DAL": [
-   "12-15",
-   "12-17",
-   "12-19",
-   "12-20"
+  "PHI": [
+   "12-21",
+   "12-27"
   ],
-  "ANA": [
-   "12-16",
-   "12-18",
-   "12-20"
+  "UTA": [
+   "12-21",
+   "12-26"
+  ],
+  "VAN": [
+   "12-21",
+   "12-26"
+  ],
+  "CAR": [
+   "12-21",
+   "12-26"
   ],
   "VGK": [
-   "12-16",
-   "12-18"
+   "12-21",
+   "12-22",
+   "12-26"
+  ],
+  "TBL": [
+   "12-22",
+   "12-26"
+  ],
+  "BOS": [
+   "12-22",
+   "12-26",
+   "12-27"
+  ],
+  "NYI": [
+   "12-22",
+   "12-26",
+   "12-27"
+  ],
+  "NJD": [
+   "12-22",
+   "12-26",
+   "12-27"
+  ],
+  "NYR": [
+   "12-22",
+   "12-27"
+  ],
+  "BUF": [
+   "12-22",
+   "12-26"
+  ],
+  "PIT": [
+   "12-22",
+   "12-26"
+  ],
+  "MTL": [
+   "12-22",
+   "12-26",
+   "12-27"
+  ],
+  "DET": [
+   "12-22",
+   "12-26"
+  ],
+  "WPG": [
+   "12-22",
+   "12-26"
+  ],
+  "NSH": [
+   "12-22",
+   "12-26"
+  ],
+  "CGY": [
+   "12-22",
+   "12-26"
+  ],
+  "DAL": [
+   "12-22",
+   "12-27"
+  ],
+  "LAK": [
+   "12-22",
+   "12-26"
+  ],
+  "MIN": [
+   "12-22",
+   "12-26"
+  ],
+  "ANA": [
+   "12-22",
+   "12-27"
+  ],
+  "SJS": [
+   "12-22",
+   "12-26"
+  ],
+  "SEA": [
+   "12-22"
   ],
   "CHI": [
-   "12-18",
-   "12-20"
+   "12-27"
+  ],
+  "EDM": [
+   "12-27"
+  ],
+  "OTT": [
+   "12-27"
+  ],
+  "COL": [
+   "12-27"
   ]
  },
  "nextWeek": {
-  "week": "2026-12-21",
+  "week": "2026-12-28",
   "games": {
-   "WSH": 2,
-   "TOR": 3,
-   "STL": 3,
-   "FLA": 2,
+   "VGK": 4,
+   "MIN": 3,
+   "DET": 4,
+   "BUF": 3,
+   "NSH": 4,
+   "FLA": 4,
+   "EDM": 4,
+   "WSH": 4,
+   "TBL": 4,
+   "CAR": 4,
+   "SJS": 4,
+   "WPG": 3,
+   "LAK": 3,
+   "VAN": 4,
    "CBJ": 4,
-   "PHI": 2,
-   "UTA": 2,
-   "VAN": 2,
-   "CAR": 2,
-   "VGK": 3,
-   "TBL": 2,
-   "BOS": 3,
-   "NYI": 3,
-   "NJD": 3,
-   "NYR": 2,
-   "BUF": 2,
-   "PIT": 2,
    "MTL": 3,
-   "DET": 2,
-   "WPG": 2,
-   "NSH": 2,
-   "CGY": 2,
-   "DAL": 2,
-   "LAK": 2,
-   "MIN": 2,
-   "ANA": 2,
-   "SJS": 2,
-   "SEA": 1,
-   "CHI": 1,
-   "EDM": 1,
-   "OTT": 1,
-   "COL": 1
+   "DAL": 3,
+   "OTT": 3,
+   "NYR": 3,
+   "PIT": 4,
+   "CHI": 3,
+   "CGY": 4,
+   "STL": 4,
+   "COL": 3,
+   "NJD": 3,
+   "UTA": 3,
+   "PHI": 3,
+   "SEA": 4,
+   "TOR": 3,
+   "ANA": 3,
+   "NYI": 2,
+   "BOS": 3
   },
   "byDay": {
-   "WSH": [
-    "12-21",
-    "12-26"
-   ],
-   "TOR": [
-    "12-21",
-    "12-22",
-    "12-26"
-   ],
-   "STL": [
-    "12-21",
-    "12-22",
-    "12-27"
-   ],
-   "FLA": [
-    "12-21",
-    "12-26"
-   ],
-   "CBJ": [
-    "12-21",
-    "12-22",
-    "12-26",
-    "12-27"
-   ],
-   "PHI": [
-    "12-21",
-    "12-27"
-   ],
-   "UTA": [
-    "12-21",
-    "12-26"
-   ],
-   "VAN": [
-    "12-21",
-    "12-26"
-   ],
-   "CAR": [
-    "12-21",
-    "12-26"
-   ],
    "VGK": [
-    "12-21",
-    "12-22",
-    "12-26"
-   ],
-   "TBL": [
-    "12-22",
-    "12-26"
-   ],
-   "BOS": [
-    "12-22",
-    "12-26",
-    "12-27"
-   ],
-   "NYI": [
-    "12-22",
-    "12-26",
-    "12-27"
-   ],
-   "NJD": [
-    "12-22",
-    "12-26",
-    "12-27"
-   ],
-   "NYR": [
-    "12-22",
-    "12-27"
-   ],
-   "BUF": [
-    "12-22",
-    "12-26"
-   ],
-   "PIT": [
-    "12-22",
-    "12-26"
-   ],
-   "MTL": [
-    "12-22",
-    "12-26",
-    "12-27"
-   ],
-   "DET": [
-    "12-22",
-    "12-26"
-   ],
-   "WPG": [
-    "12-22",
-    "12-26"
-   ],
-   "NSH": [
-    "12-22",
-    "12-26"
-   ],
-   "CGY": [
-    "12-22",
-    "12-26"
-   ],
-   "DAL": [
-    "12-22",
-    "12-27"
-   ],
-   "LAK": [
-    "12-22",
-    "12-26"
+    "12-28",
+    "12-29",
+    "12-31",
+    "01-02"
    ],
    "MIN": [
-    "12-22",
-    "12-26"
+    "12-28",
+    "01-01",
+    "01-02"
    ],
-   "ANA": [
-    "12-22",
-    "12-27"
+   "DET": [
+    "12-28",
+    "12-29",
+    "12-31",
+    "01-02"
    ],
-   "SJS": [
-    "12-22",
-    "12-26"
+   "BUF": [
+    "12-28",
+    "12-30",
+    "01-02"
    ],
-   "SEA": [
-    "12-22"
+   "NSH": [
+    "12-28",
+    "12-29",
+    "01-01",
+    "01-02"
    ],
-   "CHI": [
-    "12-27"
+   "FLA": [
+    "12-28",
+    "12-30",
+    "01-01",
+    "01-02"
    ],
    "EDM": [
-    "12-27"
+    "12-28",
+    "12-30",
+    "01-02",
+    "01-03"
+   ],
+   "WSH": [
+    "12-28",
+    "12-30",
+    "12-31",
+    "01-02"
+   ],
+   "TBL": [
+    "12-28",
+    "12-29",
+    "12-31",
+    "01-02"
+   ],
+   "CAR": [
+    "12-28",
+    "12-29",
+    "12-31",
+    "01-02"
+   ],
+   "SJS": [
+    "12-28",
+    "12-29",
+    "01-01",
+    "01-02"
+   ],
+   "WPG": [
+    "12-28",
+    "12-31",
+    "01-02"
+   ],
+   "LAK": [
+    "12-28",
+    "12-30",
+    "01-02"
+   ],
+   "VAN": [
+    "12-28",
+    "12-30",
+    "01-02",
+    "01-03"
+   ],
+   "CBJ": [
+    "12-29",
+    "12-31",
+    "01-02",
+    "01-03"
+   ],
+   "MTL": [
+    "12-29",
+    "12-31",
+    "01-02"
+   ],
+   "DAL": [
+    "12-29",
+    "12-31",
+    "01-02"
    ],
    "OTT": [
-    "12-27"
+    "12-29",
+    "12-31",
+    "01-02"
+   ],
+   "NYR": [
+    "12-29",
+    "12-31",
+    "01-03"
+   ],
+   "PIT": [
+    "12-29",
+    "12-31",
+    "01-01",
+    "01-03"
+   ],
+   "CHI": [
+    "12-29",
+    "01-01",
+    "01-02"
+   ],
+   "CGY": [
+    "12-29",
+    "12-31",
+    "01-02",
+    "01-03"
+   ],
+   "STL": [
+    "12-29",
+    "12-31",
+    "01-02",
+    "01-03"
    ],
    "COL": [
-    "12-27"
+    "12-29",
+    "12-31",
+    "01-02"
+   ],
+   "NJD": [
+    "12-29",
+    "01-01",
+    "01-02"
+   ],
+   "UTA": [
+    "12-29",
+    "12-31",
+    "01-02"
+   ],
+   "PHI": [
+    "12-29",
+    "01-01",
+    "01-03"
+   ],
+   "SEA": [
+    "12-29",
+    "12-30",
+    "01-02",
+    "01-03"
+   ],
+   "TOR": [
+    "12-29",
+    "12-30",
+    "01-02"
+   ],
+   "ANA": [
+    "12-29",
+    "01-01",
+    "01-03"
+   ],
+   "NYI": [
+    "12-30",
+    "01-02"
+   ],
+   "BOS": [
+    "12-30",
+    "01-01",
+    "01-02"
    ]
   }
  },
  "current": [
   {
+   "id": "0769f",
+   "name": "Evan Jardine",
+   "nhlTeam": "CBJ",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 4,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
    "id": "05rjd",
    "name": "Cutter Gauthier",
    "nhlTeam": "ANA",
@@ -392,11 +410,10 @@
    "elig": "LW",
    "status": "ACTIVE",
    "salary": 13.5,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-27"
    ]
   },
   {
@@ -407,258 +424,9 @@
    "elig": "D",
    "status": "ACTIVE",
    "salary": 1.6,
-   "games": 3,
+   "games": 1,
    "days": [
-    "12-14",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0322w",
-   "name": "Ilya Sorokin",
-   "nhlTeam": "NYI",
-   "pos": "G",
-   "elig": "G",
-   "status": "ACTIVE",
-   "salary": 8.25,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "075ko",
-   "name": "Wyatt Cullen",
-   "nhlTeam": "NSH",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "076r5",
-   "name": "Oleg Kulebyakin",
-   "nhlTeam": "TBL",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06bao",
-   "name": "Denver Barkey",
-   "nhlTeam": "PHI",
-   "pos": "C",
-   "elig": "C",
-   "status": "RESERVE",
-   "salary": 0.926,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0760p",
-   "name": "Victor Plante",
-   "nhlTeam": "DET",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06loc",
-   "name": "Yegor Surin",
-   "nhlTeam": "NSH",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0765k",
-   "name": "Brek Liske",
-   "nhlTeam": "PHI",
-   "pos": "D",
-   "elig": "D",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06ydv",
-   "name": "Matias Vanhanen",
-   "nhlTeam": "NJD",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "01f6d",
-   "name": "Ryan OReilly",
-   "nhlTeam": "NSH",
-   "pos": "C",
-   "elig": "C",
-   "status": "ACTIVE",
-   "salary": 4.5,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0760x",
-   "name": "Ryder Cali",
-   "nhlTeam": "FLA",
-   "pos": "C",
-   "elig": "C",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-15",
-    "12-19"
-   ]
-  },
-  {
-   "id": "060jk",
-   "name": "Aleksanteri Kaskimaki",
-   "nhlTeam": "STL",
-   "pos": "C",
-   "elig": "C",
-   "status": "RESERVE",
-   "salary": 0.87,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "04kyh",
-   "name": "Brady Tkachuk",
-   "nhlTeam": "FLA",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "ACTIVE",
-   "salary": 8.206,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-15",
-    "12-19"
-   ]
-  },
-  {
-   "id": "06b7a",
-   "name": "Felix Nilsson",
-   "nhlTeam": "NSH",
-   "pos": "C",
-   "elig": "C",
-   "status": "MINORS",
-   "salary": 1.028,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "042vx",
-   "name": "Filip Hronek",
-   "nhlTeam": "VAN",
-   "pos": "D",
-   "elig": "D",
-   "status": "ACTIVE",
-   "salary": 7.25,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-19"
-   ]
-  },
-  {
-   "id": "06sqr",
-   "name": "Tommy Lafreniere",
-   "nhlTeam": "EDM",
-   "pos": "C",
-   "elig": "C",
-   "status": "RESERVE",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-17",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0769f",
-   "name": "Evan Jardine",
-   "nhlTeam": "CBJ",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-27"
    ]
   },
   {
@@ -671,9 +439,9 @@
    "salary": 0,
    "games": 3,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -684,536 +452,10 @@
    "elig": "RW",
    "status": "ACTIVE",
    "salary": 5,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06une",
-   "name": "Jonas Woo",
-   "nhlTeam": "CBJ",
-   "pos": "D",
-   "elig": "D",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "0644c",
-   "name": "Daniil But",
-   "nhlTeam": "UTA",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0.973,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "0243f",
-   "name": "Seth Jones",
-   "nhlTeam": "FLA",
-   "pos": "D",
-   "elig": "D",
-   "status": "ACTIVE",
-   "salary": 9.5,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-15",
-    "12-19"
-   ]
-  },
-  {
-   "id": "05ymj",
-   "name": "Jimmy Snuggerud",
-   "nhlTeam": "STL",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "ACTIVE",
-   "salary": 0.95,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "05xct",
-   "name": "Jet Greaves",
-   "nhlTeam": "CBJ",
-   "pos": "G",
-   "elig": "G",
-   "status": "MINORS",
-   "salary": 5,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "06lkx",
-   "name": "Terik Parascak",
-   "nhlTeam": "WSH",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "MINORS",
-   "salary": 0.942,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "067xd",
-   "name": "T.J. Hughes",
-   "nhlTeam": "COL",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "ACTIVE",
-   "salary": 0.953,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06r61",
-   "name": "Ilia Morozov",
-   "nhlTeam": "BUF",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-15",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "05tqt",
-   "name": "Wyatt Johnston",
-   "nhlTeam": "DAL",
-   "pos": "C",
-   "elig": "C",
-   "status": "ACTIVE",
-   "salary": 8.4,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "042t2",
-   "name": "Logan Stanley",
-   "nhlTeam": "NYI",
-   "pos": "D",
-   "elig": "D",
-   "status": "INJURED_RESERVE",
-   "salary": 1.5,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "03rfo",
-   "name": "Daniel Vladar",
-   "nhlTeam": "PHI",
-   "pos": "G",
-   "elig": "G",
-   "status": "INJURED_RESERVE",
-   "salary": 3.35,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06ay2",
-   "name": "Luca Cagnoni",
-   "nhlTeam": "SJS",
-   "pos": "D",
-   "elig": "D",
-   "status": "MINORS",
-   "salary": 0.92,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-19"
-   ]
-  },
-  {
-   "id": "076q3",
-   "name": "Vladimir Dravecky",
-   "nhlTeam": "NYI",
-   "pos": "D",
-   "elig": "D",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06md8",
-   "name": "Kieron Walton",
-   "nhlTeam": "WPG",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0.956,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06tb5",
-   "name": "Owen Griffin",
-   "nhlTeam": "CBJ",
-   "pos": "C",
-   "elig": "C",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "0769i",
-   "name": "Blake Zielinski",
-   "nhlTeam": "LAK",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06mcs",
-   "name": "Matvei Korotky",
-   "nhlTeam": "STL",
-   "pos": "C",
-   "elig": "C",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "031og",
-   "name": "Tyler Bertuzzi",
-   "nhlTeam": "CHI",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "RESERVE",
-   "salary": 5.5,
    "games": 2,
    "days": [
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0644e",
-   "name": "Oliver Moore",
-   "nhlTeam": "CHI",
-   "pos": "LW",
-   "elig": "C",
-   "status": "RESERVE",
-   "salary": 0.942,
-   "games": 2,
-   "days": [
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06mcw",
-   "name": "Jack Berglund",
-   "nhlTeam": "PHI",
-   "pos": "C",
-   "elig": "C",
-   "status": "MINORS",
-   "salary": 1.075,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "02un7",
-   "name": "Aleksander Barkov",
-   "nhlTeam": "FLA",
-   "pos": "C",
-   "elig": "C",
-   "status": "ACTIVE",
-   "salary": 10,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-15",
-    "12-19"
-   ]
-  },
-  {
-   "id": "061im",
-   "name": "Michael Misa",
-   "nhlTeam": "SJS",
-   "pos": "C",
-   "elig": "C",
-   "status": "RESERVE",
-   "salary": 0.986,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-19"
-   ]
-  },
-  {
-   "id": "01ztp",
-   "name": "Zach Hyman",
-   "nhlTeam": "EDM",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "INJURED_RESERVE",
-   "salary": 5.5,
-   "games": 4,
-   "days": [
-    "12-14",
-    "12-17",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "02ybn",
-   "name": "Josh Morrissey",
-   "nhlTeam": "WPG",
-   "pos": "D",
-   "elig": "D",
-   "status": "ACTIVE",
-   "salary": 6.25,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06kr3",
-   "name": "Sam OReilly",
-   "nhlTeam": "TBL",
-   "pos": "C",
-   "elig": "C",
-   "status": "INJURED_RESERVE",
-   "salary": 0.936,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
-   ]
-  },
-  {
-   "id": "05ui5",
-   "name": "Quentin Musty",
-   "nhlTeam": "SJS",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0.909,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-16",
-    "12-19"
-   ]
-  },
-  {
-   "id": "06hcw",
-   "name": "Beckett Sennecke",
-   "nhlTeam": "ANA",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "ACTIVE",
-   "salary": 0.954,
-   "games": 3,
-   "days": [
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0760t",
-   "name": "Ben Macbeath",
-   "nhlTeam": "NYR",
-   "pos": "D",
-   "elig": "D",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "06ims",
-   "name": "Dmitri Gamzin",
-   "nhlTeam": "NYI",
-   "pos": "G",
-   "elig": "G",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  }
- ],
- "next": [
-  {
-   "id": "0769f",
-   "name": "Evan Jardine",
-   "nhlTeam": "CBJ",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "05rjd",
-   "name": "Cutter Gauthier",
-   "nhlTeam": "ANA",
-   "pos": "LW",
-   "elig": "LW",
-   "status": "ACTIVE",
-   "salary": 13.5,
-   "games": 3,
-   "days": [
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "05kuc",
-   "name": "Tyler Kleven",
-   "nhlTeam": "OTT",
-   "pos": "D",
-   "elig": "D",
-   "status": "ACTIVE",
-   "salary": 1.6,
-   "games": 3,
-   "days": [
-    "12-14",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0769h",
-   "name": "Alexander Bilecki",
-   "nhlTeam": "TOR",
-   "pos": "D",
-   "elig": "D",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 3,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19"
-   ]
-  },
-  {
-   "id": "02zpp",
-   "name": "Viktor Arvidsson",
-   "nhlTeam": "DET",
-   "pos": "LW",
-   "elig": "RW",
-   "status": "ACTIVE",
-   "salary": 5,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1224,12 +466,11 @@
    "elig": "G",
    "status": "ACTIVE",
    "salary": 8.25,
-   "games": 4,
+   "games": 3,
    "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1240,11 +481,12 @@
    "elig": "D",
    "status": "MINORS",
    "salary": 0,
-   "games": 3,
+   "games": 4,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1255,12 +497,10 @@
    "elig": "LW",
    "status": "MINORS",
    "salary": 0.973,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-26"
    ]
   },
   {
@@ -1271,11 +511,10 @@
    "elig": "LW",
    "status": "MINORS",
    "salary": 0,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1286,11 +525,10 @@
    "elig": "D",
    "status": "ACTIVE",
    "salary": 9.5,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-15",
-    "12-19"
+    "12-21",
+    "12-26"
    ]
   },
   {
@@ -1301,12 +539,10 @@
    "elig": "LW",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1319,9 +555,9 @@
    "salary": 0,
    "games": 3,
    "days": [
-    "12-14",
-    "12-18",
-    "12-19"
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1334,9 +570,9 @@
    "salary": 0.95,
    "games": 3,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-22",
+    "12-27"
    ]
   },
   {
@@ -1347,11 +583,27 @@
    "elig": "G",
    "status": "MINORS",
    "salary": 5,
+   "games": 4,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "076q8",
+   "name": "Brayden Klimpke",
+   "nhlTeam": "MTL",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
    "games": 3,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1362,11 +614,10 @@
    "elig": "RW",
    "status": "MINORS",
    "salary": 0.942,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-26"
    ]
   },
   {
@@ -1377,12 +628,9 @@
    "elig": "RW",
    "status": "ACTIVE",
    "salary": 0.953,
-   "games": 4,
+   "games": 1,
    "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-27"
    ]
   },
   {
@@ -1393,12 +641,10 @@
    "elig": "LW",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-15",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1409,12 +655,10 @@
    "elig": "C",
    "status": "ACTIVE",
    "salary": 8.4,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
+    "12-22",
+    "12-27"
    ]
   },
   {
@@ -1425,12 +669,11 @@
    "elig": "D",
    "status": "RESERVE",
    "salary": 1.5,
-   "games": 4,
+   "games": 3,
    "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1441,12 +684,10 @@
    "elig": "G",
    "status": "INJURED_RESERVE",
    "salary": 3.35,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-21",
+    "12-27"
    ]
   },
   {
@@ -1457,12 +698,10 @@
    "elig": "C",
    "status": "RESERVE",
    "salary": 0.926,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-21",
+    "12-27"
    ]
   },
   {
@@ -1473,12 +712,10 @@
    "elig": "LW",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-17",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1489,11 +726,10 @@
    "elig": "D",
    "status": "MINORS",
    "salary": 0.92,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-19"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1504,12 +740,11 @@
    "elig": "D",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
+   "games": 3,
    "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1520,11 +755,12 @@
    "elig": "C",
    "status": "MINORS",
    "salary": 0,
-   "games": 3,
+   "games": 4,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1535,11 +771,10 @@
    "elig": "RW",
    "status": "MINORS",
    "salary": 0,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1550,28 +785,10 @@
    "elig": "D",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
-   ]
-  },
-  {
-   "id": "0769i",
-   "name": "Blake Zielinski",
-   "nhlTeam": "LAK",
-   "pos": "RW",
-   "elig": "RW",
-   "status": "MINORS",
-   "salary": 0,
-   "games": 4,
-   "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
+    "12-21",
+    "12-27"
    ]
   },
   {
@@ -1582,12 +799,11 @@
    "elig": "LW",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
+   "games": 3,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   },
   {
@@ -1600,9 +816,9 @@
    "salary": 0,
    "games": 3,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-22",
+    "12-27"
    ]
   },
   {
@@ -1613,11 +829,10 @@
    "elig": "C",
    "status": "ACTIVE",
    "salary": 4.5,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1628,11 +843,10 @@
    "elig": "C",
    "status": "MINORS",
    "salary": 0,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-15",
-    "12-19"
+    "12-21",
+    "12-26"
    ]
   },
   {
@@ -1645,9 +859,9 @@
    "salary": 0.87,
    "games": 3,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19"
+    "12-21",
+    "12-22",
+    "12-27"
    ]
   },
   {
@@ -1658,10 +872,9 @@
    "elig": "C",
    "status": "RESERVE",
    "salary": 0.942,
-   "games": 2,
+   "games": 1,
    "days": [
-    "12-18",
-    "12-20"
+    "12-27"
    ]
   },
   {
@@ -1672,12 +885,10 @@
    "elig": "C",
    "status": "MINORS",
    "salary": 1.075,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-21",
+    "12-27"
    ]
   },
   {
@@ -1688,11 +899,10 @@
    "elig": "C",
    "status": "ACTIVE",
    "salary": 10,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-15",
-    "12-19"
+    "12-21",
+    "12-26"
    ]
   },
   {
@@ -1703,11 +913,10 @@
    "elig": "LW",
    "status": "ACTIVE",
    "salary": 8.206,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-15",
-    "12-19"
+    "12-21",
+    "12-26"
    ]
   },
   {
@@ -1718,11 +927,10 @@
    "elig": "C",
    "status": "RESERVE",
    "salary": 0.986,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-19"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1733,12 +941,9 @@
    "elig": "RW",
    "status": "INJURED_RESERVE",
    "salary": 5.5,
-   "games": 4,
+   "games": 1,
    "days": [
-    "12-14",
-    "12-17",
-    "12-19",
-    "12-20"
+    "12-27"
    ]
   },
   {
@@ -1749,11 +954,10 @@
    "elig": "D",
    "status": "ACTIVE",
    "salary": 6.25,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-19",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1764,12 +968,10 @@
    "elig": "C",
    "status": "INJURED_RESERVE",
    "salary": 0.936,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-17",
-    "12-19",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1780,11 +982,10 @@
    "elig": "C",
    "status": "MINORS",
    "salary": 1.028,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1795,11 +996,10 @@
    "elig": "D",
    "status": "ACTIVE",
    "salary": 7.25,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-19"
+    "12-21",
+    "12-26"
    ]
   },
   {
@@ -1810,12 +1010,9 @@
    "elig": "C",
    "status": "RESERVE",
    "salary": 0,
-   "games": 4,
+   "games": 1,
    "days": [
-    "12-14",
-    "12-17",
-    "12-19",
-    "12-20"
+    "12-27"
    ]
   },
   {
@@ -1826,11 +1023,10 @@
    "elig": "LW",
    "status": "MINORS",
    "salary": 0.909,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-14",
-    "12-16",
-    "12-19"
+    "12-22",
+    "12-26"
    ]
   },
   {
@@ -1841,11 +1037,10 @@
    "elig": "RW",
    "status": "ACTIVE",
    "salary": 0.954,
-   "games": 3,
+   "games": 2,
    "days": [
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-27"
    ]
   },
   {
@@ -1856,12 +1051,10 @@
    "elig": "D",
    "status": "MINORS",
    "salary": 0,
-   "games": 4,
+   "games": 2,
    "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-22",
+    "12-27"
    ]
   },
   {
@@ -1872,23 +1065,712 @@
    "elig": "G",
    "status": "MINORS",
    "salary": 0,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  }
+ ],
+ "next": [
+  {
+   "id": "0769f",
+   "name": "Evan Jardine",
+   "nhlTeam": "CBJ",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
    "games": 4,
    "days": [
-    "12-15",
-    "12-16",
-    "12-18",
-    "12-20"
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "05rjd",
+   "name": "Cutter Gauthier",
+   "nhlTeam": "ANA",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "ACTIVE",
+   "salary": 13.5,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-27"
+   ]
+  },
+  {
+   "id": "05kuc",
+   "name": "Tyler Kleven",
+   "nhlTeam": "OTT",
+   "pos": "D",
+   "elig": "D",
+   "status": "ACTIVE",
+   "salary": 1.6,
+   "games": 1,
+   "days": [
+    "12-27"
+   ]
+  },
+  {
+   "id": "0769h",
+   "name": "Alexander Bilecki",
+   "nhlTeam": "TOR",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "02zpp",
+   "name": "Viktor Arvidsson",
+   "nhlTeam": "DET",
+   "pos": "LW",
+   "elig": "RW",
+   "status": "ACTIVE",
+   "salary": 5,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "0322w",
+   "name": "Ilya Sorokin",
+   "nhlTeam": "NYI",
+   "pos": "G",
+   "elig": "G",
+   "status": "ACTIVE",
+   "salary": 8.25,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06une",
+   "name": "Jonas Woo",
+   "nhlTeam": "CBJ",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 4,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "0644c",
+   "name": "Daniil But",
+   "nhlTeam": "UTA",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0.973,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-26"
+   ]
+  },
+  {
+   "id": "075ko",
+   "name": "Wyatt Cullen",
+   "nhlTeam": "NSH",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "0243f",
+   "name": "Seth Jones",
+   "nhlTeam": "FLA",
+   "pos": "D",
+   "elig": "D",
+   "status": "ACTIVE",
+   "salary": 9.5,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-26"
+   ]
+  },
+  {
+   "id": "076r5",
+   "name": "Oleg Kulebyakin",
+   "nhlTeam": "TBL",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "06lo9",
+   "name": "Logan Sawyer",
+   "nhlTeam": "MTL",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "05ymj",
+   "name": "Jimmy Snuggerud",
+   "nhlTeam": "STL",
+   "pos": "RW",
+   "elig": "RW",
+   "status": "ACTIVE",
+   "salary": 0.95,
+   "games": 3,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-27"
+   ]
+  },
+  {
+   "id": "05xct",
+   "name": "Jet Greaves",
+   "nhlTeam": "CBJ",
+   "pos": "G",
+   "elig": "G",
+   "status": "MINORS",
+   "salary": 5,
+   "games": 4,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "076q8",
+   "name": "Brayden Klimpke",
+   "nhlTeam": "MTL",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06lkx",
+   "name": "Terik Parascak",
+   "nhlTeam": "WSH",
+   "pos": "RW",
+   "elig": "RW",
+   "status": "MINORS",
+   "salary": 0.942,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-26"
+   ]
+  },
+  {
+   "id": "067xd",
+   "name": "T.J. Hughes",
+   "nhlTeam": "COL",
+   "pos": "RW",
+   "elig": "RW",
+   "status": "ACTIVE",
+   "salary": 0.953,
+   "games": 1,
+   "days": [
+    "12-27"
+   ]
+  },
+  {
+   "id": "06r61",
+   "name": "Ilia Morozov",
+   "nhlTeam": "BUF",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "05tqt",
+   "name": "Wyatt Johnston",
+   "nhlTeam": "DAL",
+   "pos": "C",
+   "elig": "C",
+   "status": "ACTIVE",
+   "salary": 8.4,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-27"
+   ]
+  },
+  {
+   "id": "042t2",
+   "name": "Logan Stanley",
+   "nhlTeam": "NYI",
+   "pos": "D",
+   "elig": "D",
+   "status": "RESERVE",
+   "salary": 1.5,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "03rfo",
+   "name": "Daniel Vladar",
+   "nhlTeam": "PHI",
+   "pos": "G",
+   "elig": "G",
+   "status": "INJURED_RESERVE",
+   "salary": 3.35,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06bao",
+   "name": "Denver Barkey",
+   "nhlTeam": "PHI",
+   "pos": "C",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0.926,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-27"
+   ]
+  },
+  {
+   "id": "0760p",
+   "name": "Victor Plante",
+   "nhlTeam": "DET",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "06ay2",
+   "name": "Luca Cagnoni",
+   "nhlTeam": "SJS",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0.92,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "076q3",
+   "name": "Vladimir Dravecky",
+   "nhlTeam": "NYI",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06tb5",
+   "name": "Owen Griffin",
+   "nhlTeam": "CBJ",
+   "pos": "C",
+   "elig": "C",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 4,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06loc",
+   "name": "Yegor Surin",
+   "nhlTeam": "NSH",
+   "pos": "RW",
+   "elig": "RW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "0765k",
+   "name": "Brek Liske",
+   "nhlTeam": "PHI",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06ydv",
+   "name": "Matias Vanhanen",
+   "nhlTeam": "NJD",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06mcs",
+   "name": "Matvei Korotky",
+   "nhlTeam": "STL",
+   "pos": "C",
+   "elig": "C",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-27"
+   ]
+  },
+  {
+   "id": "01f6d",
+   "name": "Ryan OReilly",
+   "nhlTeam": "NSH",
+   "pos": "C",
+   "elig": "C",
+   "status": "ACTIVE",
+   "salary": 4.5,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "0760x",
+   "name": "Ryder Cali",
+   "nhlTeam": "FLA",
+   "pos": "C",
+   "elig": "C",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-26"
+   ]
+  },
+  {
+   "id": "060jk",
+   "name": "Aleksanteri Kaskimaki",
+   "nhlTeam": "STL",
+   "pos": "C",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0.87,
+   "games": 3,
+   "days": [
+    "12-21",
+    "12-22",
+    "12-27"
+   ]
+  },
+  {
+   "id": "0644e",
+   "name": "Oliver Moore",
+   "nhlTeam": "CHI",
+   "pos": "LW",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0.942,
+   "games": 1,
+   "days": [
+    "12-27"
+   ]
+  },
+  {
+   "id": "06mcw",
+   "name": "Jack Berglund",
+   "nhlTeam": "PHI",
+   "pos": "C",
+   "elig": "C",
+   "status": "MINORS",
+   "salary": 1.075,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-27"
+   ]
+  },
+  {
+   "id": "02un7",
+   "name": "Aleksander Barkov",
+   "nhlTeam": "FLA",
+   "pos": "C",
+   "elig": "C",
+   "status": "ACTIVE",
+   "salary": 10,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-26"
+   ]
+  },
+  {
+   "id": "04kyh",
+   "name": "Brady Tkachuk",
+   "nhlTeam": "FLA",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "ACTIVE",
+   "salary": 8.206,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-26"
+   ]
+  },
+  {
+   "id": "061im",
+   "name": "Michael Misa",
+   "nhlTeam": "SJS",
+   "pos": "C",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0.986,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "01ztp",
+   "name": "Zach Hyman",
+   "nhlTeam": "EDM",
+   "pos": "RW",
+   "elig": "RW",
+   "status": "INJURED_RESERVE",
+   "salary": 5.5,
+   "games": 1,
+   "days": [
+    "12-27"
+   ]
+  },
+  {
+   "id": "02ybn",
+   "name": "Josh Morrissey",
+   "nhlTeam": "WPG",
+   "pos": "D",
+   "elig": "D",
+   "status": "ACTIVE",
+   "salary": 6.25,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "06kr3",
+   "name": "Sam OReilly",
+   "nhlTeam": "TBL",
+   "pos": "C",
+   "elig": "C",
+   "status": "INJURED_RESERVE",
+   "salary": 0.936,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "06b7a",
+   "name": "Felix Nilsson",
+   "nhlTeam": "NSH",
+   "pos": "C",
+   "elig": "C",
+   "status": "MINORS",
+   "salary": 1.028,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "042vx",
+   "name": "Filip Hronek",
+   "nhlTeam": "VAN",
+   "pos": "D",
+   "elig": "D",
+   "status": "ACTIVE",
+   "salary": 7.25,
+   "games": 2,
+   "days": [
+    "12-21",
+    "12-26"
+   ]
+  },
+  {
+   "id": "06sqr",
+   "name": "Tommy Lafreniere",
+   "nhlTeam": "EDM",
+   "pos": "C",
+   "elig": "C",
+   "status": "RESERVE",
+   "salary": 0,
+   "games": 1,
+   "days": [
+    "12-27"
+   ]
+  },
+  {
+   "id": "05ui5",
+   "name": "Quentin Musty",
+   "nhlTeam": "SJS",
+   "pos": "LW",
+   "elig": "LW",
+   "status": "MINORS",
+   "salary": 0.909,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-26"
+   ]
+  },
+  {
+   "id": "06hcw",
+   "name": "Beckett Sennecke",
+   "nhlTeam": "ANA",
+   "pos": "RW",
+   "elig": "RW",
+   "status": "ACTIVE",
+   "salary": 0.954,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-27"
+   ]
+  },
+  {
+   "id": "0760t",
+   "name": "Ben Macbeath",
+   "nhlTeam": "NYR",
+   "pos": "D",
+   "elig": "D",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 2,
+   "days": [
+    "12-22",
+    "12-27"
+   ]
+  },
+  {
+   "id": "06ims",
+   "name": "Dmitri Gamzin",
+   "nhlTeam": "NYI",
+   "pos": "G",
+   "elig": "G",
+   "status": "MINORS",
+   "salary": 0,
+   "games": 3,
+   "days": [
+    "12-22",
+    "12-26",
+    "12-27"
    ]
   }
  ],
  "stats": {
+  "0769f": null,
   "05rjd": {
    "nhlId": 8483445,
-   "gp": 36,
-   "fp": 165.2,
-   "hit": 36,
-   "blk": 14,
+   "gp": 37,
+   "fp": 166.2,
+   "hit": 37,
+   "blk": 15,
    "toi": [
+    "23:30",
     "19:21",
     "22:21",
     "19:39",
@@ -1930,11 +1812,12 @@
   },
   "05kuc": {
    "nhlId": 8482095,
-   "gp": 36,
-   "fp": 64.35,
-   "hit": 57,
-   "blk": 61,
+   "gp": 37,
+   "fp": 70.15,
+   "hit": 60,
+   "blk": 62,
    "toi": [
+    "14:28",
     "17:13",
     "15:35",
     "16:49",
@@ -1974,21 +1857,309 @@
    ],
    "note": "includes hits and blocks (NHL season report)"
   },
+  "0769h": null,
+  "02zpp": {
+   "nhlId": 8478042,
+   "gp": 36,
+   "fp": 83.6,
+   "hit": 10,
+   "blk": 17,
+   "toi": [
+    "18:26",
+    "17:55",
+    "16:41",
+    "14:37",
+    "20:53",
+    "19:10",
+    "16:13",
+    "18:27",
+    "15:43",
+    "15:10",
+    "16:48",
+    "15:32",
+    "11:36",
+    "16:46",
+    "18:54",
+    "17:21",
+    "18:09",
+    "16:29",
+    "16:34",
+    "17:25",
+    "20:36",
+    "18:11",
+    "20:01",
+    "17:07",
+    "18:11",
+    "20:19",
+    "13:59",
+    "20:49",
+    "20:58",
+    "19:59",
+    "20:10",
+    "19:25",
+    "17:37",
+    "17:20",
+    "21:24",
+    "16:17"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
   "0322w": {
    "nhlId": 8478009,
-   "gp": 25,
-   "fp": 180.75,
+   "gp": 26,
+   "fp": 183.75,
    "toi": []
   },
+  "06une": null,
+  "0644c": null,
   "075ko": null,
+  "0243f": {
+   "nhlId": 8477495,
+   "gp": 36,
+   "fp": 128.5,
+   "hit": 39,
+   "blk": 49,
+   "toi": [
+    "21:53",
+    "27:58",
+    "26:59",
+    "25:39",
+    "22:33",
+    "23:21",
+    "26:05",
+    "24:39",
+    "21:42",
+    "23:50",
+    "22:22",
+    "27:08",
+    "22:16",
+    "24:27",
+    "23:54",
+    "22:30",
+    "22:32",
+    "21:48",
+    "25:33",
+    "26:31",
+    "21:36",
+    "27:23",
+    "24:16",
+    "25:02",
+    "24:55",
+    "23:03",
+    "21:09",
+    "22:15",
+    "26:16",
+    "23:14",
+    "23:55",
+    "23:06",
+    "25:33",
+    "28:35",
+    "27:43",
+    "28:59"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
   "076r5": null,
+  "06lo9": null,
+  "05ymj": {
+   "nhlId": 8483516,
+   "gp": 34,
+   "fp": 114.7,
+   "hit": 26,
+   "blk": 11,
+   "toi": [
+    "16:09",
+    "17:16",
+    "21:07",
+    "18:11",
+    "14:43",
+    "19:11",
+    "15:59",
+    "20:56",
+    "18:42",
+    "23:03",
+    "19:16",
+    "14:20",
+    "18:51",
+    "15:06",
+    "15:19",
+    "19:33",
+    "18:39",
+    "18:09",
+    "20:00",
+    "20:03",
+    "18:59",
+    "15:18",
+    "16:46",
+    "16:49",
+    "17:34",
+    "19:37",
+    "19:41",
+    "20:28",
+    "15:46",
+    "15:13",
+    "17:12",
+    "18:58",
+    "14:51",
+    "18:59"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
+  "05xct": {
+   "nhlId": 8482982,
+   "gp": 18,
+   "fp": 88.25,
+   "toi": []
+  },
+  "076q8": null,
+  "06lkx": null,
+  "067xd": {
+   "nhlId": 8486171,
+   "gp": 36,
+   "fp": 84.3,
+   "hit": 39,
+   "blk": 15,
+   "toi": [
+    "18:49",
+    "18:09",
+    "18:11",
+    "15:35",
+    "18:20",
+    "16:59",
+    "16:29",
+    "14:18",
+    "15:49",
+    "15:18",
+    "16:41",
+    "17:26",
+    "15:29",
+    "15:37",
+    "16:03",
+    "15:28",
+    "14:19",
+    "13:48",
+    "17:09",
+    "14:37",
+    "15:21",
+    "17:10",
+    "17:00",
+    "13:09",
+    "17:18",
+    "13:10",
+    "15:41",
+    "16:54",
+    "12:27",
+    "14:27",
+    "13:05",
+    "14:00",
+    "16:26",
+    "11:56",
+    "19:56",
+    "13:35"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
+  "06r61": null,
+  "05tqt": {
+   "nhlId": 8482740,
+   "gp": 33,
+   "fp": 133.9,
+   "hit": 27,
+   "blk": 18,
+   "toi": [
+    "20:26",
+    "21:38",
+    "17:40",
+    "17:51",
+    "18:58",
+    "17:09",
+    "17:21",
+    "22:02",
+    "19:05",
+    "17:59",
+    "19:06",
+    "20:53",
+    "18:59",
+    "19:25",
+    "20:40",
+    "21:04",
+    "17:05",
+    "17:13",
+    "19:09",
+    "19:15",
+    "16:13",
+    "19:48",
+    "21:41",
+    "20:44",
+    "20:15",
+    "19:55",
+    "20:41",
+    "20:25",
+    "21:47",
+    "16:40",
+    "16:45",
+    "22:50",
+    "21:49"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
+  "042t2": {
+   "nhlId": 8479378,
+   "gp": 33,
+   "fp": 54.8,
+   "hit": 46,
+   "blk": 54,
+   "toi": [
+    "22:42",
+    "23:57",
+    "19:21",
+    "23:04",
+    "22:17",
+    "21:29",
+    "13:19",
+    "19:21",
+    "21:10",
+    "23:37",
+    "19:11",
+    "19:53",
+    "24:31",
+    "20:47",
+    "9:25",
+    "21:57",
+    "22:02",
+    "21:38",
+    "23:50",
+    "21:11",
+    "26:16",
+    "19:54",
+    "20:51",
+    "20:02",
+    "20:00",
+    "22:17",
+    "26:30",
+    "20:44",
+    "19:38",
+    "23:51",
+    "19:21",
+    "19:10",
+    "15:06"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
+  "03rfo": {
+   "nhlId": 8478435,
+   "gp": 15,
+   "fp": 66.75,
+   "toi": []
+  },
   "06bao": {
    "nhlId": 8484142,
-   "gp": 33,
-   "fp": 83.7,
-   "hit": 30,
+   "gp": 34,
+   "fp": 84.1,
+   "hit": 32,
    "blk": 9,
    "toi": [
+    "15:51",
     "18:45",
     "11:56",
     "14:02",
@@ -2026,16 +2197,51 @@
    "note": "includes hits and blocks (NHL season report)"
   },
   "0760p": null,
+  "06ay2": {
+   "nhlId": 8484152,
+   "gp": 21,
+   "fp": 27.4,
+   "hit": 5,
+   "blk": 18,
+   "toi": [
+    "15:38",
+    "15:21",
+    "15:22",
+    "15:58",
+    "16:51",
+    "21:04",
+    "20:47",
+    "17:40",
+    "19:18",
+    "17:20",
+    "18:52",
+    "18:04",
+    "14:05",
+    "12:52",
+    "16:35",
+    "15:41",
+    "20:21",
+    "16:06",
+    "19:01",
+    "21:21",
+    "21:17"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
+  "076q3": null,
+  "06tb5": null,
   "06loc": null,
   "0765k": null,
   "06ydv": null,
+  "06mcs": null,
   "01f6d": {
    "nhlId": 8475158,
-   "gp": 35,
-   "fp": 113.8,
+   "gp": 36,
+   "fp": 114.6,
    "hit": 11,
    "blk": 28,
    "toi": [
+    "22:07",
     "19:53",
     "16:24",
     "19:00",
@@ -2111,468 +2317,14 @@
    ],
    "note": "includes hits and blocks (NHL season report)"
   },
-  "04kyh": {
-   "nhlId": 8480801,
-   "gp": 36,
-   "fp": 168.3,
-   "hit": 149,
-   "blk": 9,
-   "toi": [
-    "15:13",
-    "15:54",
-    "17:01",
-    "20:20",
-    "16:17",
-    "14:56",
-    "18:38",
-    "16:24",
-    "17:39",
-    "18:27",
-    "17:03",
-    "12:15",
-    "17:12",
-    "16:58",
-    "16:53",
-    "13:41",
-    "15:47",
-    "16:51",
-    "13:12",
-    "21:29",
-    "16:57",
-    "19:20",
-    "14:58",
-    "16:17",
-    "14:48",
-    "17:22",
-    "13:13",
-    "13:31",
-    "19:59",
-    "16:19",
-    "16:32",
-    "17:34",
-    "17:12",
-    "16:02",
-    "19:37",
-    "16:33"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "06b7a": null,
-  "042vx": {
-   "nhlId": 8479425,
-   "gp": 38,
-   "fp": 82.3,
-   "hit": 49,
-   "blk": 62,
-   "toi": [
-    "30:47",
-    "28:55",
-    "28:31",
-    "26:31",
-    "25:04",
-    "27:08",
-    "26:03",
-    "26:17",
-    "30:00",
-    "33:37",
-    "28:43",
-    "26:49",
-    "24:34",
-    "30:32",
-    "30:11",
-    "30:45",
-    "27:57",
-    "25:38",
-    "31:11",
-    "29:50",
-    "25:42",
-    "27:39",
-    "26:57",
-    "27:03",
-    "27:08",
-    "25:39",
-    "24:26",
-    "27:00",
-    "26:51",
-    "28:38",
-    "24:53",
-    "27:12",
-    "19:28",
-    "23:52",
-    "26:25",
-    "28:52",
-    "23:02",
-    "25:08"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "06sqr": null,
-  "0769f": null,
-  "0769h": null,
-  "02zpp": {
-   "nhlId": 8478042,
-   "gp": 35,
-   "fp": 83.2,
-   "hit": 10,
-   "blk": 15,
-   "toi": [
-    "17:55",
-    "16:41",
-    "14:37",
-    "20:53",
-    "19:10",
-    "16:13",
-    "18:27",
-    "15:43",
-    "15:10",
-    "16:48",
-    "15:32",
-    "11:36",
-    "16:46",
-    "18:54",
-    "17:21",
-    "18:09",
-    "16:29",
-    "16:34",
-    "17:25",
-    "20:36",
-    "18:11",
-    "20:01",
-    "17:07",
-    "18:11",
-    "20:19",
-    "13:59",
-    "20:49",
-    "20:58",
-    "19:59",
-    "20:10",
-    "19:25",
-    "17:37",
-    "17:20",
-    "21:24",
-    "16:17"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "06une": null,
-  "0644c": null,
-  "0243f": {
-   "nhlId": 8477495,
-   "gp": 36,
-   "fp": 128.5,
-   "hit": 39,
-   "blk": 49,
-   "toi": [
-    "21:53",
-    "27:58",
-    "26:59",
-    "25:39",
-    "22:33",
-    "23:21",
-    "26:05",
-    "24:39",
-    "21:42",
-    "23:50",
-    "22:22",
-    "27:08",
-    "22:16",
-    "24:27",
-    "23:54",
-    "22:30",
-    "22:32",
-    "21:48",
-    "25:33",
-    "26:31",
-    "21:36",
-    "27:23",
-    "24:16",
-    "25:02",
-    "24:55",
-    "23:03",
-    "21:09",
-    "22:15",
-    "26:16",
-    "23:14",
-    "23:55",
-    "23:06",
-    "25:33",
-    "28:35",
-    "27:43",
-    "28:59"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "05ymj": {
-   "nhlId": 8483516,
-   "gp": 34,
-   "fp": 114.7,
-   "hit": 26,
-   "blk": 11,
-   "toi": [
-    "16:09",
-    "17:16",
-    "21:07",
-    "18:11",
-    "14:43",
-    "19:11",
-    "15:59",
-    "20:56",
-    "18:42",
-    "23:03",
-    "19:16",
-    "14:20",
-    "18:51",
-    "15:06",
-    "15:19",
-    "19:33",
-    "18:39",
-    "18:09",
-    "20:00",
-    "20:03",
-    "18:59",
-    "15:18",
-    "16:46",
-    "16:49",
-    "17:34",
-    "19:37",
-    "19:41",
-    "20:28",
-    "15:46",
-    "15:13",
-    "17:12",
-    "18:58",
-    "14:51",
-    "18:59"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "05xct": {
-   "nhlId": 8482982,
-   "gp": 18,
-   "fp": 88.25,
-   "toi": []
-  },
-  "06lkx": null,
-  "067xd": {
-   "nhlId": 8486171,
-   "gp": 35,
-   "fp": 77.6,
-   "hit": 36,
-   "blk": 13,
-   "toi": [
-    "18:09",
-    "18:11",
-    "15:35",
-    "18:20",
-    "16:59",
-    "16:29",
-    "14:18",
-    "15:49",
-    "15:18",
-    "16:41",
-    "17:26",
-    "15:29",
-    "15:37",
-    "16:03",
-    "15:28",
-    "14:19",
-    "13:48",
-    "17:09",
-    "14:37",
-    "15:21",
-    "17:10",
-    "17:00",
-    "13:09",
-    "17:18",
-    "13:10",
-    "15:41",
-    "16:54",
-    "12:27",
-    "14:27",
-    "13:05",
-    "14:00",
-    "16:26",
-    "11:56",
-    "19:56",
-    "13:35"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "06r61": null,
-  "05tqt": {
-   "nhlId": 8482740,
-   "gp": 32,
-   "fp": 126,
-   "hit": 26,
-   "blk": 18,
-   "toi": [
-    "21:38",
-    "17:40",
-    "17:51",
-    "18:58",
-    "17:09",
-    "17:21",
-    "22:02",
-    "19:05",
-    "17:59",
-    "19:06",
-    "20:53",
-    "18:59",
-    "19:25",
-    "20:40",
-    "21:04",
-    "17:05",
-    "17:13",
-    "19:09",
-    "19:15",
-    "16:13",
-    "19:48",
-    "21:41",
-    "20:44",
-    "20:15",
-    "19:55",
-    "20:41",
-    "20:25",
-    "21:47",
-    "16:40",
-    "16:45",
-    "22:50",
-    "21:49"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "042t2": {
-   "nhlId": 8479378,
-   "gp": 32,
-   "fp": 53.3,
-   "hit": 45,
-   "blk": 52,
-   "toi": [
-    "23:57",
-    "19:21",
-    "23:04",
-    "22:17",
-    "21:29",
-    "13:19",
-    "19:21",
-    "21:10",
-    "23:37",
-    "19:11",
-    "19:53",
-    "24:31",
-    "20:47",
-    "9:25",
-    "21:57",
-    "22:02",
-    "21:38",
-    "23:50",
-    "21:11",
-    "26:16",
-    "19:54",
-    "20:51",
-    "20:02",
-    "20:00",
-    "22:17",
-    "26:30",
-    "20:44",
-    "19:38",
-    "23:51",
-    "19:21",
-    "19:10",
-    "15:06"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "03rfo": {
-   "nhlId": 8478435,
-   "gp": 15,
-   "fp": 66.75,
-   "toi": []
-  },
-  "06ay2": {
-   "nhlId": 8484152,
-   "gp": 21,
-   "fp": 27.4,
-   "hit": 5,
-   "blk": 18,
-   "toi": [
-    "15:38",
-    "15:21",
-    "15:22",
-    "15:58",
-    "16:51",
-    "21:04",
-    "20:47",
-    "17:40",
-    "19:18",
-    "17:20",
-    "18:52",
-    "18:04",
-    "14:05",
-    "12:52",
-    "16:35",
-    "15:41",
-    "20:21",
-    "16:06",
-    "19:01",
-    "21:21",
-    "21:17"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
-  "076q3": null,
-  "06md8": null,
-  "06tb5": null,
-  "0769i": null,
-  "06mcs": null,
-  "031og": {
-   "nhlId": 8477479,
-   "gp": 31,
-   "fp": 51.6,
-   "hit": 15,
-   "blk": 5,
-   "toi": [
-    "16:11",
-    "18:28",
-    "9:58",
-    "19:33",
-    "17:41",
-    "20:46",
-    "16:49",
-    "13:41",
-    "17:39",
-    "18:31",
-    "15:34",
-    "13:30",
-    "16:30",
-    "17:30",
-    "16:56",
-    "18:55",
-    "18:02",
-    "13:22",
-    "14:02",
-    "15:39",
-    "22:22",
-    "16:46",
-    "17:22",
-    "16:32",
-    "16:06",
-    "17:16",
-    "20:46",
-    "17:50",
-    "16:18",
-    "18:15",
-    "16:51"
-   ],
-   "note": "includes hits and blocks (NHL season report)"
-  },
   "0644e": {
    "nhlId": 8484197,
-   "gp": 33,
-   "fp": 37.9,
-   "hit": 28,
+   "gp": 34,
+   "fp": 42.1,
+   "hit": 30,
    "blk": 11,
    "toi": [
+    "13:35",
     "15:31",
     "10:58",
     "10:01",
@@ -2631,6 +2383,52 @@
     "18:19",
     "9:15",
     "20:32"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
+  "04kyh": {
+   "nhlId": 8480801,
+   "gp": 36,
+   "fp": 168.3,
+   "hit": 149,
+   "blk": 9,
+   "toi": [
+    "15:13",
+    "15:54",
+    "17:01",
+    "20:20",
+    "16:17",
+    "14:56",
+    "18:38",
+    "16:24",
+    "17:39",
+    "18:27",
+    "17:03",
+    "12:15",
+    "17:12",
+    "16:58",
+    "16:53",
+    "13:41",
+    "15:47",
+    "16:51",
+    "13:12",
+    "21:29",
+    "16:57",
+    "19:20",
+    "14:58",
+    "16:17",
+    "14:48",
+    "17:22",
+    "13:13",
+    "13:31",
+    "19:59",
+    "16:19",
+    "16:32",
+    "17:34",
+    "17:12",
+    "16:02",
+    "19:37",
+    "16:33"
    ],
    "note": "includes hits and blocks (NHL season report)"
   },
@@ -2709,11 +2507,12 @@
   },
   "02ybn": {
    "nhlId": 8477504,
-   "gp": 22,
-   "fp": 56.7,
+   "gp": 23,
+   "fp": 57.6,
    "hit": 13,
-   "blk": 36,
+   "blk": 39,
    "toi": [
+    "29:57",
     "20:41",
     "25:33",
     "23:22",
@@ -2741,11 +2540,12 @@
   },
   "06kr3": {
    "nhlId": 8484770,
-   "gp": 13,
-   "fp": 28.6,
-   "hit": 39,
-   "blk": 12,
+   "gp": 14,
+   "fp": 29.3,
+   "hit": 41,
+   "blk": 13,
    "toi": [
+    "14:13",
     "18:15",
     "14:24",
     "11:37",
@@ -2762,14 +2562,65 @@
    ],
    "note": "includes hits and blocks (NHL season report)"
   },
+  "06b7a": null,
+  "042vx": {
+   "nhlId": 8479425,
+   "gp": 38,
+   "fp": 82.3,
+   "hit": 49,
+   "blk": 62,
+   "toi": [
+    "30:47",
+    "28:55",
+    "28:31",
+    "26:31",
+    "25:04",
+    "27:08",
+    "26:03",
+    "26:17",
+    "30:00",
+    "33:37",
+    "28:43",
+    "26:49",
+    "24:34",
+    "30:32",
+    "30:11",
+    "30:45",
+    "27:57",
+    "25:38",
+    "31:11",
+    "29:50",
+    "25:42",
+    "27:39",
+    "26:57",
+    "27:03",
+    "27:08",
+    "25:39",
+    "24:26",
+    "27:00",
+    "26:51",
+    "28:38",
+    "24:53",
+    "27:12",
+    "19:28",
+    "23:52",
+    "26:25",
+    "28:52",
+    "23:02",
+    "25:08"
+   ],
+   "note": "includes hits and blocks (NHL season report)"
+  },
+  "06sqr": null,
   "05ui5": null,
   "06hcw": {
    "nhlId": 8484762,
-   "gp": 33,
-   "fp": 141.5,
+   "gp": 34,
+   "fp": 144.5,
    "hit": 25,
    "blk": 9,
    "toi": [
+    "26:03",
     "21:09",
     "19:09",
     "19:16",
@@ -2807,7 +2658,6 @@
    "note": "includes hits and blocks (NHL season report)"
   },
   "0760t": null,
-  "06ims": null,
-  "06lo9": null
+  "06ims": null
  }
 }
