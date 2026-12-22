@@ -21,7 +21,8 @@ test('freePool: one row per free skater, this season and last by league, goalies
       [20252026, 'U20 Nationell', 27, 19, 25, 44], [20252026, 'HockeyAllsvenskan', 36, 6, 6, 12],
       [20262027, 'SHL', 9, 0, 1, 1], [20262027, 'HockeyAllsvenskan', 13, 6, 4, 10], [20262027, 'Czechia', 0, 0, 0, 0]] },
     { fx: 'g1', n: 'A Goalie', pos: 'G', y: 2025, pk: 41, tm: 'SEA', dob: '2006-12-01', st: 'FA', seasons: [] },
-    { fx: 'd1', n: 'No Games', pos: 'D', y: 2023, pk: 200, tm: 'UTA', dob: null, st: 'WW', seasons: null },
+    { fx: 'd1', n: 'No Games', pos: 'D', y: 2023, pk: 200, tm: 'UTA', dob: null, st: 'WW', seasons: [] },
+    { fx: 'x1', n: 'Page Unread', pos: 'C', y: 2023, pk: 202, tm: 'UTA', dob: null, st: 'FA', seasons: null },   // left out, never published blank
     { fx: null, n: 'No Id', pos: 'C', y: 2023, pk: 201, tm: 'UTA', st: 'FA', seasons: [] },
   ];
   const out = freePool(rows, { now: 2026, leagues: LG });

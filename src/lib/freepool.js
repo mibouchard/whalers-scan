@@ -30,7 +30,8 @@ export function freePool(rows, { now, leagues = {}, watch = [] }) {
   const line = (r, sea) => (r.seasons || []).filter(s => s[0] === sea && s[2] > 0)
     .map(s => [clean(leagues[s[1]] || s[1]), s[2], s[3] || 0, s[4] || 0].join(':')).join(';');
   const num = v => (typeof v === 'number' && isFinite(v) ? v : '');
-  return (rows || []).filter(r => r && r.fx && r.pos !== 'G' && r.y && r.pk).map(r => {
+  // seasons is null when his NHL page could not be read today: he is left out, so the page keeps what it already knew
+  return (rows || []).filter(r => r && r.fx && r.pos !== 'G' && r.y && r.pk && Array.isArray(r.seasons)).map(r => {
     const w = best.get(r.fx) || {};
     return [r.fx, clean(r.n), POS[r.pos] || r.pos, r.y, r.pk, r.tm || '', ageOct1(r.dob, now) ?? '', r.st, clean(w.team), num(w.gem), num(w.tr), num(w.rgp), line(r, last), line(r, cur)].join('|');
   });
