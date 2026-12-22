@@ -24,6 +24,7 @@
 //   are 23 or under today and not marked "Not Eligible" for the minors. Their rows carry older: true and m (true =
 //   Minors Eligible, null = badge not read); `older` at the top level counts them. They are best effort: `coverage` and
 //   the 95% guard below describe the four core classes only, and a failure in the older section never fails the step.
+// Also writes data/fo/freepool.json, the small copy the Front Office page reads: src/lib/freepool.js has the shape.
 // Run alone:  node src/tools/draftees.js            (ARGS=rescan widens the id-block search even when every pick has an id)
 import { loadEngine } from '../env.js';
 import { torontoDate, readJSON, writeJSON, NHL_TEAMS } from '../lib/config.js';
@@ -33,6 +34,7 @@ import { getJSONr } from '../lib/util.js';
 import { makeMatcher, fxSplit, fold, nameKey, rusKey, fxGroup, posGroup } from '../lib/names.js';
 import { minorsEligible } from '../lib/minors.js';
 import { OLDER_MAX_AGE, olderYears, ageOn, keepOlder, seasonFloor } from '../lib/older.js';
+import { FREEPOOL_COLS, freePool } from '../lib/freepool.js';
 
 const WS = loadEngine();
 const today = torontoDate();
@@ -250,5 +252,9 @@ const core = out.filter(r => !r.older);
 const coverage = { picks: picks.length, free: core.length, nhlId: core.filter(r => r.nid).length, fx: picks.length - noFx.length, pages: done, missingNhlId: picks.filter(p => !idmap.ids[key(p)]).map(p => `${p.y} #${p.pk} ${p.first} ${p.last} (${p.tm})`), noFx, noPage };
 const res = { at: new Date().toISOString(), d: today, years: YEARS, coverage, older: olderStat, czech, notes, rows: out };
 writeJSON('data/adhoc/draftees.json', res);
+// The same pool, cut down to what the Front Office page reads (src/lib/freepool.js). fawatch ran just before this step.
+const fw = readJSON('data/adhoc/fawatch.json'); const fwToday = fw && fw.at && torontoDate(new Date(fw.at)) === today;
+const pool = freePool(out, { now: NOW, leagues: LG, watch: fwToday ? fw.skaters : [] });
+writeJSON('data/fo/freepool.json', { at: res.at, d: today, src: 'NHL player pages (season lines, birthdates, draft records); Fantrax status', cols: FREEPOOL_COLS, n: pool.length, rows: pool });
 console.log(`draftees: ${core.length} free of ${picks.length} picks; pages ${done}/${core.length}; no NHL id ${coverage.missingNhlId.length}; no Fantrax id ${noFx.length}; Czech lines ${czech};`, notes.join('; ') || 'no notes');
 if (done < core.length * 0.95) throw new Error(`draftees: only ${done} of ${core.length} free draftees have a fresh page (${coverage.missingNhlId.length} picks without an NHL id, ${noPage.length} page problems)`);
