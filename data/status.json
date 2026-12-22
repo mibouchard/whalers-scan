@@ -1,6 +1,6 @@
 {
  "d": "2026-12-21",
- "at": "2026-12-21T10:15:36.652Z",
+ "at": "2026-12-22T00:08:57.306Z",
  "mode": "full",
  "status": {
   "AHL": "ok",
@@ -28,6 +28,8 @@
   "nextPeriod": "ok",
   "leagueInfo": "ok"
  },
- "stale": {},
+ "stale": {
+  "QMJHL": "no change in games played over the last 4 daily points (since 2026-12-19): the site may be serving old numbers"
+ },
  "subset": []
 }

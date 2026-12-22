@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T10:17:47.600Z",
+ "at": "2026-12-22T00:11:58.448Z",
  "week": "2026-12-21",
  "period": 13,
  "scoring": "G 3, A 2, PPP 1, SHG 2, GWG 1, +/- 0.5, BLK 0.2, HIT 0.2, PIM 0.25, SOG 0.1; G: W 5, SO 5, SV 0.25, GA -1",
@@ -448,7 +448,7 @@
    "id": "02zpp",
    "name": "Viktor Arvidsson",
    "nhlTeam": "DET",
-   "pos": "LW",
+   "pos": "RW",
    "elig": "RW",
    "status": "ACTIVE",
    "salary": 5,
@@ -464,7 +464,7 @@
    "nhlTeam": "NYI",
    "pos": "G",
    "elig": "G",
-   "status": "ACTIVE",
+   "status": "INJURED_RESERVE",
    "salary": 8.25,
    "games": 3,
    "days": [
@@ -581,7 +581,7 @@
    "nhlTeam": "CBJ",
    "pos": "G",
    "elig": "G",
-   "status": "MINORS",
+   "status": "ACTIVE",
    "salary": 5,
    "games": 4,
    "days": [
@@ -626,7 +626,7 @@
    "nhlTeam": "COL",
    "pos": "RW",
    "elig": "RW",
-   "status": "ACTIVE",
+   "status": "RESERVE",
    "salary": 0.953,
    "games": 1,
    "days": [
@@ -667,7 +667,7 @@
    "nhlTeam": "NYI",
    "pos": "D",
    "elig": "D",
-   "status": "RESERVE",
+   "status": "ACTIVE",
    "salary": 1.5,
    "games": 3,
    "days": [
@@ -694,9 +694,9 @@
    "id": "06bao",
    "name": "Denver Barkey",
    "nhlTeam": "PHI",
-   "pos": "C",
+   "pos": "LW",
    "elig": "C",
-   "status": "RESERVE",
+   "status": "ACTIVE",
    "salary": 0.926,
    "games": 2,
    "days": [
@@ -994,7 +994,7 @@
    "nhlTeam": "VAN",
    "pos": "D",
    "elig": "D",
-   "status": "ACTIVE",
+   "status": "RESERVE",
    "salary": 7.25,
    "games": 2,
    "days": [
@@ -1136,7 +1136,7 @@
    "id": "02zpp",
    "name": "Viktor Arvidsson",
    "nhlTeam": "DET",
-   "pos": "LW",
+   "pos": "RW",
    "elig": "RW",
    "status": "ACTIVE",
    "salary": 5,
@@ -1152,7 +1152,7 @@
    "nhlTeam": "NYI",
    "pos": "G",
    "elig": "G",
-   "status": "ACTIVE",
+   "status": "INJURED_RESERVE",
    "salary": 8.25,
    "games": 3,
    "days": [
@@ -1269,7 +1269,7 @@
    "nhlTeam": "CBJ",
    "pos": "G",
    "elig": "G",
-   "status": "MINORS",
+   "status": "ACTIVE",
    "salary": 5,
    "games": 4,
    "days": [
@@ -1314,7 +1314,7 @@
    "nhlTeam": "COL",
    "pos": "RW",
    "elig": "RW",
-   "status": "ACTIVE",
+   "status": "RESERVE",
    "salary": 0.953,
    "games": 1,
    "days": [
@@ -1355,7 +1355,7 @@
    "nhlTeam": "NYI",
    "pos": "D",
    "elig": "D",
-   "status": "RESERVE",
+   "status": "ACTIVE",
    "salary": 1.5,
    "games": 3,
    "days": [
@@ -1382,9 +1382,9 @@
    "id": "06bao",
    "name": "Denver Barkey",
    "nhlTeam": "PHI",
-   "pos": "C",
+   "pos": "LW",
    "elig": "C",
-   "status": "RESERVE",
+   "status": "ACTIVE",
    "salary": 0.926,
    "games": 2,
    "days": [
@@ -1682,7 +1682,7 @@
    "nhlTeam": "VAN",
    "pos": "D",
    "elig": "D",
-   "status": "ACTIVE",
+   "status": "RESERVE",
    "salary": 7.25,
    "games": 2,
    "days": [
@@ -2016,7 +2016,7 @@
   "067xd": {
    "nhlId": 8486171,
    "gp": 36,
-   "fp": 84.3,
+   "fp": 84.8,
    "hit": 39,
    "blk": 15,
    "toi": [
