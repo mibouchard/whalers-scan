@@ -108,9 +108,31 @@ export function freeMap(info) {
   const m = {}; for (const [id, v] of Object.entries(info.playerInfo)) if (v && (v.status === 'FA' || v.status === 'WW')) m[id] = v.status;
   return m;
 }
-// What changed between two league.json `teams` maps (rows are [fxId, status, salaryM, pos, name, nhlTeam]; each team's
-// next-period roster is compared, falling back to its current one): adds (from null), drops (to null), status changes
-// and salary changes. A trade shows as a drop on one team and an add on the other.
+// Every position a player can fill in our league, in lineup order, as one string ("C,LW"). getLeagueInfo lists them per
+// player (eligiblePos, e.g. "LW,C"; Fantrax adds some during the season). '' when the feed is down or does not know him.
+const POS_ORDER = ['C', 'LW', 'RW', 'D', 'G'];
+export function eligibility(info, id) {
+  const has = new Set(String(info?.playerInfo?.[id]?.eligiblePos || '').split(/[,/]/).map(x => x.trim().toUpperCase()));
+  return POS_ORDER.filter(x => has.has(x)).join(',');
+}
+// id -> positions: every rostered player, plus the free agents (FA, WW) who can fill more than one. null without the feed.
+export function eligMap(info, rostered) {
+  if (!info || !info.playerInfo) return null;
+  const m = {};
+  for (const id of rostered) { const e = eligibility(info, id); if (e) m[id] = e; }
+  for (const [id, v] of Object.entries(info.playerInfo)) if (!m[id] && v && (v.status === 'FA' || v.status === 'WW')) { const e = eligibility(info, id); if (e.includes(',')) m[id] = e; }
+  return m;
+}
+// Who owns each future draft pick: getDraftPicks reduced to its four fields, in Fantrax's own order. A row without a
+// year, a round and both owners is left out; null when nothing usable is left, so an empty answer never replaces a good file.
+export function futurePicks(feed) {
+  const rows = (Array.isArray(feed?.futureDraftPicks) ? feed.futureDraftPicks : []).filter(p => p && +p.year && +p.round && p.originalOwnerTeamId && p.currentOwnerTeamId)
+    .map(p => ({ year: +p.year, round: +p.round, originalOwnerTeamId: p.originalOwnerTeamId, currentOwnerTeamId: p.currentOwnerTeamId }));
+  return rows.length ? rows : null;
+}
+// What changed between two league.json `teams` maps (rows are [fxId, status, salaryM, pos, name, nhlTeam, elig]; each
+// team's next-period roster is compared, falling back to its current one): adds (from null), drops (to null), status
+// changes and salary changes. A trade shows as a drop on one team and an add on the other.
 export function diffMoves(prevTeams, teams) {
   const moves = []; const view = t => t ? (t.next || t.cur || null) : null;
   for (const [tid, t] of Object.entries(teams || {})) {

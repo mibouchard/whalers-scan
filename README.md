@@ -91,7 +91,7 @@ Column values worth knowing: `dr` = `post` / `pre` / blank (draft status, above)
 ```
 { at, period, nextPeriod,
   periodDates: { cur: { start, end }, next: { start, end } | null },
-  teams: { <teamId>: { short, name, cur: [[fxId, status, salaryM, pos, name, nhlTeam]], next: [...] | null } },
+  teams: { <teamId>: { short, name, cur: [[fxId, status, salaryM, pos, name, nhlTeam, elig]], next: [...] | null } },
   hfd: { cur:  { counts: { active, reserve, ir, minors, main }, cap: { active, reserve, dead, ir, used, room, roomAfterIR } },
          next: { same } | null,
          ir: [{ id, name, salary, ret }],          // ret = expected return from data/pool.json, or null
@@ -103,12 +103,16 @@ Column values worth knowing: `dr` = `post` / `pre` / blank (draft status, above)
   unknownIds: [...], notes: [...] }
 ```
 
-`a`, `h` and `team` are short codes (HFD, CGY, ...). `status` is `ACTIVE`, `RESERVE`, `MINORS` or `INJURED_RESERVE`. `moves` compares every team's next-period roster with the previous `league.json` (written at `movesSince`): an add has `from: null`, a drop `to: null`, a trade is a drop on one team and an add on the other. `pa` is null: the public standings feed has no points against. `warnings` describe the next-period roster.
+`a`, `h` and `team` are short codes (HFD, CGY, ...). `status` is `ACTIVE`, `RESERVE`, `MINORS` or `INJURED_RESERVE`. `pos` is the one position Fantrax files the player under on that roster; `elig` is every position he can fill in this league (`C,LW`), or blank when Fantrax's player feed failed. `moves` compares every team's next-period roster with the previous `league.json` (written at `movesSince`): an add has `from: null`, a drop `to: null`, a trade is a drop on one team and an add on the other. `pa` is null: the public standings feed has no points against. `warnings` describe the next-period roster.
 
 ### `data/fo/` (ready-to-write dashboard documents, also from `league.js`)
 - `rosters.json`: `{ asOf, src: "Fantrax getTeamRosters", period, teams: { <teamId>: [[fxId, status, salaryM, pos, name], ...] }, dead: { <teamId>: 0.588 } }`. Next period's rosters, or the current ones when there is no next. A team with fewer than 25 rows is left out and named in `league.json` `notes`.
 - `scores.json`: `{ asOf, period, matchups: [{ a, h, as, hs }] }`.
 - `standings.json`: `{ asOf, rows: [...] }`, only written once wins or losses exist.
+- `picks.json`: `{ asOf, src: "Fantrax getDraftPicks", futureDraftPicks: [{ year, round, originalOwnerTeamId, currentOwnerTeamId }] }`: who owns every future draft pick, in Fantrax's own order.
+- `elig.json`: `{ asOf, src: "Fantrax getLeagueInfo", elig: { <fxId>: "C,LW" } }`: every position each rostered player can fill, plus the free agents (FA, WW) who can fill more than one. Fantrax adds positions during the season.
+
+When Fantrax does not answer for `picks.json` or `elig.json`, the last file stays (its `asOf` is its age) and `league.json` `notes` says so.
 
 `asOf` is an ISO time with the Toronto offset.
 

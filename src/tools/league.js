@@ -5,10 +5,14 @@
 //   data/fo/rosters.json    ready-to-write Front Office doc: rosters as of the next period (falling back to the current one)
 //   data/fo/scores.json     ready-to-write Front Office doc: this period's matchups
 //   data/fo/standings.json  ready-to-write Front Office doc (only written when wins and losses are present)
-// Each part is optional: a feed that fails is named under notes and its part is null (free agents are never inferred).
+//   data/fo/picks.json      ready-to-write Front Office doc: who owns every future draft pick
+//   data/fo/elig.json       ready-to-write Front Office doc: every position each rostered player can fill, plus the free
+//                           agents who can fill more than one
+// Each part is optional: a feed that fails is named under notes and its part is null (free agents are never inferred);
+// picks.json and elig.json are then left as they were, so their asOf says how old they are.
 // Team keys are Fantrax team ids; `short` / a / h / team are the short codes (HFD, CGY, ...).
 import { TEAM_ID, MY, DEAD_CAP, TEAMS, short, isoToronto, readJSON, writeJSON } from '../lib/config.js';
-import { getLeagueInfo, getPlayerIds, getAdp, getStandings, getMatchupScores, rosterBundle, counts, capOf, rosterWarnings, salaryM, namer, periodDates, freeMap, diffMoves } from '../lib/fantrax.js';
+import { getLeagueInfo, getPlayerIds, getAdp, getStandings, getMatchupScores, getDraftPicks, rosterBundle, counts, capOf, rosterWarnings, salaryM, namer, periodDates, freeMap, diffMoves, eligibility, eligMap, futurePicks } from '../lib/fantrax.js';
 import { errText } from '../lib/util.js';
 import { refreshDeadCap } from '../lib/deadcap.js';
 
@@ -18,11 +22,12 @@ const part = async (label, fn) => { try { return await fn(); } catch (e) { notes
 
 const ro = await rosterBundle(); // throws when even the current rosters cannot be read: nothing useful to write then
 notes.push(...ro.notes);
-const [info, ids, adp, standings, scores] = await Promise.all([
-  part('getLeagueInfo', getLeagueInfo), part('getPlayerIds', getPlayerIds), part('getAdp', getAdp), part('getStandings', getStandings), part('getMatchupScores', () => getMatchupScores()),
+const [info, ids, adp, standings, scores, picks] = await Promise.all([
+  part('getLeagueInfo', getLeagueInfo), part('getPlayerIds', getPlayerIds), part('getAdp', getAdp), part('getStandings', getStandings), part('getMatchupScores', () => getMatchupScores()), part('getDraftPicks', getDraftPicks),
 ]);
 const name = namer(ids, adp);
-const row = i => [i.id, i.status, salaryM(i), i.position || '', name(i.id) || '', ids?.[i.id]?.team || ''];
+// pos is the one position Fantrax files him under on this roster; the last value is every position he can fill
+const row = i => [i.id, i.status, salaryM(i), i.position || '', name(i.id) || '', ids?.[i.id]?.team || '', eligibility(info, i.id)];
 
 // ---- teams ----
 const teams = {};
@@ -90,5 +95,11 @@ writeJSON('data/fo/rosters.json', { asOf, src: 'Fantrax getTeamRosters', period:
 if (sc) writeJSON('data/fo/scores.json', { asOf, period: sc.period, matchups: sc.matchups });
 if (st && st.rows.some(r => r.w != null && r.l != null && (r.w || r.l))) writeJSON('data/fo/standings.json', { asOf, rows: st.rows });
 else if (st) notes.push('fo/standings: not written (no wins or losses yet)');
+const future = futurePicks(picks);
+if (future) writeJSON('data/fo/picks.json', { asOf, src: 'Fantrax getDraftPicks', futureDraftPicks: future });
+else if (picks) notes.push('fo/picks: not written (no future picks in the answer)');
+const elig = eligMap(info, Object.values(teams).flatMap(t => [...t.cur, ...(t.next || [])].map(r => r[0])));
+if (elig && Object.keys(elig).length) writeJSON('data/fo/elig.json', { asOf, src: 'Fantrax getLeagueInfo', elig });
+else if (info) notes.push('fo/elig: not written (no eligible positions in the answer)');
 writeJSON('data/league.json', out);
-console.log(`period ${ro.period}/${ro.nextPeriod ?? '-'} | teams ${Object.keys(teams).length} | free ${free ? Object.keys(free).length : 'UNKNOWN'} | moves ${moves.length} | HFD ${hfd.next ? JSON.stringify(hfd.next.counts) : '-'} room ${hfd.next?.cap.room ?? hfd.cur?.cap.room} | warnings ${hfd.warnings.length}${notes.length ? ' | ' + notes.join('; ') : ''}`);
+console.log(`period ${ro.period}/${ro.nextPeriod ?? '-'} | teams ${Object.keys(teams).length} | free ${free ? Object.keys(free).length : 'UNKNOWN'} | moves ${moves.length} | picks ${future ? future.length : '-'} | elig ${elig ? Object.keys(elig).length : '-'} | HFD ${hfd.next ? JSON.stringify(hfd.next.counts) : '-'} room ${hfd.next?.cap.room ?? hfd.cur?.cap.room} | warnings ${hfd.warnings.length}${notes.length ? ' | ' + notes.join('; ') : ''}`);

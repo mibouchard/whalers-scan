@@ -7,7 +7,7 @@ import path from 'node:path';
 
 process.env.WS_STATE_DIR ||= fs.mkdtempSync(path.join(os.tmpdir(), 'ws-state-'));
 const { skaterFP, goalieFP, gameLogFP } = await import('../src/lib/scoring.js');
-const { capOf, counts, rosterWarnings, periodForDate, periodDates, diffMoves, freeMap, namer } = await import('../src/lib/fantrax.js');
+const { capOf, counts, rosterWarnings, periodForDate, periodDates, diffMoves, freeMap, namer, eligibility, eligMap, futurePicks } = await import('../src/lib/fantrax.js');
 const { makeMatcher, nameKey } = await import('../src/lib/names.js');
 const { rowsFromGame } = await import('../src/lib/nhl.js');
 const { retry, withDeadline, nhlReportRows, nhlReportFilter } = await import('../src/lib/util.js');
@@ -57,6 +57,21 @@ test('moves: adds, drops, status and salary changes', () => {
     { team: 'CGY', id: 'b', name: 'B Two', from: null, to: 'MINORS', salaryFrom: null, salaryTo: 0 },
   ]);
   assert.deepEqual(diffMoves(now, now), []);
+  // the first run after the seventh value (every position) was added compares six-value rows with seven-value rows
+  const seven = { T1: { short: 'HFD', cur: [], next: now.T1.next.map(r => [...r, 'C,LW']) }, T2: { short: 'CGY', cur: [], next: now.T2.next.map(r => [...r, '']) } };
+  assert.deepEqual(diffMoves(now, seven), []);
+});
+test('eligible positions: lineup order, unknown stays blank, free agents only when they can fill more than one', () => {
+  const info = { playerInfo: { a: { eligiblePos: 'LW,C', status: 'T' }, b: { eligiblePos: 'LW,RW,C', status: 'T' }, c: { eligiblePos: 'D', status: 'T' }, d: { status: 'T' }, e: { eligiblePos: 'RW, C', status: 'FA' }, f: { eligiblePos: 'RW', status: 'FA' }, g: { eligiblePos: 'LW/RW', status: 'WW' }, h: { eligiblePos: 'C,LW', status: 'X' }, i: { eligiblePos: 'Skt', status: 'FA' } } };
+  assert.equal(eligibility(info, 'a'), 'C,LW'); assert.equal(eligibility(info, 'b'), 'C,LW,RW'); assert.equal(eligibility(info, 'c'), 'D');
+  assert.equal(eligibility(info, 'd'), '', 'no list: unknown, never guessed'); assert.equal(eligibility(info, 'nobody'), ''); assert.equal(eligibility(null, 'a'), '');
+  assert.deepEqual(eligMap(info, ['a', 'b', 'c', 'd', 'a']), { a: 'C,LW', b: 'C,LW,RW', c: 'D', e: 'C,RW', g: 'LW,RW' });
+  assert.equal(eligMap(null, ['a']), null); assert.equal(eligMap({}, ['a']), null);
+});
+test('future picks: four fields in the feed\'s order; an empty or broken answer is null, not an empty list', () => {
+  const feed = { currentDraftPicks: [], futureDraftPicks: [{ year: 2027, round: 2, originalOwnerTeamId: 'T1', currentOwnerTeamId: 'T2', extra: 1 }, { year: '2028', round: '1', originalOwnerTeamId: 'T2', currentOwnerTeamId: 'T2' }, { year: 2028, round: 2, originalOwnerTeamId: 'T2' }, null] };
+  assert.deepEqual(futurePicks(feed), [{ year: 2027, round: 2, originalOwnerTeamId: 'T1', currentOwnerTeamId: 'T2' }, { year: 2028, round: 1, originalOwnerTeamId: 'T2', currentOwnerTeamId: 'T2' }]);
+  assert.equal(futurePicks({ futureDraftPicks: [] }), null); assert.equal(futurePicks({}), null); assert.equal(futurePicks(null), null);
 });
 test('free agents come only from Fantrax status; names fall back to ADP', () => {
   assert.deepEqual(freeMap({ playerInfo: { a: { status: 'FA' }, b: { status: 'T' }, c: { status: 'WW' } } }), { a: 'FA', c: 'WW' });
