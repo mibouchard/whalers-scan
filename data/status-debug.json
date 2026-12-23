@@ -1,0 +1,38 @@
+{
+ "d": "2026-12-23",
+ "at": "2026-12-23T17:40:51.115Z",
+ "mode": "debug",
+ "status": {
+  "Liiga": "ok"
+ },
+ "errors": {},
+ "fantrax": {
+  "rosters": "ok",
+  "period": 13,
+  "ownPeriod": 14,
+  "nextPeriod": "ok",
+  "leagueInfo": "ok"
+ },
+ "stale": {},
+ "subset": [
+  "Liiga"
+ ],
+ "cov": {
+  "Liiga": [
+   480,
+   53,
+   226,
+   5,
+   0
+  ]
+ },
+ "checks": {
+  "dropped": [],
+  "ambiguous": [],
+  "veteran": [],
+  "rejected": [
+   "Liiga||Saku Salminen|SAI|position: Liiga lists D, Fantrax 031ul C"
+  ]
+ },
+ "leagueNotes": {}
+}
