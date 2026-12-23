@@ -244,23 +244,18 @@ window.WS = (() => {
       return out;
     };
   }
-  // Liiga goalies are not in the skater feed. The goalie feed's address is not documented, so the likely ones are tried in
-  // turn and whichever answers with goalie rows is used; if none does, skaters still load and a note says so.
+  // Liiga goalies are not in the skater feed: they have their own dataType, basicStatsGk, one row per goalie. In it games
+  // counts the games he dressed for and playedGames the ones he played in, savePercentage is out of 100 and timeOnIce is in
+  // seconds. (Until Dec 23, 2026 this adapter tried other names for the feed, none of which exists, so the scan had no Liiga
+  // goalies at all; only a line under leagueNotes said so.)
   async function liigaGoalies(y) {
-    const base = 'https://liiga.fi/api/v2/';
-    const urls = ['goalkeeperStats', 'goalieStats', 'goalkeeperBasicStats', 'goalkeepers'].map(t => `players/stats/summed/${y}/${y}/runkosarja/true?dataType=${t}`)
-      .concat([`goalkeepers/stats/summed/${y}/${y}/runkosarja/true`, `players/stats/summed/${y}/${y}/runkosarja/true?dataType=basicStats&goalkeepers=true`]);
-    const pct = v => { const x = parseFloat(v); return isNaN(x) ? '' : (x > 1 ? x / 100 : x).toFixed(3); };
-    const mmss = v => { if (v == null || v === '') return ''; if (/:/.test(String(v))) return String(v); const s = +v; return isNaN(s) ? '' : Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0'); };
-    for (const u of urls) {
-      try {
-        const r = await fetch(base + u); if (!r.ok) continue;
-        const j = await r.json(); const list = (Array.isArray(j) ? j : []).filter(x => x && !x.removed && x.playerId != null && (x.goalkeeper === true || x.role === 'MV' || x.saves != null || x.savePercentage != null || x.blockedShots != null && x.goalsAgainstAverage != null));
-        if (!list.length) continue;
-        return { via: u.split('?')[1] || u.split('/')[0], rows: list.map(x => ({ goalie: 1, sid: x.playerId, first: x.firstName, last: x.lastName, pos: 'G', team: x.teamShortName, gp: x.playedGames ?? x.games ?? 0, svp: pct(x.savePercentage ?? x.savePct ?? x.savesPercentage), gaa: x.goalsAgainstAverage ?? x.gaa ?? '', w: x.wins ?? x.won ?? '', min: mmss(x.timeOnIce ?? x.minutes ?? x.playedTime) })) };
-      } catch (e) { }
-    }
-    return { via: null, rows: [] };
+    const list = await J(`https://liiga.fi/api/v2/players/stats/summed/${y}/${y}/runkosarja/true?dataType=basicStatsGk`);
+    const num = (v, d) => v == null || v === '' || isNaN(+v) ? '' : (+v).toFixed(d);
+    const mmss = v => v == null || v === '' || isNaN(+v) ? '' : Math.floor(+v / 60) + ':' + String(Math.round(+v % 60)).padStart(2, '0');
+    const rows = (Array.isArray(list) ? list : []).filter(x => x && !x.removed && x.goalkeeper !== false && x.playerId != null)
+      .map(x => ({ goalie: 1, sid: x.playerId, first: x.firstName, last: x.lastName, pos: 'G', team: x.teamShortName, gp: x.playedGames ?? 0, svp: x.savePercentage == null ? '' : num(x.savePercentage / 100, 3), gaa: num(x.goalsAgainstAvg, 2), w: x.gkWins ?? '', min: mmss(x.timeOnIce) }));
+    if (!rows.length) throw new Error('the goalie feed answered with no goalies');
+    return rows;
   }
   function liiga() {
     return async () => {
@@ -269,10 +264,9 @@ window.WS = (() => {
       const cur = await get(`https://liiga.fi/api/v2/players/stats/summed/${y}/${y}/runkosarja/true?dataType=basicStats`);
       let P = ls.get('ws.prev.liiga', null);
       if (!P || P.s !== y - 1) { const pr = await get(`https://liiga.fi/api/v2/players/stats/summed/${y - 1}/${y - 1}/runkosarja/true?dataType=basicStats`); P = { s: y - 1, m: {} }; pr.forEach(r => { if (r.playedGames >= 10 && !r.goalkeeper) P.m[r.playerId] = +(r.points / r.playedGames).toFixed(2); }); ls.set('ws.prev.liiga', P); }
-      const notes = [];
-      let gk = cur.filter(r => !r.removed && r.goalkeeper).map(r => ({ goalie: 1, sid: r.playerId, first: r.firstName, last: r.lastName, pos: 'G', team: r.teamShortName, gp: r.playedGames }));
-      const extra = await liigaGoalies(y).catch(() => ({ via: null, rows: [] }));
-      if (extra.rows.length) { gk = extra.rows; notes.push('goalies from ' + extra.via); } else if (!gk.length) notes.push('no goalie feed answered: Liiga goalies are missing');
+      // without its goalies the league is only partly read: say so in its status, where a retry and the morning report see it
+      let gk = [], partial = null;
+      try { gk = await liigaGoalies(y); } catch (e) { partial = 'goalies missing: ' + e.message; }
       const DB = ls.get('ws.dob.liiga', {}); const need = [...cur.filter(r => !r.removed), ...gk.map(g => ({ playerId: g.sid }))].filter(r => !DB[r.playerId]).map(r => r.playerId);
       for (let i = 0; i < need.length; i += 25) await Promise.all(need.slice(i, i + 25).map(async id => { try { const j = await fetch('https://liiga.fi/api/v2/players/info/' + id).then(r => r.json()); if (j.dateOfBirth) DB[id] = j.dateOfBirth; } catch (e) { } }));
       ls.set('ws.dob.liiga', DB);
@@ -282,7 +276,7 @@ window.WS = (() => {
       const seen = new Set();
       const out = cur.filter(r => !r.removed && !r.goalkeeper).map(r => ({ sid: r.playerId, first: r.firstName, last: r.lastName, pos: r.role === 'P' ? 'D' : 'F', team: r.teamShortName, gp: r.playedGames, g: r.goals, a: r.assists, pts: r.points, ppp: pp(r), dob: DB[r.playerId], prev: P.m[r.playerId] ?? null }));
       for (const g of gk) { if (seen.has(g.sid)) continue; seen.add(g.sid); out.push({ ...g, dob: DB[g.sid] }); }
-      out.ppp = hasPPA ? 'points' : 'goals'; out.notes = notes;
+      out.ppp = hasPPA ? 'points' : 'goals'; out.partial = partial;
       return out;
     };
   }
