@@ -1,21 +1,9 @@
 {
- "at": "2026-12-23T03:00:59.529Z",
- "date": "2026-12-22",
- "gamesFinal": 5,
- "gamesPending": [
-  "STL@TBL",
-  "WPG@NSH",
-  "CGY@DAL",
-  "LAK@MIN",
-  "VGK@ANA",
-  "SJS@SEA"
- ],
+ "at": "2026-12-24T03:00:40.804Z",
+ "date": "2026-12-23",
+ "gamesFinal": 0,
+ "gamesPending": [],
  "candidates": [],
- "nearMisses": [
-  "Kyle MacLean (NYI, 27): 6.45 FP, no usage signal, 10:17 TOI",
-  "Charlie Coyle (CBJ, 34): 7.8 FP, 19:16 TOI, no M badge",
-  "Ivan Provorov (CBJ, 29): 6.8 FP, 24:33 TOI, power-play point, no M badge",
-  "J.T. Compher (DET, 31): 6 FP, power-play point, 15:38 TOI, no M badge"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
