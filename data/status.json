@@ -1,6 +1,6 @@
 {
- "d": "2026-12-23",
- "at": "2026-12-23T10:15:31.227Z",
+ "d": "2026-12-24",
+ "at": "2026-12-24T10:15:29.370Z",
  "mode": "full",
  "status": {
   "AHL": "ok",
@@ -29,12 +29,14 @@
   "leagueInfo": "ok"
  },
  "stale": {
-  "WHL": "no change in games played over the last 4 daily points (since 2026-12-20): the site may be serving old numbers",
-  "QMJHL": "no change in games played over the last 5 daily points (since 2026-12-19): the site may be serving old numbers",
-  "USHL": "no change in games played over the last 4 daily points (since 2026-12-20): the site may be serving old numbers",
-  "SHL": "no change in games played over the last 4 daily points (since 2026-12-20): the site may be serving old numbers",
-  "Allsvenskan": "no change in games played over the last 4 daily points (since 2026-12-20): the site may be serving old numbers",
-  "NCAA": "no change in games played over the last 4 daily points (since 2026-12-20): the site may be serving old numbers"
+  "OHL": "no change in games played over the last 4 daily points (since 2026-12-21): the site may be serving old numbers",
+  "WHL": "no change in games played over the last 5 daily points (since 2026-12-20): the site may be serving old numbers",
+  "QMJHL": "no change in games played over the last 6 daily points (since 2026-12-19): the site may be serving old numbers",
+  "USHL": "no change in games played over the last 5 daily points (since 2026-12-20): the site may be serving old numbers",
+  "SHL": "no change in games played over the last 5 daily points (since 2026-12-20): the site may be serving old numbers",
+  "Allsvenskan": "no change in games played over the last 5 daily points (since 2026-12-20): the site may be serving old numbers",
+  "J20": "no change in games played over the last 4 daily points (since 2026-12-21): the site may be serving old numbers",
+  "NCAA": "no change in games played over the last 5 daily points (since 2026-12-20): the site may be serving old numbers"
  },
  "subset": []
 }

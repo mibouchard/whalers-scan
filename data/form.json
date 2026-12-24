@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T10:17:12.102Z",
+ "at": "2026-12-24T10:16:43.658Z",
  "window": 5,
  "scoring": "league",
  "players": {
@@ -916,6 +916,11 @@
    "Dmitri Gamzin",
    "NYI",
    "G"
+  ],
+  "076ig": [
+   "Adam Goljer",
+   "LAK",
+   "D"
   ]
  }
 }

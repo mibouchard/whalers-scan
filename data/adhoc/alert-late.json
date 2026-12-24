@@ -1,20 +1,11 @@
 {
- "at": "2026-12-23T10:17:49.499Z",
- "date": "2026-12-22",
+ "at": "2026-12-24T10:17:00.904Z",
+ "date": "2026-12-23",
  "late": true,
- "lateGames": [
-  "STL@TBL",
-  "WPG@NSH",
-  "CGY@DAL",
-  "LAK@MIN",
-  "VGK@ANA",
-  "SJS@SEA"
- ],
- "gamesFinal": 6,
+ "lateGames": [],
+ "gamesFinal": 0,
  "gamesPending": [],
  "candidates": [],
- "nearMisses": [
-  "Chandler Stephenson (SEA, 32): 6.9 FP, 16:42 TOI, power-play point, no M badge"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
