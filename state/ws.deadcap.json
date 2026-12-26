@@ -12,7 +12,7 @@
    "name": "Drew Helleson",
    "dropped": "2026-11-09",
    "hit": 0.275,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "sal": 1.1
   },
   "01zt0": {
@@ -40,7 +40,7 @@
    "name": "Tyler Bertuzzi",
    "dropped": "2026-12-17",
    "hit": 1.375,
-   "checked": "2026-12-22",
+   "checked": "2026-12-26",
    "sal": 5.5
   },
   "0769i": {
@@ -52,6 +52,6 @@
   }
  },
  "total": 3.452,
- "at": "2026-12-25T10:16:54.219Z",
+ "at": "2026-12-26T10:17:39.872Z",
  "src": "Fantrax getPlayerProfile, leagueData \"Cap Hit\""
 }
