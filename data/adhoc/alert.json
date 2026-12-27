@@ -1,9 +1,17 @@
 {
- "at": "2026-12-26T03:00:45.528Z",
- "date": "2026-12-25",
- "gamesFinal": 0,
- "gamesPending": [],
+ "at": "2026-12-27T03:00:39.159Z",
+ "date": "2026-12-26",
+ "gamesFinal": 7,
+ "gamesPending": [
+  "CBJ@WSH",
+  "VAN@CGY",
+  "UTA@LAK",
+  "VGK@SJS"
+ ],
  "candidates": [],
- "nearMisses": [],
+ "nearMisses": [
+  "Scott Sabourin (TBL, 34): 6.95 FP, no usage signal, 6:52 TOI",
+  "Jordan Martinook (CAR, 34): 6.3 FP, no usage signal, 12:35 TOI"
+ ],
  "unmatched": []
 }
