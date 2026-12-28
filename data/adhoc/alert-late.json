@@ -1,36 +1,13 @@
 {
- "at": "2026-12-27T10:17:30.138Z",
- "date": "2026-12-26",
+ "at": "2026-12-28T10:16:52.563Z",
+ "date": "2026-12-27",
  "late": true,
  "lateGames": [
-  "CBJ@WSH",
-  "VAN@CGY",
-  "UTA@LAK",
-  "VGK@SJS"
+  "COL@ANA"
  ],
- "gamesFinal": 4,
+ "gamesFinal": 1,
  "gamesPending": [],
- "candidates": [
-  {
-   "name": "Anton Forsberg",
-   "team": "LAK",
-   "pos": "G",
-   "age": 34,
-   "fx": "02h6c",
-   "status": "FA",
-   "fp": 17.75,
-   "line": "W, 31 saves on 31, shutout",
-   "toi": null,
-   "avgToi": null,
-   "gpBefore": 15,
-   "reasons": [
-    "2 starts in his team's last 3 games"
-   ],
-   "why": "role change"
-  }
- ],
- "nearMisses": [
-  "Rasmus Sandin (WSH, 26): 9.4 FP, 22:38 TOI, no M badge"
- ],
+ "candidates": [],
+ "nearMisses": [],
  "unmatched": []
 }
