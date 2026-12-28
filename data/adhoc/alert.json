@@ -1,17 +1,31 @@
 {
- "at": "2026-12-27T03:00:39.159Z",
- "date": "2026-12-26",
- "gamesFinal": 7,
+ "at": "2026-12-28T03:00:39.282Z",
+ "date": "2026-12-27",
+ "gamesFinal": 6,
  "gamesPending": [
-  "CBJ@WSH",
-  "VAN@CGY",
-  "UTA@LAK",
-  "VGK@SJS"
+  "COL@ANA"
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Semyon Varlamov",
+   "team": "NYI",
+   "pos": "G",
+   "age": 38,
+   "fx": "004qi",
+   "status": "FA",
+   "fp": 11.5,
+   "line": "W, 30 saves on 31",
+   "toi": null,
+   "avgToi": null,
+   "gpBefore": 15,
+   "reasons": [
+    "2 starts in his team's last 3 games"
+   ],
+   "why": "role change"
+  }
+ ],
  "nearMisses": [
-  "Scott Sabourin (TBL, 34): 6.95 FP, no usage signal, 6:52 TOI",
-  "Jordan Martinook (CAR, 34): 6.3 FP, no usage signal, 12:35 TOI"
+  "Marat Khusnutdinov (BOS, 24): 7.1 FP, no usage signal, 15:49 TOI"
  ],
  "unmatched": []
 }
