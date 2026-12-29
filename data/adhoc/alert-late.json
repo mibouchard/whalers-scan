@@ -1,13 +1,32 @@
 {
- "at": "2026-12-28T10:16:52.563Z",
- "date": "2026-12-27",
+ "at": "2026-12-29T10:17:12.141Z",
+ "date": "2026-12-28",
  "late": true,
  "lateGames": [
-  "COL@ANA"
+  "LAK@VAN"
  ],
  "gamesFinal": 1,
  "gamesPending": [],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Drew Doughty",
+   "team": "LAK",
+   "pos": "D",
+   "age": 37,
+   "fx": "00qnu",
+   "status": "FA",
+   "fp": 6.7,
+   "line": "1G 0A, 4 SOG, 4 hits, 0 blk",
+   "toi": "24:55",
+   "avgToi": "21:51",
+   "gpBefore": 35,
+   "reasons": [
+    "24:55 TOI",
+    "+3:04 over his 21:51 average"
+   ],
+   "why": "role change"
+  }
+ ],
  "nearMisses": [],
  "unmatched": []
 }

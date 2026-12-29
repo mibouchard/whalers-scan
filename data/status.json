@@ -1,6 +1,6 @@
 {
- "d": "2026-12-28",
- "at": "2026-12-28T10:15:26.340Z",
+ "d": "2026-12-29",
+ "at": "2026-12-29T10:15:30.587Z",
  "mode": "full",
  "status": {
   "AHL": "ok",
@@ -29,12 +29,7 @@
   "leagueInfo": "ok"
  },
  "stale": {
-  "OHL": "no change in games played over the last 8 daily points (since 2026-12-21): the site may be serving old numbers",
-  "QMJHL": "no change in games played over the last 10 daily points (since 2026-12-19): the site may be serving old numbers",
-  "USHL": "no change in games played over the last 9 daily points (since 2026-12-20): the site may be serving old numbers",
-  "Allsvenskan": "no change in games played over the last 9 daily points (since 2026-12-20): the site may be serving old numbers",
-  "J20": "no change in games played over the last 8 daily points (since 2026-12-21): the site may be serving old numbers",
-  "NCAA": "no change in games played over the last 9 daily points (since 2026-12-20): the site may be serving old numbers"
+  "J20": "no change in games played over the last 9 daily points (since 2026-12-21): the site may be serving old numbers"
  },
  "subset": []
 }
