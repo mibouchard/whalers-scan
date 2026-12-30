@@ -1,36 +1,21 @@
 {
- "at": "2026-12-29T03:00:39.141Z",
- "date": "2026-12-28",
- "gamesFinal": 6,
+ "at": "2026-12-30T03:00:39.634Z",
+ "date": "2026-12-29",
+ "gamesFinal": 4,
  "gamesPending": [
-  "LAK@VAN"
+  "NSH@TBL",
+  "VGK@CHI",
+  "SJS@CGY",
+  "STL@COL",
+  "NJD@UTA",
+  "PHI@SEA",
+  "TOR@ANA"
  ],
- "candidates": [
-  {
-   "name": "Alex Nedeljkovic",
-   "team": "SJS",
-   "pos": "G",
-   "age": 30,
-   "fx": "039sy",
-   "status": "FA",
-   "fp": 17.25,
-   "line": "W, 29 saves on 29, shutout",
-   "toi": null,
-   "avgToi": null,
-   "gpBefore": 17,
-   "reasons": [
-    "2 starts in his team's last 3 games"
-   ],
-   "why": "role change"
-  }
- ],
+ "candidates": [],
  "nearMisses": [
-  "Marcus Foligno (MIN, 35): 6.3 FP, +3:08 over his 10:52 average, 14:00 TOI, no M badge",
-  "Akira Schmid (FLA, 26): 10.5 FP, no usage signal",
-  "Jalen Chatfield (CAR, 30): 6.3 FP, no usage signal, 19:51 TOI",
-  "K'Andre Miller (CAR, 26): 6.6 FP, no usage signal, 18:41 TOI",
-  "Alexander Wennberg (SJS, 32): 8.8 FP, power-play point, 15:48 TOI, no M badge",
-  "Dmitry Orlov (SJS, 35): 6.4 FP, no usage signal, 14:02 TOI"
+  "Claude Giroux (OTT, 38): 8.3 FP, power-play point, 15:14 TOI, no M badge",
+  "Ryan McLeod (NYR, 27): 7.9 FP, 17:12 TOI, no M badge",
+  "K'Andre Miller (CAR, 26): 7.4 FP, 21:41 TOI, no M badge"
  ],
  "unmatched": []
 }
