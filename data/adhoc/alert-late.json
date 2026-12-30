@@ -1,32 +1,78 @@
 {
- "at": "2026-12-29T10:17:12.141Z",
- "date": "2026-12-28",
+ "at": "2026-12-30T10:16:55.140Z",
+ "date": "2026-12-29",
  "late": true,
  "lateGames": [
-  "LAK@VAN"
+  "NSH@TBL",
+  "VGK@CHI",
+  "SJS@CGY",
+  "STL@COL",
+  "NJD@UTA",
+  "PHI@SEA",
+  "TOR@ANA"
  ],
- "gamesFinal": 1,
+ "gamesFinal": 7,
  "gamesPending": [],
  "candidates": [
   {
-   "name": "Drew Doughty",
-   "team": "LAK",
-   "pos": "D",
-   "age": 37,
-   "fx": "00qnu",
+   "name": "Adin Hill",
+   "team": "VGK",
+   "pos": "G",
+   "age": 30,
+   "fx": "03mkm",
+   "status": "FA",
+   "fp": 10,
+   "line": "W, 28 saves on 30",
+   "toi": null,
+   "avgToi": null,
+   "gpBefore": 20,
+   "reasons": [
+    "2 starts in his team's last 3 games"
+   ],
+   "why": "role change"
+  },
+  {
+   "name": "Philipp Grubauer",
+   "team": "SEA",
+   "pos": "G",
+   "age": 35,
+   "fx": "01zs7",
+   "status": "FA",
+   "fp": 10,
+   "line": "W, 24 saves on 25",
+   "toi": null,
+   "avgToi": null,
+   "gpBefore": 20,
+   "reasons": [
+    "3 starts in his team's last 3 games"
+   ],
+   "why": "role change"
+  },
+  {
+   "name": "Ryan Donato",
+   "team": "CHI",
+   "pos": "C",
+   "age": 30,
+   "fx": "03eb0",
    "status": "FA",
    "fp": 6.7,
-   "line": "1G 0A, 4 SOG, 4 hits, 0 blk",
-   "toi": "24:55",
-   "avgToi": "21:51",
-   "gpBefore": 35,
+   "line": "2G 0A, 5 SOG, 1 hits, 0 blk",
+   "toi": "17:12",
+   "avgToi": "13:12",
+   "gpBefore": 37,
    "reasons": [
-    "24:55 TOI",
-    "+3:04 over his 21:51 average"
+    "17:12 TOI",
+    "+3:60 over his 13:12 average"
    ],
    "why": "role change"
   }
  ],
- "nearMisses": [],
+ "nearMisses": [
+  "Lucas Mercuri (TBL, 24): 8.7 FP, no usage signal, 8:43 TOI",
+  "Jeffrey Viel (TBL, 29): 7.7 FP, no usage signal, 8:29 TOI",
+  "Scott Sabourin (TBL, 34): 7.3 FP, no usage signal, 9:17 TOI",
+  "Jonas Rondbjerg (VGK, 27): 9.2 FP, no usage signal, 10:55 TOI",
+  "Brayden McNabb (VGK, 35): 6.3 FP, 20:34 TOI, no M badge"
+ ],
  "unmatched": []
 }
