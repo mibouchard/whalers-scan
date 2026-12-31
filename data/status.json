@@ -1,6 +1,6 @@
 {
- "d": "2026-12-30",
- "at": "2026-12-30T10:15:28.882Z",
+ "d": "2026-12-31",
+ "at": "2026-12-31T10:15:29.592Z",
  "mode": "full",
  "status": {
   "AHL": "ok",
@@ -29,7 +29,7 @@
   "leagueInfo": "ok"
  },
  "stale": {
-  "J20": "no change in games played over the last 10 daily points (since 2026-12-21): the site may be serving old numbers"
+  "J20": "no change in games played over the last 11 daily points (since 2026-12-21): the site may be serving old numbers"
  },
  "subset": []
 }
