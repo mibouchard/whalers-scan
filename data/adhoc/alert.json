@@ -1,21 +1,14 @@
 {
- "at": "2026-12-30T03:00:39.634Z",
- "date": "2026-12-29",
- "gamesFinal": 4,
+ "at": "2026-12-31T03:00:35.396Z",
+ "date": "2026-12-30",
+ "gamesFinal": 1,
  "gamesPending": [
-  "NSH@TBL",
-  "VGK@CHI",
-  "SJS@CGY",
-  "STL@COL",
-  "NJD@UTA",
-  "PHI@SEA",
-  "TOR@ANA"
+  "BUF@FLA",
+  "EDM@BOS",
+  "SEA@VAN",
+  "TOR@LAK"
  ],
  "candidates": [],
- "nearMisses": [
-  "Claude Giroux (OTT, 38): 8.3 FP, power-play point, 15:14 TOI, no M badge",
-  "Ryan McLeod (NYR, 27): 7.9 FP, 17:12 TOI, no M badge",
-  "K'Andre Miller (CAR, 26): 7.4 FP, 21:41 TOI, no M badge"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
