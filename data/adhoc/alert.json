@@ -1,14 +1,20 @@
 {
- "at": "2026-12-31T03:00:35.396Z",
- "date": "2026-12-30",
- "gamesFinal": 1,
+ "at": "2027-01-01T03:00:39.194Z",
+ "date": "2026-12-31",
+ "gamesFinal": 6,
  "gamesPending": [
-  "BUF@FLA",
-  "EDM@BOS",
-  "SEA@VAN",
-  "TOR@LAK"
+  "WPG@CGY",
+  "NYR@DAL"
  ],
  "candidates": [],
- "nearMisses": [],
+ "nearMisses": [
+  "Claude Giroux (OTT, 38): 7.9 FP, 18:01 TOI, power-play point, no M badge",
+  "Jordan Martinook (CAR, 34): 6.8 FP, no usage signal, 13:04 TOI",
+  "Jalen Chatfield (CAR, 30): 6 FP, 23:22 TOI, no M badge",
+  "Jaccob Slavin (CAR, 32): 7.6 FP, 22:10 TOI, no M badge",
+  "Dylan Strome (WSH, 29): 9.2 FP, no usage signal, 12:20 TOI",
+  "Matt Roy (WSH, 31): 6.8 FP, 20:43 TOI, no M badge",
+  "Charlie Coyle (CBJ, 34): 7.4 FP, 17:38 TOI, power-play point, no M badge"
+ ],
  "unmatched": []
 }
