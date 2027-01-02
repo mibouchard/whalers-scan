@@ -1,7 +1,7 @@
 // The whole league in one file, from Fantrax's public feed. Writes:
 //   data/league.json        every team's roster for the current (N) and next (N+1) period, HFD counts / cap / IR / warnings,
 //                           every free agent and waiver player, this period's matchup scores, standings, and what changed
-//                           on any roster since the previous league.json (moves)
+//                           on any roster since the day's baseline (moves, movesSince; src/lib/baseline.js)
 //   data/fo/rosters.json    ready-to-write Front Office doc: rosters as of the next period (falling back to the current one)
 //   data/fo/scores.json     ready-to-write Front Office doc: this period's matchups
 //   data/fo/standings.json  ready-to-write Front Office doc (only written when wins and losses are present)
@@ -11,12 +11,20 @@
 // Each part is optional: a feed that fails is named under notes and its part is null (free agents are never inferred);
 // picks.json and elig.json are then left as they were, so their asOf says how old they are.
 // Team keys are Fantrax team ids; `short` / a / h / team are the short codes (HFD, CGY, ...).
-import { TEAM_ID, MY, DEAD_CAP, TEAMS, short, isoToronto, readJSON, writeJSON } from '../lib/config.js';
+//
+//   node src/tools/league.js daily   the morning job: moves since yesterday morning, then today's rosters become the
+//                                    baseline (once a day)
+//   node src/tools/league.js         any other run (the evening refresh, a run by hand; `refresh` says the same):
+//                                    moves since this morning, and the baseline is left alone
+// The argument can also come from env ARGS.
+import { TEAM_ID, MY, DEAD_CAP, TEAMS, short, isoToronto, cliArgs, readJSON, writeJSON } from '../lib/config.js';
+import { readBaseline, writeBaseline, baselineOf, movesFrom, replacesBaseline } from '../lib/baseline.js';
 import { getLeagueInfo, getPlayerIds, getAdp, getStandings, getMatchupScores, getDraftPicks, rosterBundle, counts, capOf, rosterWarnings, salaryM, namer, periodDates, freeMap, diffMoves, eligibility, eligMap, futurePicks } from '../lib/fantrax.js';
 import { errText } from '../lib/util.js';
 import { refreshDeadCap } from '../lib/deadcap.js';
 
 const at = new Date().toISOString(), asOf = isoToronto();
+const daily = cliArgs().includes('daily');
 const notes = [];
 const part = async (label, fn) => { try { return await fn(); } catch (e) { notes.push(`${label}: ${errText(e)}`); return null; } };
 
@@ -36,10 +44,13 @@ for (const tid of new Set([...Object.keys(ro.cur.rosters), ...Object.keys(ro.nex
   teams[tid] = { short: short(tid), name: info?.teamInfo?.[tid]?.name || (c || n).teamName || '', cur: (c?.rosterItems || []).map(row), next: n ? n.rosterItems.map(row) : null };
 }
 
-// ---- moves: every team's next-period roster against the previous league.json ----
-const prev = readJSON('data/league.json');
-const moves = prev?.teams ? diffMoves(prev.teams, teams) : [];
-if (!prev?.teams) notes.push('moves: no previous league.json to compare with');
+// ---- moves: every team's next-period roster against the day's baseline (the first daily run of the day before for
+// the morning job, this morning's for any later run) ----
+const base = readBaseline();
+const since = movesFrom(base, readJSON('data/league.json'));
+const moves = since ? diffMoves(since.teams, teams) : [];
+if (!since) notes.push('moves: no earlier rosters to compare with');
+else if (since.src !== 'baseline') notes.push(`moves: no baseline yet, compared with the ${since.src}`);
 
 // ---- dead cap: read from Fantrax's own profiles for every player we dropped, before any cap number is computed ----
 const deadCap = await part('dead cap', () => refreshDeadCap(moves));
@@ -81,7 +92,7 @@ if (Array.isArray(standings) && standings.length) {
 } else if (standings) notes.push('standings: unexpected shape');
 
 const out = { at, period: ro.period, nextPeriod: ro.nextPeriod, periodDates: { cur: periodDates(ro.period, info), next: ro.nextPeriod ? periodDates(ro.nextPeriod, info) : null },
-  teams, hfd, free, scores: sc, standings: st, moves, movesSince: prev?.at || null, unknownIds, notes };
+  teams, hfd, free, scores: sc, standings: st, moves, movesSince: since?.at || null, run: daily ? 'daily' : 'refresh', unknownIds, notes };
 
 // ---- Front Office docs ----
 const rp = ro.nextPeriod || ro.period; const foTeams = {}; const dead = {};
@@ -102,4 +113,6 @@ const elig = eligMap(info, Object.values(teams).flatMap(t => [...t.cur, ...(t.ne
 if (elig && Object.keys(elig).length) writeJSON('data/fo/elig.json', { asOf, src: 'Fantrax getLeagueInfo', elig });
 else if (info) notes.push('fo/elig: not written (no eligible positions in the answer)');
 writeJSON('data/league.json', out);
+// last, once the file is safely written: the morning job's rosters become the baseline for the next 24 hours
+if (replacesBaseline(base, { daily, at })) writeBaseline(baselineOf(teams, at));
 console.log(`period ${ro.period}/${ro.nextPeriod ?? '-'} | teams ${Object.keys(teams).length} | free ${free ? Object.keys(free).length : 'UNKNOWN'} | moves ${moves.length} | picks ${future ? future.length : '-'} | elig ${elig ? Object.keys(elig).length : '-'} | HFD ${hfd.next ? JSON.stringify(hfd.next.counts) : '-'} room ${hfd.next?.cap.room ?? hfd.cur?.cap.room} | warnings ${hfd.warnings.length}${notes.length ? ' | ' + notes.join('; ') : ''}`);

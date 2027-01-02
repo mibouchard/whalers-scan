@@ -10,12 +10,13 @@ This repository is public. It holds no secrets, tokens, cookies or logins, and n
 |---|---|---|
 | about 09:14 UTC daily | An outside timer starts the **Daily minors scan** workflow (`scan.yml`, by `workflow_dispatch`). | everything under "Daily files" |
 | 09:17, 09:47, 10:23 UTC | GitHub's own schedule, as backups. A backup stops at once if today's scan finished clean. If leagues or steps failed, it re-reads only those leagues, re-runs only those steps and merges. | the same files |
+| about 8:30 PM Toronto | The **Evening roster refresh** workflow (`evening.yml`): the league tool only, so the 9 PM reports read the day's moves. Meant to be started by the outside timer (`workflow_dispatch`, no inputs); GitHub's own schedule is the backup (15:30 and 00:40 UTC, see the file). | `data/league.json`, `data/fo/` |
 | about 10:00 PM Toronto | An outside timer starts the **One-off tool** workflow (`tool.yml`) with `tool=nightalert`. | `data/adhoc/alert.json` |
 | by hand | Actions tab, "One-off tool", pick a script from `src/tools/`. | that tool's file |
 
 Cron times are UTC and do not follow daylight saving. 09:17 UTC is 5:17 AM in Toronto on EDT (summer) and 4:17 AM on EST (winter). Every date the code works out itself ("yesterday", "tonight", "today's scan") uses the America/Toronto calendar, whatever the season.
 
-Both workflows share one concurrency group (`repo-write`), so two runs never push at the same time. GitHub keeps only one waiting run per group: a run queued behind another can be replaced by a newer one.
+All three workflows share one concurrency group (`repo-write`), so two runs never push at the same time. GitHub keeps only one waiting run per group: a run queued behind another can be replaced by a newer one.
 
 ### The daily job, in order
 
@@ -35,7 +36,7 @@ Each step in 1 and 2 records `ok` or `ERR: ...` and never stops the job.
 - **Partial.** If a few NHL clubs cannot be read the NHL status is `partial: ...` and it counts as failed (a backup retries it); more than 8 clubs missing is a failure.
 - **Retry-failed.** `node src/scan.js --retry-failed` re-reads only the leagues listed under today's `errors` and merges them into `latest.json`, the dated snapshot and `status.json`.
 - **Fantrax down.** If `getLeagueInfo` fails nobody is treated as a free agent: `avail`, `und`, `risers` and unowned goalies are empty, and `errors.Fantrax` and `notes.Fantrax` say why. If next period's rosters cannot be read, ownership falls back to the current period and `fantrax.nextPeriod` / `notes.Fantrax` say so.
-- **Stale sites.** A league whose total games played has not changed over 4 or more daily points while at least three other leagues moved is listed under `stale`. It is a hint, not a failure: leagues with few game days trip it.
+- **Stale sites.** A league whose total games played has not changed for longer than its own calendar explains, while at least three other leagues moved, is listed under `stale`. It is a hint, not a failure. `src/lib/stale.js` holds the calendar: how many flat daily points are normal for each league's week (4 by default; 5 to 7 for leagues that play mostly on weekends or twice a week) and the scheduled breaks (the November, December and February international breaks in Europe, the Christmas break, the World Juniors for the Swedish juniors, the Russian New Year break). Flat points inside a break are not counted, so a site that goes stale during a break is flagged a few days after it ends. A league that is flat but on a break is named in `notes.Breaks` instead. Replayed on Oct 3, 2026 to Jan 2, 2027 the old rule (4 points, no calendar) flagged 136 league-days and this one 2 (the AHL in the week before its season opened). Review the break dates each September.
 - **Debug runs.** A scan of named leagues (`node src/scan.js KHL VHL`, or the workflow's `leagues` box) writes only `data/status-debug.json`.
 - **health.json** says whether each step ran, and carries the date and time of last night's `alert.json`, so a reader can tell that the 10:00 PM alert job did not run.
 
@@ -99,11 +100,11 @@ Column values worth knowing: `dr` = `post` / `pre` / blank (draft status, above)
   free: { <fxId>: "FA" | "WW" } | null,            // null when the feed failed; never inferred
   scores: { period, matchups: [{ a, h, as, hs }] } | null,
   standings: { rows: [{ team, w, l, t, pf, pa, rank }] } | null,
-  moves: [{ team, id, name, from, to, salaryFrom, salaryTo }], movesSince,
+  moves: [{ team, id, name, from, to, salaryFrom, salaryTo }], movesSince, run,   // run = "daily" | "refresh"
   unknownIds: [...], notes: [...] }
 ```
 
-`a`, `h` and `team` are short codes (HFD, CGY, ...). `status` is `ACTIVE`, `RESERVE`, `MINORS` or `INJURED_RESERVE`. `pos` is the one position Fantrax files the player under on that roster; `elig` is every position he can fill in this league (`C,LW`), or blank when Fantrax's player feed failed. `moves` compares every team's next-period roster with the previous `league.json` (written at `movesSince`): an add has `from: null`, a drop `to: null`, a trade is a drop on one team and an add on the other. `pa` is null: the public standings feed has no points against. `warnings` describe the next-period roster.
+`a`, `h` and `team` are short codes (HFD, CGY, ...). `status` is `ACTIVE`, `RESERVE`, `MINORS` or `INJURED_RESERVE`. `pos` is the one position Fantrax files the player under on that roster; `elig` is every position he can fill in this league (`C,LW`), or blank when Fantrax's player feed failed. `moves` compares every team's next-period roster with the day's baseline (taken at `movesSince`; `src/lib/baseline.js`, kept in `state/ws.league.base.json`): an add has `from: null`, a drop `to: null`, a trade is a drop on one team and an add on the other. The morning job (`league.js daily`) reports everything since the morning before and then makes its own rosters the baseline, once per Toronto day. Any later run that day (the evening refresh, a run by hand) reports everything since that morning and leaves the baseline alone, so the next morning's file still carries the whole day. With no baseline file yet, the comparison is with the previous `league.json` and `notes` says so. `pa` is null: the public standings feed has no points against. `warnings` describe the next-period roster.
 
 ### `data/fo/` (ready-to-write dashboard documents, also from `league.js`)
 - `rosters.json`: `{ asOf, src: "Fantrax getTeamRosters", period, teams: { <teamId>: [[fxId, status, salaryM, pos, name], ...] }, dead: { <teamId>: 0.588 } }`. Next period's rosters, or the current ones when there is no next. A team with fewer than 25 rows is left out and named in `league.json` `notes`.
@@ -147,7 +148,7 @@ Run with the "One-off tool" workflow (`tool` = file name without `.js`, `args` o
 
 | Tool | Arguments | Writes |
 |---|---|---|
-| `league` | | `data/league.json`, `data/fo/*.json` |
+| `league` | none or `refresh` (moves since this morning; the baseline stays); `daily` (the morning job only: replaces the baseline) | `data/league.json`, `data/fo/*.json` |
 | `box` | date (default: yesterday) | `data/adhoc/box.json`, `box-<date>.json` |
 | `nightalert` | date; `late` | `data/adhoc/alert.json` or `alert-late.json` |
 | `fawatch` | | `data/adhoc/fawatch.json` |
