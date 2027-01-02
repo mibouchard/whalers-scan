@@ -1,0 +1,53 @@
+name: Evening roster refresh
+
+# Re-reads the Fantrax rosters in the evening, so the 9 PM reports see the day's moves instead of the 5 AM file.
+# Runs the league tool only (about a minute): data/league.json and data/fo/ are rewritten, nothing else.
+# `moves` in the evening file is everything since this morning's run, and the morning baseline is left alone
+# (src/lib/baseline.js), so tomorrow morning's file still shows the whole day.
+#
+# What starts this job
+#   - Meant for the outside timer that already starts the daily scan and the night alert: dispatch this workflow
+#     (workflow_dispatch, no inputs) at about 8:30 PM Toronto time.
+#   - GitHub's own schedule below is only a backup. In December 2026 it ran 6 to 11 hours late every day, so two times
+#     are listed: 15:30 UTC lands in the early evening while GitHub is that late, and 00:40 UTC (7:40 PM Toronto on
+#     EST, 8:40 PM on EDT) is the right time once it is punctual again. An extra run at another hour is harmless.
+# Shares the concurrency group with the other workflows so two runs never push at the same time.
+
+on:
+  schedule:
+    - cron: '30 15 * * *'
+    - cron: '40 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # Fantrax answers no call without an API key (since Dec 15, 2026). Repository secret; never in a file.
+      FANTRAX_API_KEY: ${{ secrets.FANTRAX_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: League (rosters, cap, free agents, moves since this morning)
+        id: league
+        continue-on-error: true
+        run: node src/tools/league.js refresh
+      # state/ is deliberately not saved: the morning job owns the baseline and the dead-cap list.
+      - name: Save results
+        if: steps.league.outcome == 'success'
+        run: bash src/ci/push.sh "refresh $(date -u +%F)" data/league.json data/fo
+      - name: Fail the job if the refresh failed
+        if: steps.league.outcome == 'failure'
+        run: exit 1

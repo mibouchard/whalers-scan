@@ -19,6 +19,7 @@ import { errText } from './lib/util.js';
 import { LEAGUES, collectLeagues, checkRows, saveRows } from './lib/pipeline.js';
 import { recsFromDoc, applyToDoc, akFor } from './lib/plausible.js';
 import { minorsEligible } from './lib/minors.js';
+import { staleLeagues } from './lib/stale.js';
 
 const WS = loadEngine();
 const argv = [...process.argv.slice(2), ...splitArgs(process.env.LEAGUES)];
@@ -153,17 +154,12 @@ for (const lg of LEAGUES) {
   for (const k of LISTS) for (const x of s[k] || []) if (stillFree(k, x)) res[k].push(lg + '|' + x);
 }
 
-// ---- staleness: a league whose total games played has not moved for 4+ daily points while other leagues moved ----
+// ---- staleness: a league flat for longer than its own week and its scheduled breaks explain (src/lib/stale.js) ----
 if (!debug) {
-  const flat = {}; // lg -> [first day of the flat run, points in it]
-  for (const lg of LEAGUES) {
-    const t = WS.histTotals(lg).filter(x => x[1] > 0); if (t.length < 4) continue;
-    let n = 1; while (n < t.length && t[t.length - 1 - n][1] === t[t.length - 1][1]) n++;
-    flat[lg] = [t[t.length - n][0], n];
-  }
-  const moving = Object.values(flat).filter(f => f[1] < 4).length;
-  for (const [lg, [since, n]] of Object.entries(flat)) if (n >= 4 && moving >= 3) res.stale[lg] = `no change in games played over the last ${n} daily points (since ${since}): the site may be serving old numbers`;
+  const { stale, quiet } = staleLeagues(Object.fromEntries(LEAGUES.map(lg => [lg, WS.histTotals(lg)])));
+  Object.assign(res.stale, stale);
   if (Object.keys(res.stale).length) res.notes.Stale = 'Possibly stale leagues (totals unchanged while others moved): ' + Object.keys(res.stale).join(', ') + '.';
+  if (Object.keys(quiet).length) res.notes.Breaks = 'Not playing, so not flagged as stale: ' + Object.entries(quiet).map(([lg, why]) => `${lg} (${why})`).join(', ') + '.';
 }
 
 // ---- HFD minors not found in any scanned league ----

@@ -77,7 +77,7 @@ jobs:
       - name: League (rosters, cap, free agents, scores, standings, moves)
         if: steps.plan.outputs.mode == 'full' || steps.plan.outputs.mode == 'retry'
         continue-on-error: true
-        run: node src/ci/step.js league src/tools/league.js
+        run: node src/ci/step.js league src/tools/league.js daily
       - name: Box scores (yesterday)
         if: steps.plan.outputs.mode == 'full' || steps.plan.outputs.mode == 'retry'
         continue-on-error: true
