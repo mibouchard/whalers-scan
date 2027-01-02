@@ -1,17 +1,11 @@
 {
- "at": "2027-01-01T10:16:27.061Z",
- "date": "2026-12-31",
+ "at": "2027-01-02T10:16:42.825Z",
+ "date": "2027-01-01",
  "late": true,
- "lateGames": [
-  "WPG@CGY",
-  "NYR@DAL"
- ],
- "gamesFinal": 2,
+ "lateGames": [],
+ "gamesFinal": 0,
  "gamesPending": [],
  "candidates": [],
- "nearMisses": [
-  "Mikael Backlund (CGY, 37): 10.1 FP, 17:12 TOI, no M badge",
-  "Yegor Sharangovich (CGY, 28): 9 FP, 19:20 TOI, no M badge"
- ],
+ "nearMisses": [],
  "unmatched": []
 }
