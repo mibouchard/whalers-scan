@@ -1,20 +1,47 @@
 {
- "at": "2027-01-01T03:00:39.194Z",
- "date": "2026-12-31",
- "gamesFinal": 6,
- "gamesPending": [
-  "WPG@CGY",
-  "NYR@DAL"
+ "at": "2027-01-02T03:00:38.000Z",
+ "date": "2027-01-01",
+ "gamesFinal": 5,
+ "gamesPending": [],
+ "candidates": [
+  {
+   "name": "Elmer Soderblom",
+   "team": "PIT",
+   "pos": "L",
+   "age": 25,
+   "fx": "051v7",
+   "status": "FA",
+   "fp": 6.8,
+   "line": "1G 1A, 2 SOG, 3 hits, 0 blk",
+   "toi": "15:28",
+   "avgToi": "12:05",
+   "gpBefore": 11,
+   "reasons": [
+    "+3:23 over his 12:05 average"
+   ],
+   "why": "young + usage"
+  },
+  {
+   "name": "Atley Calvert",
+   "team": "PIT",
+   "pos": "C",
+   "age": 23,
+   "fx": "06dms",
+   "status": "FA",
+   "fp": 6.5,
+   "line": "1G 1A, 1 SOG, 2 hits, 0 blk",
+   "toi": "14:58",
+   "avgToi": "11:05",
+   "gpBefore": 13,
+   "reasons": [
+    "+3:53 over his 11:05 average"
+   ],
+   "why": "young + usage"
+  }
  ],
- "candidates": [],
  "nearMisses": [
-  "Claude Giroux (OTT, 38): 7.9 FP, 18:01 TOI, power-play point, no M badge",
-  "Jordan Martinook (CAR, 34): 6.8 FP, no usage signal, 13:04 TOI",
-  "Jalen Chatfield (CAR, 30): 6 FP, 23:22 TOI, no M badge",
-  "Jaccob Slavin (CAR, 32): 7.6 FP, 22:10 TOI, no M badge",
-  "Dylan Strome (WSH, 29): 9.2 FP, no usage signal, 12:20 TOI",
-  "Matt Roy (WSH, 31): 6.8 FP, 20:43 TOI, no M badge",
-  "Charlie Coyle (CBJ, 34): 7.4 FP, 17:38 TOI, power-play point, no M badge"
+  "Laurent Brossoit (ANA, 33): 11.75 FP, no usage signal",
+  "Jared Spurgeon (MIN, 37): 6.2 FP, no usage signal, 19:32 TOI"
  ],
  "unmatched": []
 }
