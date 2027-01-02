@@ -75,7 +75,7 @@ Rows in `latest.json` are pipe-delimited strings; `cols` names the fields. New c
 | `leaders` | per league `pts` / `g` / `a`: `[name, team, value, gp, owner, fantraxId, nhlRights, fantraxStatus, pos, age, dr]` |
 | `hfdMissing` | HFD MINORS players (next period's roster) not found in any scanned league: `[{ id, name, nhlTeam, pos }]` |
 | `checks` | what the matching guards did: `dropped`, `ambiguous`, `veteran`, `rejected` (lists of `lg|fx|name|team|reason`) |
-| `leagueNotes` | per-league remarks from the adapters (which Liiga goalie feed answered, NCAA birthdates found) |
+| `leagueNotes` | per-league remarks from the adapters (NCAA birthdates found, how many Czech players were read) |
 | `pending`, `notes` | leagues not covered yet; plain-language notes on every convention above |
 
 Column values worth knowing: `dr` = `post` / `pre` / blank (draft status, above). `ak` = how the age is known: `dob` (real birthdate), `est` (NCAA class year), blank (no age). `mq` = `amb` when one Fantrax player was matched to more than one person and none is clearly the real one. `nhle` is blank for a player with no games. Rows with no age rank below rows with one.
@@ -178,7 +178,7 @@ Players from league sites are matched to Fantrax by name (`src/lib/names.js`, `m
 ## Layout
 
 - `config.json`: league id, team id, cap, dead cap.
-- `engine/engine.js`: matching, scoring (NHL-equivalent), trends, draft status, and the adapters for the HockeyTech leagues, Liiga, NHL and KHL.
+- `engine/engine.js`: matching, scoring (NHL-equivalent), trends, draft status, and the adapters for the HockeyTech leagues, Liiga, NHL and KHL. Liiga skaters and goalies come from two dataTypes of the same liiga.fi address (`basicStats`, `basicStatsGk`); if the goalie one does not answer, the league's status is `partial: goalies missing`, so the backup run reads it again.
 - `src/leagues.js`: adapters for KHL (session handling), VHL, MHL, SHL, Allsvenskan, J20, NCAA, Czech. Czech is read from the NHL's player pages, not hokej.cz (which blocks automated readers since Oct 2026): the id pool is the Czech and Slovak picks of the last four drafts (`state/ws.draftids.json`) and of older drafts (records.nhl.com), free draftees with a Czech line (`data/adhoc/draftees.json`), the clubs' Czech and Slovak prospects, players in the career files whose last two seasons include Czechia, and `state/ws.czech.ids` (every id seen in Czechia in the last 60 days). Rows carry real birthdates and sid `CZN<NHL id>`. Undrafted players with no NHL id are not covered.
 - `src/lib/`: shared code. `config.js` (constants, dates, arguments), `fantrax.js` (feed, cap, periods, moves), `scoring.js`, `names.js`, `nhl.js` (box scores to fantasy lines), `plausible.js`, `pipeline.js` (league fetch loop), `util.js` (`retry`, deadlines).
 - `src/ci/`: `guard.js` (full / retry / skip), `step.js` (records each step), `health.js`, `push.sh`.

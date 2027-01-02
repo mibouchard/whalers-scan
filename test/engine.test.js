@@ -105,6 +105,40 @@ test('goalies: every owned goalie is kept, only the unowned list is cut', async 
   console.log(`goalies: ${owned.length} owned kept (was cut at 14 in total), ${out.goalies.length - owned.length} unowned listed; HFD goalie present: ${out.goalies.some(s => col(s, 'own', WS.GK) === 'HFD')}`);
   assert.equal(owned.length, 20); assert.equal(out.goalies.length, 34); assert.ok(out.goalies.some(s => col(s, 'own', WS.GK) === 'HFD'));
 });
+// three rows of the league's goalie feed as it answered on Dec 23, 2026 (fields the adapter does not read left out)
+const LIIGA_GK = [
+  { playerId: 40176719, teamShortName: 'KES', firstName: 'Petteri', lastName: 'Rimpinen', goalkeeper: true, games: 35, playedGames: 26, removed: false, timeOnIce: 92355, gkWins: 9, blockedOrSavedShots: 626, goalsAgainst: 62, goalsAgainstAvg: 2.416761409777489, savePercentage: 90.99 },
+  { playerId: 40084203, teamShortName: 'JUK', firstName: 'Ville', lastName: 'Kolehmainen', goalkeeper: true, games: 3, playedGames: 0, removed: false, timeOnIce: 0, gkWins: 0, blockedOrSavedShots: 0, goalsAgainst: 0, goalsAgainstAvg: null, savePercentage: null },
+  { playerId: 25655472, teamShortName: 'TAP', firstName: 'Henri', lastName: 'Kiviaho', goalkeeper: true, games: 4, playedGames: 1, removed: true, timeOnIce: 1429, gkWins: 0, blockedOrSavedShots: 6, goalsAgainst: 3, goalsAgainstAvg: 7.557732680195941, savePercentage: 66.67 },
+];
+const LIIGA_SK = [{ playerId: 1, teamShortName: 'LUK', role: 'H', firstName: 'Known', lastName: 'Young', goalkeeper: false, removed: false, playedGames: 20, goals: 5, assists: 6, points: 11, powerplayGoals: 1 }];
+// the adapter against a canned site; gk is what the goalie feed answers
+async function liigaWith(gk) {
+  const real = globalThis.fetch; const asked = [];
+  globalThis.fetch = async u => {
+    u = String(u); asked.push(u); const ok = j => ({ ok: true, status: 200, json: async () => j });
+    if (/dataType=basicStatsGk$/.test(u)) return ok(gk);
+    if (/dataType=basicStats$/.test(u)) return ok(LIIGA_SK);
+    if (/players\/info\/40176719$/.test(u)) return ok({ dateOfBirth: '2006-04-25' });
+    return ok({});
+  };
+  try { return { c: await WS.collect('Liiga', WS.liiga(), { fx: { ...fakeFx(), pool: { ...fakeFx().pool, [nameKey('Petteri', 'Rimpinen')]: [['zzgk1', 'LAK', 'G']] } }, noTrend: true }), asked }; } finally { globalThis.fetch = real; }
+}
+test('Liiga goalies come from their own feed: games played (not dressed for), birthdate, and players who left are out', async () => {
+  const { c, asked } = await liigaWith(LIIGA_GK);
+  assert.equal(asked.filter(u => /basicStatsGk/.test(u)).length, 1, 'one request, no guessing');
+  assert.equal(c.meta.partial, null);
+  const gl = c.rows.filter(r => r.goalie); assert.deepEqual(gl.map(r => r.last), ['Rimpinen', 'Kolehmainen'], 'a goalie the league marks as removed is not listed');
+  const r = gl[0]; assert.deepEqual([r.gp, r.svp, r.gaa, r.w, r.min, r.ak, r.fx], [26, '0.910', '2.42', 9, '1539:15', 'dob', 'zzgk1']);
+  assert.deepEqual([gl[1].gp, gl[1].svp, gl[1].gaa], [0, '', ''], 'dressed but never played: no numbers');
+  assert.equal(c.rows.filter(x => !x.goalie).length, 1, 'skaters are unchanged');
+  const out = WS.summarize('Liiga', c.rows, { minGP: 1, free: () => true });
+  assert.deepEqual(out.goalies.map(s => col(s, 'name', WS.GK)), ['Petteri Rimpinen']); assert.equal(col(out.goalies[0], 'min', WS.GK), '1539:15');
+});
+test('Liiga without its goalie feed is a partial league, never a silent "ok"', async () => {
+  const { c } = await liigaWith([]);
+  assert.match(c.meta.partial, /^goalies missing: /); assert.equal(c.rows.length, 1, 'the skaters still load');
+});
 test('column order: only appended, never reordered', () => {
   assert.deepEqual(WS.SK.slice(0, 20), ['fx', 'own', 'st', 'name', 'team', 'pos', 'age', 'gp', 'g', 'a', 'pts', 'ppp', 'ppg', 'nhle', 'prev', 'yoy', 'tr', 'rgp', 'toi', 'dr']);
   assert.deepEqual(WS.SK.slice(20), ['ak', 'mq']);
